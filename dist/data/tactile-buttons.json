@@ -20,13 +20,27 @@
     "discoveryUrl": "https://teapawt.org/Kubai087?cursor=DAAHCgABHXX4BJo%5F%5FtMLAAIAAAATMjExNDY2MDUxMjU2NzA3OTI3OAgAAwAAAAIAAA",
     "episode": 1
   },
+  "secondarySources": [
+    {
+      "id": "2126556785117147435",
+      "author": "枯白 Kubai",
+      "handle": "@Kubai087",
+      "title": "可按压的图标展示台",
+      "published": "2026-11-28",
+      "url": "https://x.com/Kubai087/status/2126556785117147435",
+      "retrievedAt": "2026-11-30",
+      "verification": "已通过 FxTwitter 逐条读取原帖文本",
+      "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2126556785117147435",
+      "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。"
+    }
+  ],
   "tags": [
     "按钮",
     "拟物",
     "反馈"
   ],
   "summary": "用光影和按压状态，表现可以触碰的表面。",
-  "definition": "按钮的实体感来自明暗、轮廓和按压反馈。原帖将同一语言应用到五种按钮层级，主要动作更突出，次要动作逐步减轻。",
+  "definition": "按钮的实体感来自明暗、轮廓和按压反馈。原帖将同一语言应用到五种按钮层级，主要动作更突出，次要动作逐步减轻。Kubai 的图标展示台把每个图标做成一枚可按下的键，可观察按下与松开时表面如何变化。",
   "when": "适合层级明确、希望建立触觉反馈的编辑器和播放器。",
   "steps": [
     "给主要操作保留最强对比。",
@@ -46,6 +60,5 @@
   "promptSourceUrls": [
     "https://x.com/Kubai087/status/2114378773655326873"
   ],
-  "episode": "001",
-  "secondarySources": []
+  "episode": "001"
 }

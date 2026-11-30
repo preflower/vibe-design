@@ -3,7 +3,7 @@
   "version": 1,
   "name": "Vibe Design",
   "language": "zh-CN",
-  "updated": "2026-11-27",
+  "updated": "2026-11-30",
   "editorialPolicy": "解释由本站编写，提示词按条保留作者与出处。",
   "entries": [
     {
@@ -28,13 +28,29 @@
         "discoveryUrl": "https://teapawt.org/Kubai087?cursor=DAAHCgABHXX4BJo%5F%5FyYLAAIAAAATMjExNTcyMjA5Njg5ODk3Nzc5MggAAwAAAAIAAA",
         "episode": 4
       },
+      "secondarySources": [
+        {
+          "id": "2126693747945873881",
+          "author": "枯白 Kubai",
+          "handle": "@Kubai087",
+          "title": "图标内框的等距圆角",
+          "published": "2026-11-28",
+          "url": "https://x.com/Kubai087/status/2126693747945873881",
+          "retrievedAt": "2026-11-30",
+          "verification": "已通过 FxTwitter 逐条读取原帖文本",
+          "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2126693747945873881",
+          "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+          "originalCreator": "Dnzzk2",
+          "originalCreatorUrl": "https://x.com/Dnzzk2/status/2126692843112772022"
+        }
+      ],
       "tags": [
         "圆角",
         "布局",
         "CSS"
       ],
       "summary": "为卡片、面板和控件约定圆角；遇到等距嵌套，再按间距计算内层半径。",
-      "definition": "当一个圆角容器包住另一个元素时，内层圆角应随内缩距离变小。对于等距内缩的普通圆角，内圆角 r = 外圆角 R − 间距 p。这样转角处的留白才会与直边处一样均匀。",
+      "definition": "当一个圆角容器包住另一个元素时，内层圆角应随内缩距离变小。对于等距内缩的普通圆角，内圆角 r = 外圆角 R − 间距 p。这样转角处的留白才会与直边处一样均匀。在图标点评中，Kubai 用白色内框演示了这个算法，可对照原图与批注查看两道圆弧的间距。",
       "when": "表单、嵌套面板、图片容器，以及带有内层按钮的卡片。",
       "steps": [
         "先从项目的圆角变量中选取容器半径，再按内缩距离计算内层圆角。",
@@ -56,8 +72,7 @@
       "promptSourceUrls": [
         "https://x.com/Kubai087/status/2115469767650021796"
       ],
-      "episode": "004",
-      "secondarySources": []
+      "episode": "004"
     },
     {
       "id": "design-tokens",
@@ -364,6 +379,34 @@
           "verification": "已通过 FxTwitter 逐条读取原帖文本",
           "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2124511000015859990",
           "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。"
+        },
+        {
+          "id": "2126237506362622019",
+          "author": "枯白 Kubai",
+          "handle": "@Kubai087",
+          "title": "主内容滑开露出侧栏",
+          "published": "2026-11-27",
+          "url": "https://x.com/Kubai087/status/2126237506362622019",
+          "retrievedAt": "2026-11-30",
+          "verification": "已通过 FxTwitter 逐条读取原帖文本",
+          "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2126237506362622019",
+          "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+          "originalCreator": "Batuhan",
+          "originalCreatorUrl": "https://x.com/batukrskl/status/2126094700218294448"
+        },
+        {
+          "id": "2126884429918503170",
+          "author": "枯白 Kubai",
+          "handle": "@Kubai087",
+          "title": "折叠表单的连续过渡",
+          "published": "2026-11-29",
+          "url": "https://x.com/Kubai087/status/2126884429918503170",
+          "retrievedAt": "2026-11-30",
+          "verification": "已通过 FxTwitter 逐条读取原帖文本",
+          "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2126884429918503170",
+          "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+          "originalCreator": "Albert Dugba 🇬🇭",
+          "originalCreatorUrl": "https://x.com/albertdugba__/status/2126654430003282056"
         }
       ],
       "tags": [
@@ -372,7 +415,7 @@
         "交互"
       ],
       "summary": "状态变了，用户仍然知道自己刚刚操作了什么。",
-      "definition": "界面连续性让用户在状态切换时保留对元素身份、位置和关系的理解。例如按钮展开成菜单时，菜单从触发位置生长出来，比远处突然出现一个面板更容易追踪。Kubai 在教程演示中保留了光标。镜头快速切换时，观看者可以跟着指针找到下一处操作。",
+      "definition": "界面连续性让用户在状态切换时保留对元素身份、位置和关系的理解。例如按钮展开成菜单时，菜单从触发位置生长出来，比远处突然出现一个面板更容易追踪。Kubai 在教程演示中保留了光标。镜头快速切换时，观看者可以跟着指针找到下一处操作。Batuhan 的侧栏示例让主内容滑开，露出原地的侧栏。Albert Dugba 的折叠表单则让新字段随容器展开而入场。",
       "when": "菜单、抽屉、手风琴、详情展开，以及其他会改变空间关系的交互。",
       "steps": [
         "识别状态变化前后仍然属于同一个对象的元素。",
@@ -941,13 +984,27 @@
         "discoveryUrl": "https://teapawt.org/Kubai087?cursor=DAAHCgABHXX4BJo%5F%5FtMLAAIAAAATMjExNDY2MDUxMjU2NzA3OTI3OAgAAwAAAAIAAA",
         "episode": 1
       },
+      "secondarySources": [
+        {
+          "id": "2126556785117147435",
+          "author": "枯白 Kubai",
+          "handle": "@Kubai087",
+          "title": "可按压的图标展示台",
+          "published": "2026-11-28",
+          "url": "https://x.com/Kubai087/status/2126556785117147435",
+          "retrievedAt": "2026-11-30",
+          "verification": "已通过 FxTwitter 逐条读取原帖文本",
+          "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2126556785117147435",
+          "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。"
+        }
+      ],
       "tags": [
         "按钮",
         "拟物",
         "反馈"
       ],
       "summary": "用光影和按压状态，表现可以触碰的表面。",
-      "definition": "按钮的实体感来自明暗、轮廓和按压反馈。原帖将同一语言应用到五种按钮层级，主要动作更突出，次要动作逐步减轻。",
+      "definition": "按钮的实体感来自明暗、轮廓和按压反馈。原帖将同一语言应用到五种按钮层级，主要动作更突出，次要动作逐步减轻。Kubai 的图标展示台把每个图标做成一枚可按下的键，可观察按下与松开时表面如何变化。",
       "when": "适合层级明确、希望建立触觉反馈的编辑器和播放器。",
       "steps": [
         "给主要操作保留最强对比。",
@@ -967,8 +1024,7 @@
       "promptSourceUrls": [
         "https://x.com/Kubai087/status/2114378773655326873"
       ],
-      "episode": "001",
-      "secondarySources": []
+      "episode": "001"
     },
     {
       "id": "cascade-safe-zone",
@@ -1692,6 +1748,20 @@
           "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
           "originalCreator": "Yuki Masaki",
           "originalCreatorUrl": "https://x.com/_youmaro/status/2125459492406186305"
+        },
+        {
+          "id": "2126626256167055736",
+          "author": "枯白 Kubai",
+          "handle": "@Kubai087",
+          "title": "图标按钮的视觉留白",
+          "published": "2026-11-28",
+          "url": "https://x.com/Kubai087/status/2126626256167055736",
+          "retrievedAt": "2026-11-30",
+          "verification": "已通过 FxTwitter 逐条读取原帖文本",
+          "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2126626256167055736",
+          "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+          "originalCreator": "Nil . Dev .",
+          "originalCreatorUrl": "https://x.com/Nil_phy_dreamer/status/2126341527324532928"
         }
       ],
       "tags": [
@@ -1700,7 +1770,7 @@
         "对齐"
       ],
       "summary": "元素的几何中心与看起来的中心有时不在同一处。",
-      "definition": "尖角、不对称轮廓和字形的视觉重量会偏离边界框中心。原帖推荐观察模糊后的形状，抓住较大的明暗区域再微调。Yuki Masaki 的演示把按钮内的图标和文字模糊成一团，再比较它与左右圆弧之间的空隙，据此微调内边距或内容位置。",
+      "definition": "尖角、不对称轮廓和字形的视觉重量会偏离边界框中心。原帖推荐观察模糊后的形状，抓住较大的明暗区域再微调。Yuki Masaki 的演示把按钮内的图标和文字模糊成一团，再比较它与左右圆弧之间的空隙，据此微调内边距或内容位置。带图标的中文按钮还要看图形自身的留白：图形没有填满图标框时，可略微收窄图标侧内边距，再与文字侧比较。",
       "when": "适合三角播放图标、文字与图标并排以及不规则品牌标志。",
       "steps": [
         "先用几何对齐建立基线。",
@@ -2486,6 +2556,109 @@
         "https://vibedesign.tips/zh/025-hover-timing/"
       ],
       "episode": "025",
+      "secondarySources": []
+    },
+    {
+      "id": "overlay-positioning",
+      "topic": "components",
+      "title": "浮层避让",
+      "english": "Overlay collision handling",
+      "category": "technique",
+      "visual": "cascade",
+      "source": {
+        "id": "2127034023092605166",
+        "author": "枯白 Kubai",
+        "handle": "@Kubai087",
+        "title": "浮层避让",
+        "published": "2026-11-29",
+        "url": "https://x.com/Kubai087/status/2127034023092605166",
+        "retrievedAt": "2026-11-30",
+        "verification": "已通过 FxTwitter 逐条读取原帖文本",
+        "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2127034023092605166",
+        "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+        "episode": 26
+      },
+      "tags": [
+        "菜单",
+        "提示框",
+        "浮层定位",
+        "滚动",
+        "视窗"
+      ],
+      "summary": "按钮靠近屏幕边缘时，让菜单换到有空间的一侧；两侧都放不下时，让菜单内部滚动。",
+      "definition": "列表最后一行的菜单向下打开，可能只剩一行可见。定位时先量触发按钮四周的可用空间，还要扣除固定顶栏和底栏占用的高度。菜单翻到上方后，提示箭头也要重新指向触发位置。",
+      "when": "检查长菜单、靠边的工具提示，以及窄屏上带固定操作行的弹窗时。",
+      "steps": [
+        "在列表最后一行打开菜单。下方空间不足时翻到上方，再检查菜单和触发器之间的距离。",
+        "上下都放不下时给菜单留出屏幕边距，限制容器高度并允许内部滚动。",
+        "把弹窗正文换成长内容，确认标题和底部操作始终可见。滚动页面、调整窗口尺寸，再检查提示框是否被固定栏盖住。"
+      ],
+      "avoid": "只提高浮层的层级。位置已经超出屏幕时，再高的层级也看不到最后一项。",
+      "related": [
+        "overlay-choice",
+        "hover-timing",
+        "cascade-safe-zone"
+      ],
+      "number": "46",
+      "contentType": "editorial-explanation",
+      "prompt": "Check the overlay components my product already has (menus and dropdowns, popovers, tooltips, toasts and dialogs), find where each one breaks at the extremes (by an edge of the window, low on a long page, under a sticky header, above a fixed bottom bar, with long content), and fix the cause in the component, so every place that uses it gets the fix. Diagnose first, and change only what I approve. Work inside my code and components, and do not add a dependency without asking. Every value below is a default to start from.\n\n0. Diagnose\n- List each overlay component, where it is defined (my own, or a library: Floating UI, Radix, MUI, Ant Design), and how it is placed today: preferred side, offset, whether it flips, shifts or caps its height, what it measures against, whether it is rendered in a portal, and when it places itself again.\n- Find what stays fixed on screen (sticky headers, bottom bars) and any clipping or scrolling container between an overlay and the window.\n- Find the places where each one fails: the last rows of a long list, the right end of a header, inside a scrolling panel, a dialog with its longest content. Trace each failure to its cause in the component, not to the page it shows up on.\n\n1. The room\n- Every overlay stays inside the window less 16px on each side. In the page, also less the sticky header and any fixed bottom bar; modal layers cover the bars. Render overlays in a portal.\n- Place it again on open, on scroll, on resize and when its own size changes, not once only.\n\n2. Menus and dropdowns\n- 8px from the trigger. When the preferred side has no room, flip to the other side, then shift along it into the room.\n- When it is still too tall, cap it to the room and let it scroll inside.\n- When the page scrolls while the pointer is outside the menu, fade it out and close it.\n- With Floating UI: offset(8), flip, shift and size with padding 16, and autoUpdate.\n\n3. Dialogs\n- No taller than the window less 16px. The title bar and the button bar stay put; only the content between them scrolls, with a 1px line where it passes under them.\n- Where the content is often long, suggest a side drawer on desktop and a full-width bottom sheet on phones, and ask me before changing.\n\n4. Tooltips\n- By an edge, flip to the opposite side or shift along it; the arrow keeps pointing at the trigger.\n- With an arrow, choose among 8 placements (above, below, left, right and the four corners) by the room on each side.\n- A tooltip that follows the pointer sits clear of the cursor, moves to its other side by an edge, and comes back only once the pointer is 24px further in.\n\n5. Fixed bars\n- No overlay, tooltips above all, covers a sticky header or a bottom bar. Toasts sit 16px above the bottom bar. An overlay whose trigger scrolls under the header hides with it.\n\n6. Report and check\n- Before changing anything, give me one table, one row per component: | Component | Used in | Today | Cases that fail | Cause | Fix | Values |. Ask me which rows to change.\n- Afterwards, go back to every failing case and check that it opens whole, inside the room.",
+      "promptAuthor": "@Kubai087",
+      "promptKind": "original",
+      "promptSourceUrls": [
+        "https://x.com/Kubai087/status/2127034293885321653"
+      ],
+      "episode": "026",
+      "secondarySources": []
+    },
+    {
+      "id": "visual-reference-rating",
+      "topic": "visual",
+      "title": "视觉参考评分",
+      "english": "Rating visual references",
+      "category": "technique",
+      "visual": "optical",
+      "source": {
+        "id": "2126909999192641801",
+        "author": "枯白 Kubai",
+        "handle": "@Kubai087",
+        "title": "为视觉参考评分",
+        "published": "2026-11-29",
+        "url": "https://x.com/Kubai087/status/2126909999192641801",
+        "retrievedAt": "2026-11-30",
+        "verification": "已通过 FxTwitter 逐条读取原帖文本",
+        "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2126909999192641801",
+        "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+        "originalCreator": "River Marchand",
+        "originalCreatorUrl": "https://x.com/Riyvir/status/2126768135512748128"
+      },
+      "tags": [
+        "视觉方向",
+        "图标",
+        "设计沟通",
+        "参考图"
+      ],
+      "summary": "给参考图打分时写下喜欢哪一处，把笼统的风格偏好变成可讨论的设计选择。",
+      "definition": "两个客户都喜欢同一枚图标，一个看重轮廓，另一个看重材质。Kubai 接图标委托时，请客户给喜欢的参考打 1–5 星并写理由，再从重复出现的理由里找方向。",
+      "when": "新项目开始时，团队对“简洁”“有质感”等词有不同理解，需要先对齐视觉方向。",
+      "steps": [
+        "让参与者各自挑几张参考，为每张打分并圈出影响判断的细节。",
+        "把理由按颜色、轮廓、排版或材质放在一起，找出多次出现的偏好。",
+        "用这些偏好做一版小样，再请对方对照参考说明哪些值得保留。"
+      ],
+      "avoid": "只算平均分。两张同分的参考可能受欢迎的原因完全不同。",
+      "related": [
+        "icon-simplification",
+        "skeuomorphism"
+      ],
+      "number": "47",
+      "contentType": "editorial-explanation",
+      "prompt": "我接 Icon 的时候，习惯于让客户找一些他们喜欢的参考，并打 1-5 星、附上喜欢的原因。",
+      "promptAuthor": "@Kubai087",
+      "promptKind": "instructions",
+      "promptSourceUrls": [
+        "https://x.com/Kubai087/status/2126909999192641801"
+      ],
+      "episode": null,
       "secondarySources": []
     }
   ]

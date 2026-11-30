@@ -33,6 +33,20 @@
       "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
       "originalCreator": "Yuki Masaki",
       "originalCreatorUrl": "https://x.com/_youmaro/status/2125459492406186305"
+    },
+    {
+      "id": "2126626256167055736",
+      "author": "枯白 Kubai",
+      "handle": "@Kubai087",
+      "title": "图标按钮的视觉留白",
+      "published": "2026-11-28",
+      "url": "https://x.com/Kubai087/status/2126626256167055736",
+      "retrievedAt": "2026-11-30",
+      "verification": "已通过 FxTwitter 逐条读取原帖文本",
+      "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2126626256167055736",
+      "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+      "originalCreator": "Nil . Dev .",
+      "originalCreatorUrl": "https://x.com/Nil_phy_dreamer/status/2126341527324532928"
     }
   ],
   "tags": [
@@ -41,7 +55,7 @@
     "对齐"
   ],
   "summary": "元素的几何中心与看起来的中心有时不在同一处。",
-  "definition": "尖角、不对称轮廓和字形的视觉重量会偏离边界框中心。原帖推荐观察模糊后的形状，抓住较大的明暗区域再微调。Yuki Masaki 的演示把按钮内的图标和文字模糊成一团，再比较它与左右圆弧之间的空隙，据此微调内边距或内容位置。",
+  "definition": "尖角、不对称轮廓和字形的视觉重量会偏离边界框中心。原帖推荐观察模糊后的形状，抓住较大的明暗区域再微调。Yuki Masaki 的演示把按钮内的图标和文字模糊成一团，再比较它与左右圆弧之间的空隙，据此微调内边距或内容位置。带图标的中文按钮还要看图形自身的留白：图形没有填满图标框时，可略微收窄图标侧内边距，再与文字侧比较。",
   "when": "适合三角播放图标、文字与图标并排以及不规则品牌标志。",
   "steps": [
     "先用几何对齐建立基线。",

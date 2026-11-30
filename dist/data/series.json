@@ -539,6 +539,26 @@
       "entries": [
         "hover-timing"
       ]
+    },
+    {
+      "number": "026",
+      "title": "浮层避让",
+      "source": {
+        "id": "2127034023092605166",
+        "author": "枯白 Kubai",
+        "handle": "@Kubai087",
+        "title": "浮层避让",
+        "published": "2026-11-29",
+        "url": "https://x.com/Kubai087/status/2127034023092605166",
+        "retrievedAt": "2026-11-30",
+        "verification": "已通过 FxTwitter 逐条读取原帖文本",
+        "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2127034023092605166",
+        "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+        "episode": 26
+      },
+      "entries": [
+        "overlay-positioning"
+      ]
     }
   ]
 }

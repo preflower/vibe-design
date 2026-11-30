@@ -7,13 +7,14 @@ export const expandedEntries = [
     "category": "technique",
     "visual": "tactile",
     "source": "s001",
+    "secondarySources": ["iconDeck"],
     "tags": [
       "按钮",
       "拟物",
       "反馈"
     ],
     "summary": "用光影和按压状态，表现可以触碰的表面。",
-    "definition": "按钮的实体感来自明暗、轮廓和按压反馈。原帖将同一语言应用到五种按钮层级，主要动作更突出，次要动作逐步减轻。",
+    "definition": "按钮的实体感来自明暗、轮廓和按压反馈。原帖将同一语言应用到五种按钮层级，主要动作更突出，次要动作逐步减轻。Kubai 的图标展示台把每个图标做成一枚可按下的键，可观察按下与松开时表面如何变化。",
     "when": "适合层级明确、希望建立触觉反馈的编辑器和播放器。",
     "steps": [
       "给主要操作保留最强对比。",
@@ -404,14 +405,14 @@ export const expandedEntries = [
     "category": "technique",
     "visual": "optical",
     "source": "optical",
-    "secondarySources": ["opticalButton"],
+    "secondarySources": ["opticalButton","buttonPadding"],
     "tags": [
       "图标",
       "视觉重心",
       "对齐"
     ],
     "summary": "元素的几何中心与看起来的中心有时不在同一处。",
-    "definition": "尖角、不对称轮廓和字形的视觉重量会偏离边界框中心。原帖推荐观察模糊后的形状，抓住较大的明暗区域再微调。Yuki Masaki 的演示把按钮内的图标和文字模糊成一团，再比较它与左右圆弧之间的空隙，据此微调内边距或内容位置。",
+    "definition": "尖角、不对称轮廓和字形的视觉重量会偏离边界框中心。原帖推荐观察模糊后的形状，抓住较大的明暗区域再微调。Yuki Masaki 的演示把按钮内的图标和文字模糊成一团，再比较它与左右圆弧之间的空隙，据此微调内边距或内容位置。带图标的中文按钮还要看图形自身的留白：图形没有填满图标框时，可略微收窄图标侧内边距，再与文字侧比较。",
     "when": "适合三角播放图标、文字与图标并排以及不规则品牌标志。",
     "steps": [
       "先用几何对齐建立基线。",
@@ -675,5 +676,25 @@ export const expandedEntries = [
     steps: ['先横穿工具栏，再停在一个按钮上。作者示例让首次打开等待 300–500ms，一旦打开，移到同组相邻按钮就立刻换成对应提示。','按遮挡范围调整等待时间。单行解释可以较快出现，大张预览卡可从 500ms 起试，观察是否会挡住用户正要点击的内容。','把指针从触发器移向资料卡，检查两者之间的空隙。用透明区域连通路径，并在离开时保留 150–300ms 的返回时间。','另外用键盘和触屏走一遍，确保悬停中提供的信息也能通过聚焦或点按取得。'],
     avoid: '把同一个计时器套在所有交互上，导致同组提示反复等待，或光标还没到达浮层就关闭。',
     related: ['cascade-safe-zone','overlay-choice','motion-easing']
+  },
+  {
+    id: 'overlay-positioning', topic: 'components', title: '浮层避让', english: 'Overlay collision handling', category: 'technique', visual: 'cascade', source: 's026',
+    tags: ['菜单','提示框','浮层定位','滚动','视窗'],
+    summary: '按钮靠近屏幕边缘时，让菜单换到有空间的一侧；两侧都放不下时，让菜单内部滚动。',
+    definition: '列表最后一行的菜单向下打开，可能只剩一行可见。定位时先量触发按钮四周的可用空间，还要扣除固定顶栏和底栏占用的高度。菜单翻到上方后，提示箭头也要重新指向触发位置。',
+    when: '检查长菜单、靠边的工具提示，以及窄屏上带固定操作行的弹窗时。',
+    steps: ['在列表最后一行打开菜单。下方空间不足时翻到上方，再检查菜单和触发器之间的距离。','上下都放不下时给菜单留出屏幕边距，限制容器高度并允许内部滚动。','把弹窗正文换成长内容，确认标题和底部操作始终可见。滚动页面、调整窗口尺寸，再检查提示框是否被固定栏盖住。'],
+    avoid: '只提高浮层的层级。位置已经超出屏幕时，再高的层级也看不到最后一项。',
+    related: ['overlay-choice','hover-timing','cascade-safe-zone']
+  },
+  {
+    id: 'visual-reference-rating', topic: 'visual', title: '视觉参考评分', english: 'Rating visual references', category: 'technique', visual: 'optical', source: 'ratedReferences',
+    tags: ['视觉方向','图标','设计沟通','参考图'],
+    summary: '给参考图打分时写下喜欢哪一处，把笼统的风格偏好变成可讨论的设计选择。',
+    definition: '两个客户都喜欢同一枚图标，一个看重轮廓，另一个看重材质。Kubai 接图标委托时，请客户给喜欢的参考打 1–5 星并写理由，再从重复出现的理由里找方向。',
+    when: '新项目开始时，团队对“简洁”“有质感”等词有不同理解，需要先对齐视觉方向。',
+    steps: ['让参与者各自挑几张参考，为每张打分并圈出影响判断的细节。','把理由按颜色、轮廓、排版或材质放在一起，找出多次出现的偏好。','用这些偏好做一版小样，再请对方对照参考说明哪些值得保留。'],
+    avoid: '只算平均分。两张同分的参考可能受欢迎的原因完全不同。',
+    related: ['icon-simplification','skeuomorphism']
   }
 ];

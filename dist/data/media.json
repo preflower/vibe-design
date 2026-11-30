@@ -1080,5 +1080,151 @@
       "localVideoHeight": 960,
       "localVideoBytes": 2198558
     }
+  ],
+  "2127034023092605166": [
+    {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2127029491721736192/vid/avc1/480x640/F_KjpDt1wv2w7_JC.mp4?tag=29",
+      "poster": "/assets/source-media/2127034023092605166-1.jpg?v=d445220ef78da91f",
+      "posterSource": "https://pbs.twimg.com/amplify_video_thumb/2127029491721736192/img/hYYJ8fiRc8hMYufL.jpg",
+      "sourceUrl": "https://x.com/Kubai087/status/2127034023092605166",
+      "author": "@Kubai087",
+      "authorName": "枯白 Kubai",
+      "width": 2160,
+      "height": 2880,
+      "alt": "浮层避让",
+      "duration": 65.7,
+      "localVideo": "/assets/source-media/2127029491721736192.mp4?v=9f243789e9239fa9",
+      "localVideoSource": "https://video.twimg.com/amplify_video/2127029491721736192/vid/avc1/480x640/F_KjpDt1wv2w7_JC.mp4?tag=29",
+      "localVideoWidth": 480,
+      "localVideoHeight": 640,
+      "localVideoBytes": 2428304
+    }
+  ],
+  "2126909999192641801": [
+    {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2126768092751790081/vid/avc1/1280x720/N149PbPNs7rAy9Wa.mp4?tag=16",
+      "poster": "/assets/source-media/2126768135512748128-1.jpg?v=a0d01ffdb3efc87e",
+      "posterSource": "https://pbs.twimg.com/amplify_video_thumb/2126768092751790081/img/iqVKZHXxVurKErjj.jpg",
+      "sourceUrl": "https://x.com/Riyvir/status/2126768135512748128",
+      "author": "@Riyvir",
+      "authorName": "River Marchand",
+      "width": 1920,
+      "height": 1080,
+      "alt": "为视觉参考评分",
+      "duration": 54,
+      "localVideo": "/assets/source-media/2126768092751790081.mp4?v=21cd56f9cb5a9d3b",
+      "localVideoSource": "https://video.twimg.com/amplify_video/2126768092751790081/vid/avc1/1280x720/N149PbPNs7rAy9Wa.mp4?tag=16",
+      "localVideoWidth": 1280,
+      "localVideoHeight": 720,
+      "localVideoBytes": 5881336
+    }
+  ],
+  "2126884429918503170": [
+    {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2126654235701891072/vid/avc1/822x720/17AUM2atrYtFMwlp.mp4?tag=29",
+      "poster": "/assets/source-media/2126654430003282056-1.jpg?v=e7bebee432b27f09",
+      "posterSource": "https://pbs.twimg.com/amplify_video_thumb/2126654235701891072/img/MAVWF1rWC8zhVR37.jpg",
+      "sourceUrl": "https://x.com/albertdugba__/status/2126654430003282056",
+      "author": "@albertdugba__",
+      "authorName": "Albert Dugba 🇬🇭",
+      "width": 3776,
+      "height": 3306,
+      "alt": "折叠表单的连续过渡",
+      "duration": 20.753,
+      "localVideo": "/assets/source-media/2126654235701891072.mp4?v=d2f69ba5c22c87ff",
+      "localVideoSource": "https://video.twimg.com/amplify_video/2126654235701891072/vid/avc1/822x720/17AUM2atrYtFMwlp.mp4?tag=29",
+      "localVideoWidth": 822,
+      "localVideoHeight": 720,
+      "localVideoBytes": 219361
+    }
+  ],
+  "2126626256167055736": [
+    {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2126323392588521473/vid/avc1/1224x720/rrY645z_67J-E7Kj.mp4?tag=29",
+      "poster": "/assets/source-media/2126341527324532928-1.jpg?v=eeaa56e32e8be3b8",
+      "posterSource": "https://pbs.twimg.com/amplify_video_thumb/2126323392588521473/img/TXFM1NxRsjc-3qU2.jpg",
+      "sourceUrl": "https://x.com/Nil_phy_dreamer/status/2126341527324532928",
+      "author": "@Nil_phy_dreamer",
+      "authorName": "Nil . Dev .",
+      "width": 3676,
+      "height": 2160,
+      "alt": "图标按钮的视觉留白",
+      "duration": 18.35,
+      "localVideo": "/assets/source-media/2126323392588521473.mp4?v=39b4ae3afd31f10a",
+      "localVideoSource": "https://video.twimg.com/amplify_video/2126323392588521473/vid/avc1/1224x720/rrY645z_67J-E7Kj.mp4?tag=29",
+      "localVideoWidth": 1224,
+      "localVideoHeight": 720,
+      "localVideoBytes": 355357
+    }
+  ],
+  "2126237506362622019": [
+    {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2126094667179532290/vid/avc1/1552x720/YYete3o9R_u04Ssz.mp4?tag=29",
+      "poster": "/assets/source-media/2126094700218294448-1.jpg?v=0cd2ce0b35ccba9f",
+      "posterSource": "https://pbs.twimg.com/amplify_video_thumb/2126094667179532290/img/hEUPET3GYPGjUedd.jpg",
+      "sourceUrl": "https://x.com/batukrskl/status/2126094700218294448",
+      "author": "@batukrskl",
+      "authorName": "Batuhan",
+      "width": 2528,
+      "height": 1172,
+      "alt": "主内容滑开露出侧栏",
+      "duration": 12.633,
+      "localVideo": "/assets/source-media/2126094667179532290.mp4?v=bbf627126d29a946",
+      "localVideoSource": "https://video.twimg.com/amplify_video/2126094667179532290/vid/avc1/1552x720/YYete3o9R_u04Ssz.mp4?tag=29",
+      "localVideoWidth": 1552,
+      "localVideoHeight": 720,
+      "localVideoBytes": 215456
+    }
+  ],
+  "2126556785117147435": [
+    {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2126556175647023104/vid/avc1/552x360/0Qqe2Y18IYZyNrTh.mp4?tag=29",
+      "poster": "/assets/source-media/2126556785117147435-1.jpg?v=728275a7b79c019d",
+      "posterSource": "https://pbs.twimg.com/amplify_video_thumb/2126556175647023104/img/QGpMdkdj59MpeTGo.jpg",
+      "sourceUrl": "https://x.com/Kubai087/status/2126556785117147435",
+      "author": "@Kubai087",
+      "authorName": "枯白 Kubai",
+      "width": 3536,
+      "height": 2304,
+      "alt": "可按压的图标展示台",
+      "duration": 19.216,
+      "localVideo": "/assets/source-media/2126556175647023104.mp4?v=da458471d1aaf456",
+      "localVideoSource": "https://video.twimg.com/amplify_video/2126556175647023104/vid/avc1/552x360/0Qqe2Y18IYZyNrTh.mp4?tag=29",
+      "localVideoWidth": 552,
+      "localVideoHeight": 360,
+      "localVideoBytes": 657447
+    }
+  ],
+  "2126693747945873881": [
+    {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYOHtSja8AA9IBS.png?name=orig",
+      "poster": "/assets/source-media/2126692843112772022-1.png?v=0f308b7c149bdb6d",
+      "posterSource": "https://pbs.twimg.com/media/HYOHtSja8AA9IBS.png?name=orig",
+      "sourceUrl": "https://x.com/Dnzzk2/status/2126692843112772022",
+      "author": "@Dnzzk2",
+      "authorName": "Dnzzk2",
+      "width": 512,
+      "height": 512,
+      "alt": "图标内框的等距圆角"
+    },
+    {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYOIhq9bkAA9trU.jpg?name=orig",
+      "poster": "/assets/source-media/2126693747945873881-1.jpg?v=5d43ea39f954eb84",
+      "posterSource": "https://pbs.twimg.com/media/HYOIhq9bkAA9trU.jpg?name=orig",
+      "sourceUrl": "https://x.com/Kubai087/status/2126693747945873881",
+      "author": "@Kubai087",
+      "authorName": "枯白 Kubai",
+      "width": 1004,
+      "height": 1004,
+      "alt": "图标内框的等距圆角"
+    }
   ]
 }

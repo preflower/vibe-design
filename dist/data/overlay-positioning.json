@@ -1,0 +1,52 @@
+{
+  "id": "overlay-positioning",
+  "topic": "components",
+  "title": "浮层避让",
+  "english": "Overlay collision handling",
+  "category": "technique",
+  "visual": "cascade",
+  "source": {
+    "id": "2127034023092605166",
+    "author": "枯白 Kubai",
+    "handle": "@Kubai087",
+    "title": "浮层避让",
+    "published": "2026-11-29",
+    "url": "https://x.com/Kubai087/status/2127034023092605166",
+    "retrievedAt": "2026-11-30",
+    "verification": "已通过 FxTwitter 逐条读取原帖文本",
+    "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2127034023092605166",
+    "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+    "episode": 26
+  },
+  "tags": [
+    "菜单",
+    "提示框",
+    "浮层定位",
+    "滚动",
+    "视窗"
+  ],
+  "summary": "按钮靠近屏幕边缘时，让菜单换到有空间的一侧；两侧都放不下时，让菜单内部滚动。",
+  "definition": "列表最后一行的菜单向下打开，可能只剩一行可见。定位时先量触发按钮四周的可用空间，还要扣除固定顶栏和底栏占用的高度。菜单翻到上方后，提示箭头也要重新指向触发位置。",
+  "when": "检查长菜单、靠边的工具提示，以及窄屏上带固定操作行的弹窗时。",
+  "steps": [
+    "在列表最后一行打开菜单。下方空间不足时翻到上方，再检查菜单和触发器之间的距离。",
+    "上下都放不下时给菜单留出屏幕边距，限制容器高度并允许内部滚动。",
+    "把弹窗正文换成长内容，确认标题和底部操作始终可见。滚动页面、调整窗口尺寸，再检查提示框是否被固定栏盖住。"
+  ],
+  "avoid": "只提高浮层的层级。位置已经超出屏幕时，再高的层级也看不到最后一项。",
+  "related": [
+    "overlay-choice",
+    "hover-timing",
+    "cascade-safe-zone"
+  ],
+  "number": "46",
+  "contentType": "editorial-explanation",
+  "prompt": "Check the overlay components my product already has (menus and dropdowns, popovers, tooltips, toasts and dialogs), find where each one breaks at the extremes (by an edge of the window, low on a long page, under a sticky header, above a fixed bottom bar, with long content), and fix the cause in the component, so every place that uses it gets the fix. Diagnose first, and change only what I approve. Work inside my code and components, and do not add a dependency without asking. Every value below is a default to start from.\n\n0. Diagnose\n- List each overlay component, where it is defined (my own, or a library: Floating UI, Radix, MUI, Ant Design), and how it is placed today: preferred side, offset, whether it flips, shifts or caps its height, what it measures against, whether it is rendered in a portal, and when it places itself again.\n- Find what stays fixed on screen (sticky headers, bottom bars) and any clipping or scrolling container between an overlay and the window.\n- Find the places where each one fails: the last rows of a long list, the right end of a header, inside a scrolling panel, a dialog with its longest content. Trace each failure to its cause in the component, not to the page it shows up on.\n\n1. The room\n- Every overlay stays inside the window less 16px on each side. In the page, also less the sticky header and any fixed bottom bar; modal layers cover the bars. Render overlays in a portal.\n- Place it again on open, on scroll, on resize and when its own size changes, not once only.\n\n2. Menus and dropdowns\n- 8px from the trigger. When the preferred side has no room, flip to the other side, then shift along it into the room.\n- When it is still too tall, cap it to the room and let it scroll inside.\n- When the page scrolls while the pointer is outside the menu, fade it out and close it.\n- With Floating UI: offset(8), flip, shift and size with padding 16, and autoUpdate.\n\n3. Dialogs\n- No taller than the window less 16px. The title bar and the button bar stay put; only the content between them scrolls, with a 1px line where it passes under them.\n- Where the content is often long, suggest a side drawer on desktop and a full-width bottom sheet on phones, and ask me before changing.\n\n4. Tooltips\n- By an edge, flip to the opposite side or shift along it; the arrow keeps pointing at the trigger.\n- With an arrow, choose among 8 placements (above, below, left, right and the four corners) by the room on each side.\n- A tooltip that follows the pointer sits clear of the cursor, moves to its other side by an edge, and comes back only once the pointer is 24px further in.\n\n5. Fixed bars\n- No overlay, tooltips above all, covers a sticky header or a bottom bar. Toasts sit 16px above the bottom bar. An overlay whose trigger scrolls under the header hides with it.\n\n6. Report and check\n- Before changing anything, give me one table, one row per component: | Component | Used in | Today | Cases that fail | Cause | Fix | Values |. Ask me which rows to change.\n- Afterwards, go back to every failing case and check that it opens whole, inside the room.",
+  "promptAuthor": "@Kubai087",
+  "promptKind": "original",
+  "promptSourceUrls": [
+    "https://x.com/Kubai087/status/2127034293885321653"
+  ],
+  "episode": "026",
+  "secondarySources": []
+}

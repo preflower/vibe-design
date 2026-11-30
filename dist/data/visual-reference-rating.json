@@ -1,0 +1,51 @@
+{
+  "id": "visual-reference-rating",
+  "topic": "visual",
+  "title": "视觉参考评分",
+  "english": "Rating visual references",
+  "category": "technique",
+  "visual": "optical",
+  "source": {
+    "id": "2126909999192641801",
+    "author": "枯白 Kubai",
+    "handle": "@Kubai087",
+    "title": "为视觉参考评分",
+    "published": "2026-11-29",
+    "url": "https://x.com/Kubai087/status/2126909999192641801",
+    "retrievedAt": "2026-11-30",
+    "verification": "已通过 FxTwitter 逐条读取原帖文本",
+    "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2126909999192641801",
+    "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+    "originalCreator": "River Marchand",
+    "originalCreatorUrl": "https://x.com/Riyvir/status/2126768135512748128"
+  },
+  "tags": [
+    "视觉方向",
+    "图标",
+    "设计沟通",
+    "参考图"
+  ],
+  "summary": "给参考图打分时写下喜欢哪一处，把笼统的风格偏好变成可讨论的设计选择。",
+  "definition": "两个客户都喜欢同一枚图标，一个看重轮廓，另一个看重材质。Kubai 接图标委托时，请客户给喜欢的参考打 1–5 星并写理由，再从重复出现的理由里找方向。",
+  "when": "新项目开始时，团队对“简洁”“有质感”等词有不同理解，需要先对齐视觉方向。",
+  "steps": [
+    "让参与者各自挑几张参考，为每张打分并圈出影响判断的细节。",
+    "把理由按颜色、轮廓、排版或材质放在一起，找出多次出现的偏好。",
+    "用这些偏好做一版小样，再请对方对照参考说明哪些值得保留。"
+  ],
+  "avoid": "只算平均分。两张同分的参考可能受欢迎的原因完全不同。",
+  "related": [
+    "icon-simplification",
+    "skeuomorphism"
+  ],
+  "number": "47",
+  "contentType": "editorial-explanation",
+  "prompt": "我接 Icon 的时候，习惯于让客户找一些他们喜欢的参考，并打 1-5 星、附上喜欢的原因。",
+  "promptAuthor": "@Kubai087",
+  "promptKind": "instructions",
+  "promptSourceUrls": [
+    "https://x.com/Kubai087/status/2126909999192641801"
+  ],
+  "episode": null,
+  "secondarySources": []
+}

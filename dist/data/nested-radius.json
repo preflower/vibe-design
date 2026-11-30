@@ -20,13 +20,29 @@
     "discoveryUrl": "https://teapawt.org/Kubai087?cursor=DAAHCgABHXX4BJo%5F%5FyYLAAIAAAATMjExNTcyMjA5Njg5ODk3Nzc5MggAAwAAAAIAAA",
     "episode": 4
   },
+  "secondarySources": [
+    {
+      "id": "2126693747945873881",
+      "author": "枯白 Kubai",
+      "handle": "@Kubai087",
+      "title": "图标内框的等距圆角",
+      "published": "2026-11-28",
+      "url": "https://x.com/Kubai087/status/2126693747945873881",
+      "retrievedAt": "2026-11-30",
+      "verification": "已通过 FxTwitter 逐条读取原帖文本",
+      "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2126693747945873881",
+      "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+      "originalCreator": "Dnzzk2",
+      "originalCreatorUrl": "https://x.com/Dnzzk2/status/2126692843112772022"
+    }
+  ],
   "tags": [
     "圆角",
     "布局",
     "CSS"
   ],
   "summary": "为卡片、面板和控件约定圆角；遇到等距嵌套，再按间距计算内层半径。",
-  "definition": "当一个圆角容器包住另一个元素时，内层圆角应随内缩距离变小。对于等距内缩的普通圆角，内圆角 r = 外圆角 R − 间距 p。这样转角处的留白才会与直边处一样均匀。",
+  "definition": "当一个圆角容器包住另一个元素时，内层圆角应随内缩距离变小。对于等距内缩的普通圆角，内圆角 r = 外圆角 R − 间距 p。这样转角处的留白才会与直边处一样均匀。在图标点评中，Kubai 用白色内框演示了这个算法，可对照原图与批注查看两道圆弧的间距。",
   "when": "表单、嵌套面板、图片容器，以及带有内层按钮的卡片。",
   "steps": [
     "先从项目的圆角变量中选取容器半径，再按内缩距离计算内层圆角。",
@@ -48,6 +64,5 @@
   "promptSourceUrls": [
     "https://x.com/Kubai087/status/2115469767650021796"
   ],
-  "episode": "004",
-  "secondarySources": []
+  "episode": "004"
 }

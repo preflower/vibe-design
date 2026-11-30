@@ -3,7 +3,7 @@ import { expandedEntries } from './expanded.mjs';
 import { sources, series } from './sources.mjs';
 export { sources, series, coverage } from './sources.mjs';
 
-export const updated = '2026-11-27';
+export const updated = '2026-11-30';
 export const origin = 'https://vibe-design.carefulgardenia8.chatgpt.site';
 export const topics = { all:'全部内容', layout:'布局与排版', visual:'视觉表现', components:'交互模式', feedback:'交互反馈', motion:'动效设计', system:'设计系统与规范' };
 export const topicHints = {
@@ -17,9 +17,9 @@ export const topicHints = {
 export const categories = { all: '全部内容', term: '设计术语', style: '设计风格', guideline: '设计规范', technique: '设计技巧' };
 export const entries = [
   {
-    id: 'nested-radius', topic: 'system', title: '嵌套圆角', english: 'Nested radius', category: 'guideline', visual: 'radius', source: 's004', tags: ['圆角','布局','CSS'],
+    id: 'nested-radius', topic: 'system', title: '嵌套圆角', english: 'Nested radius', category: 'guideline', visual: 'radius', source: 's004', secondarySources: ['iconInset'], tags: ['圆角','布局','CSS'],
     summary: '为卡片、面板和控件约定圆角；遇到等距嵌套，再按间距计算内层半径。',
-    definition: '当一个圆角容器包住另一个元素时，内层圆角应随内缩距离变小。对于等距内缩的普通圆角，内圆角 r = 外圆角 R − 间距 p。这样转角处的留白才会与直边处一样均匀。',
+    definition: '当一个圆角容器包住另一个元素时，内层圆角应随内缩距离变小。对于等距内缩的普通圆角，内圆角 r = 外圆角 R − 间距 p。这样转角处的留白才会与直边处一样均匀。在图标点评中，Kubai 用白色内框演示了这个算法，可对照原图与批注查看两道圆弧的间距。',
     when: '表单、嵌套面板、图片容器，以及带有内层按钮的卡片。',
     steps: ['先从项目的圆角变量中选取容器半径，再按内缩距离计算内层圆角。','例如外层 32px、间距 12px，内层使用 20px。','R 小于 p 时用 0 作为下限；圆形、胶囊形和不同形状需要单独判断。'],
     avoid: '给所有层级套同一个大圆角。这个公式适用于等距内缩的圆弧，不能直接保证所有超椭圆轮廓的等距。',
@@ -67,9 +67,9 @@ export const entries = [
     related: ['design-tokens','nested-radius','alignment']
   },
   {
-    id: 'continuity', topic: 'motion', title: '界面连续性', english: 'UI continuity', category: 'guideline', visual: 'continuity', source: 's015', secondarySources: ['continuity','menuAnchor','demoVideo','demoCursor'], tags: ['动效','状态','交互'],
+    id: 'continuity', topic: 'motion', title: '界面连续性', english: 'UI continuity', category: 'guideline', visual: 'continuity', source: 's015', secondarySources: ['continuity','menuAnchor','demoVideo','demoCursor','slidingPanel','accordionForm'], tags: ['动效','状态','交互'],
     summary: '状态变了，用户仍然知道自己刚刚操作了什么。',
-    definition: '界面连续性让用户在状态切换时保留对元素身份、位置和关系的理解。例如按钮展开成菜单时，菜单从触发位置生长出来，比远处突然出现一个面板更容易追踪。Kubai 在教程演示中保留了光标。镜头快速切换时，观看者可以跟着指针找到下一处操作。',
+    definition: '界面连续性让用户在状态切换时保留对元素身份、位置和关系的理解。例如按钮展开成菜单时，菜单从触发位置生长出来，比远处突然出现一个面板更容易追踪。Kubai 在教程演示中保留了光标。镜头快速切换时，观看者可以跟着指针找到下一处操作。Batuhan 的侧栏示例让主内容滑开，露出原地的侧栏。Albert Dugba 的折叠表单则让新字段随容器展开而入场。',
     when: '菜单、抽屉、手风琴、详情展开，以及其他会改变空间关系的交互。',
     steps: ['识别状态变化前后仍然属于同一个对象的元素。','菜单在按钮下方打开时，让缩放原点靠近按钮。若菜单翻到按钮上方，原点也移到菜单下缘。','检查周围内容的变化，并提供减少动态效果的版本。'],
     avoid: '把所有出现和消失都处理成淡入淡出，或者为了过渡延迟用户操作。',

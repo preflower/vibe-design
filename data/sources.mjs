@@ -31,6 +31,13 @@ export const sources = {
   demoVideo: post("2124440619120759238", "2026-11-22", "Vibe Design Tips 发布演示", {retrievedAt:"2026-11-23"}),
   menuPractice: post("2124467225503645764", "2026-11-22", "Leyang 的子菜单斜向移动案例", {retrievedAt:"2026-11-23",originalCreator:"Leyang",originalCreatorUrl:"https://x.com/quanruzhuoxiu/status/2124466296939245649"}),
   readingProgress: post("2126103713727058041", "2026-11-27", "底栏收起时显示阅读进度", {retrievedAt:"2026-11-27"}),
+  s026: post("2127034023092605166", "2026-11-29", "浮层避让", {"retrievedAt": "2026-11-30", "episode": 26}),
+  ratedReferences: post("2126909999192641801", "2026-11-29", "为视觉参考评分", {"retrievedAt": "2026-11-30", "originalCreator": "River Marchand", "originalCreatorUrl": "https://x.com/Riyvir/status/2126768135512748128"}),
+  accordionForm: post("2126884429918503170", "2026-11-29", "折叠表单的连续过渡", {"retrievedAt": "2026-11-30", "originalCreator": "Albert Dugba 🇬🇭", "originalCreatorUrl": "https://x.com/albertdugba__/status/2126654430003282056"}),
+  buttonPadding: post("2126626256167055736", "2026-11-28", "图标按钮的视觉留白", {"retrievedAt": "2026-11-30", "originalCreator": "Nil . Dev .", "originalCreatorUrl": "https://x.com/Nil_phy_dreamer/status/2126341527324532928"}),
+  slidingPanel: post("2126237506362622019", "2026-11-27", "主内容滑开露出侧栏", {"retrievedAt": "2026-11-30", "originalCreator": "Batuhan", "originalCreatorUrl": "https://x.com/batukrskl/status/2126094700218294448"}),
+  iconDeck: post("2126556785117147435", "2026-11-28", "可按压的图标展示台", {"retrievedAt": "2026-11-30"}),
+  iconInset: post("2126693747945873881", "2026-11-28", "图标内框的等距圆角", {"retrievedAt": "2026-11-30", "originalCreator": "Dnzzk2", "originalCreatorUrl": "https://x.com/Dnzzk2/status/2126692843112772022"}),
   s025: post("2125741330328391991", "2026-11-26", "999 个小技巧 · 025：悬停延时", {episode:25, retrievedAt:"2026-11-26"}),
   opticalButton: post("2125461223072485874", "2026-11-25", "用模糊检查按钮内容的视觉中心", {retrievedAt:"2026-11-26",originalCreator:"Yuki Masaki",originalCreatorUrl:"https://x.com/_youmaro/status/2125459492406186305"}),
   s024: post("2125220063301271808", "2026-11-24", "999 个小技巧 · 024：程序化点阵加载", {episode:24, retrievedAt:"2026-11-25"}),
@@ -89,6 +96,7 @@ export const series = [
   { number: "023", title: "移动网页适配", source: sources.s023, entries: ["mobile-web-adaptation"] },
   { number: "024", title: "程序化点阵加载", source: sources.s024, entries: ["dot-grid-loading"] },
   { number: "025", title: "悬停延时", source: sources.s025, entries: ["hover-timing"] },
+  { number: "026", title: "浮层避让", source: sources.s026, entries: ["overlay-positioning"] },
 ];
 
 export const coverage = {
