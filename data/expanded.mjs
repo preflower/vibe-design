@@ -696,5 +696,25 @@ export const expandedEntries = [
     steps: ['让参与者各自挑几张参考，为每张打分并圈出影响判断的细节。','把理由按颜色、轮廓、排版或材质放在一起，找出多次出现的偏好。','用这些偏好做一版小样，再请对方对照参考说明哪些值得保留。'],
     avoid: '只算平均分。两张同分的参考可能受欢迎的原因完全不同。',
     related: ['icon-simplification','skeuomorphism']
+  },
+  {
+    id: 'entrance-motion', topic: 'motion', title: '元素入场动效', english: 'Entrance motion', category: 'technique', visual: 'continuity', source: 's027',
+    tags: ['菜单','回弹','展开','工具栏','入场'],
+    summary: '菜单从按钮一侧展开，先看清内容，再让轮廓轻轻回落到位。',
+    definition: '入场动效交代新内容从哪里来，以及它和原界面是什么关系。菜单可以从触发按钮处展开；工具栏可以先撑开容器，再让内部操作依次出现。容器与内容的起点稍有先后，人眼就能跟上展开的方向。',
+    when: '调整菜单、资料卡、弹窗或工具栏首次出现的瞬间时。',
+    steps: ['先找到触发位置。菜单在按钮下方打开，就把变形原点放在靠近按钮的上缘；翻到上方时同步调整。','让透明度先完成，轮廓再减速到位。小菜单可以略微回弹，大面板减小幅度，文字要尽早可读。','有前后层级时，让背景轻微退后并停稳。用减少动态效果模式再试一次，确保内容仍立即可操作。'],
+    avoid: '让背景和新弹出的面板一起弹动，或让用户等整段动画结束才能点选。',
+    related: ['motion-easing','continuity','overlay-positioning']
+  },
+  {
+    id: 'brand-moodboard', topic: 'visual', title: '品牌氛围板', english: 'Brand moodboard', category: 'technique', visual: 'holo', source: 'shaderMoodboard',
+    tags: ['品牌','参考图','Figma','着色器','视觉方向'],
+    summary: '把同一张素材做成几种处理版本，让团队能具体比较想要的品牌气质。',
+    definition: '氛围板用一组画面讨论颜色、纹理和光感。Kubai 的做法是先选照片，再用 Figma 的着色器调节效果，例如改变动态模糊，让几种视觉方向可以并排比较。',
+    when: '尚未选定视觉风格，需要用少量素材和团队讨论方向时。',
+    steps: ['选一张和产品主题有关的照片，保留原图作参照。','复制成几版，固定构图，每次优先改变一个参数，例如模糊的方向或强度。','把代表性的版本并排放好，记录哪种处理符合品牌，以及它在什么位置适用。'],
+    avoid: '每个版本同时更换照片、配色和效果，导致团队说不清喜欢的究竟是哪一项。',
+    related: ['visual-reference-rating','blurred-color-gradient']
   }
 ];

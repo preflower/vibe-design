@@ -1,0 +1,50 @@
+{
+  "id": "brand-moodboard",
+  "topic": "visual",
+  "title": "品牌氛围板",
+  "english": "Brand moodboard",
+  "category": "technique",
+  "visual": "holo",
+  "source": {
+    "id": "2127269237895115024",
+    "author": "枯白 Kubai",
+    "handle": "@Kubai087",
+    "title": "用着色器探索品牌氛围板",
+    "published": "2026-11-30",
+    "url": "https://x.com/Kubai087/status/2127269237895115024",
+    "retrievedAt": "2026-12-01",
+    "verification": "已通过 FxTwitter 逐条读取原帖文本",
+    "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2127269237895115024",
+    "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。"
+  },
+  "tags": [
+    "品牌",
+    "参考图",
+    "Figma",
+    "着色器",
+    "视觉方向"
+  ],
+  "summary": "把同一张素材做成几种处理版本，让团队能具体比较想要的品牌气质。",
+  "definition": "氛围板用一组画面讨论颜色、纹理和光感。Kubai 的做法是先选照片，再用 Figma 的着色器调节效果，例如改变动态模糊，让几种视觉方向可以并排比较。",
+  "when": "尚未选定视觉风格，需要用少量素材和团队讨论方向时。",
+  "steps": [
+    "选一张和产品主题有关的照片，保留原图作参照。",
+    "复制成几版，固定构图，每次优先改变一个参数，例如模糊的方向或强度。",
+    "把代表性的版本并排放好，记录哪种处理符合品牌，以及它在什么位置适用。"
+  ],
+  "avoid": "每个版本同时更换照片、配色和效果，导致团队说不清喜欢的究竟是哪一项。",
+  "related": [
+    "visual-reference-rating",
+    "blurred-color-gradient"
+  ],
+  "number": "49",
+  "contentType": "editorial-explanation",
+  "prompt": "出效果又快又好。在 Unsplash 找一些漂亮的图片+使用 Shaders 调几个参数，就能很快的输出品牌氛围板",
+  "promptAuthor": "@Kubai087",
+  "promptKind": "instructions",
+  "promptSourceUrls": [
+    "https://x.com/Kubai087/status/2127269237895115024"
+  ],
+  "episode": null,
+  "secondarySources": []
+}

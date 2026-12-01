@@ -1,6 +1,6 @@
 # Vibe Design 完整设计笔记
 
-整理时间: 2026-11-30
+整理时间: 2026-12-01
 
 解释由本站编写。提示词作者按条标注。每条保留原帖与读取方式。请结合项目语义使用，不要将本文当作作者逐字表述。
 
@@ -60,7 +60,7 @@ When done, list every radius you changed as "element: old -> new".
 - 发布: 2026-10-28
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115469767650021796
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2126693747945873881
 
@@ -122,7 +122,7 @@ Design Token 是具有名字的设计决策，例如 surface、text-muted、spac
 - 发布: 2026-11-14
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2121615225816494303
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2123266417671958600
 
@@ -167,7 +167,7 @@ ID: skeuomorphism
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2118582684008251830
 - 案例原作者: Levi Kline (@levibkline)
 - 案例原帖: https://x.com/levibkline/status/2118371924594348505
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -234,7 +234,7 @@ When done, list every radius you changed as "element: old -> new".
 - 发布: 2026-10-28
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115469767650021796
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2124738096772288883
 
@@ -286,7 +286,7 @@ ID: spacing-scale
 - 发布: 2026-11-14
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2121615225816494303
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -395,7 +395,7 @@ Put the frequent, disorienting ones with low cost first. Then ask me which ones 
 - 发布: 2026-11-11
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2120320609255043510
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2118570408953987093, https://x.com/Kubai087/status/2123076115464098210, https://x.com/Kubai087/status/2124440619120759238, https://x.com/Kubai087/status/2124511000015859990, https://x.com/Kubai087/status/2126237506362622019, https://x.com/Kubai087/status/2126884429918503170
 
@@ -521,7 +521,7 @@ For each one I pick, show me a short before and after (values and motion), in my
 - 发布: 2026-11-12
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2120682993563922586
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -646,7 +646,7 @@ For each one I pick, show me a short before and after (values and motion), in my
 - 发布: 2026-11-12
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2120682993563922586
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -808,7 +808,7 @@ These are suggestions; check them against my stack and its versions, and choose 
 - 发布: 2026-11-15
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2121892029403922717
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -913,7 +913,7 @@ Follow the page's light or dark theme and the project's tokens.
 - 发布: 2026-10-27
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115091203465290087
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2115766256913785271
 
@@ -957,7 +957,7 @@ ID: alignment
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115384977227661661
 - 案例原作者: @jaydwivedi_
 - 案例原帖: https://x.com/jaydwivedi_/status/2115379248013717822
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1000,7 +1000,7 @@ ID: typography-scale
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115384977227661661
 - 案例原作者: @jaydwivedi_
 - 案例原帖: https://x.com/jaydwivedi_/status/2115379248013717822
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1051,7 +1051,7 @@ ID: progressive-disclosure
 - 发布: 2026-11-14
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2121615225816494303
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1118,7 +1118,7 @@ with reduced motion keep only the line.
 - 发布: 2026-10-29
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115823717024735708
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1353,7 +1353,7 @@ tokens, and keep the cover exactly as the card is today.
 - 发布: 2026-10-30
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2116198373040759107
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1404,7 +1404,7 @@ ID: semantic-components
 - 发布: 2026-11-14
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2121615225816494303
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1503,7 +1503,7 @@ lg (16px label, u = 16/14 px, so height 45.7px, radius 11.4px, lift shadow
 - 发布: 2026-10-25
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2114378773655326873
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2126556785117147435
 
@@ -1573,7 +1573,7 @@ Keep every timing value as a named constant in one place, and keep the safe-zone
 - 发布: 2026-10-26
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2114729985143677258
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2124467225503645764
 
@@ -1678,7 +1678,7 @@ Follow the page's light or dark theme and the project's tokens.
 - 发布: 2026-10-27
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115091203465290087
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1774,7 +1774,7 @@ Polish the typography in my product with a set of CSS switches. Change only how 
 - 发布: 2026-10-31
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2116555064227811412
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1864,7 +1864,7 @@ Polish the layout of my docs or help center pages: the header, the page list, th
 - 发布: 2026-11-01
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2116911391437443471
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1947,7 +1947,7 @@ Fill in only what is missing, with the design system's existing parts.
 - 发布: 2026-11-03
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2117314098165862612
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -2049,7 +2049,7 @@ Hover brightens the tint by about 14% instead of lifting a shadow.
 - 发布: 2026-11-04
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2117782193108082923
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -2135,7 +2135,7 @@ Define them once, next to the other motion tokens, and use only these:
 - 发布: 2026-11-05
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2118143759984803898
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -2302,7 +2302,7 @@ The bubble rises from about 40px below its place and comes in the material's way
 - 发布: 2026-11-06
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2118508433704169726
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2124870165238354274
 
@@ -2427,7 +2427,7 @@ These are suggestions from what worked in the demo and what each platform offers
 - 发布: 2026-11-08
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2119359092334743735
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 期号说明: 原帖未标数字。根据发布时间、012/014 的顺序与公开系列整理交叉判断为 013。
 
@@ -2568,7 +2568,7 @@ These are suggestions; check them against my stack and its versions, and prefer 
 - 发布: 2026-11-10
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2119831380276523207
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -2687,7 +2687,7 @@ These are suggestions; check them against my stack and its versions, and prefer 
 - 发布: 2026-11-14
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2121449185014845794
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -2806,7 +2806,7 @@ These are suggestions; check them against my stack and its versions, and prefer 
 - 发布: 2026-11-14
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2121449185014845794
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -2955,7 +2955,7 @@ Check these against my stack and versions.
 - 发布: 2026-11-17
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2122492414598459820
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -2998,7 +2998,7 @@ ID: optical-alignment
 - 发布: 2026-11-17
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2122514434069537097
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2125461223072485874, https://x.com/Kubai087/status/2126626256167055736
 
@@ -3040,7 +3040,7 @@ ID: onboarding-preview
 - 发布: 2026-11-10
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2120033693012291853
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -3141,7 +3141,7 @@ Overall: quiet, neutral, precise. Hairlines instead of borders, soft shadows tin
 - 发布: 2026-10-28
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115393082472681875
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -3184,7 +3184,7 @@ ID: icon-states
 - 发布: 2026-11-02
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2117125759487934952
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2124033523195806015, https://x.com/Kubai087/status/2125258824445743576
 
@@ -3243,7 +3243,7 @@ ID: icon-simplification
 - 发布: 2026-10-29
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115674219602452656
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2125378936158704001
 
@@ -3285,7 +3285,7 @@ ID: glass-fallback
 - 发布: 2026-11-05
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2118292026756321720
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -3331,7 +3331,7 @@ ID: graphic-halftone
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2114946376513786234
 - 案例原作者: @simoomdesign
 - 案例原帖: https://x.com/simoomdesign/status/2114628102458663022
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -3406,7 +3406,7 @@ Use my components, or the platform's own controls when I have none. Keep the val
 - 发布: 2026-11-19
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2123217190052827633
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -3531,7 +3531,7 @@ These are suggestions; check them against my stack and versions.
 - 发布: 2026-11-20
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2123579578098536608
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -3572,7 +3572,7 @@ ID: parallax-card
 - 发布: 2026-11-21
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2124108673089986975
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -3714,7 +3714,7 @@ These are suggestions; check them against my stack and its versions, and prefer 
 - 发布: 2026-11-21
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2124170395825873348
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -3865,7 +3865,7 @@ Group the rows by area (opening as an app, taps, bars at the foot, status bar an
 - 发布: 2026-11-24
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2125029129619644704
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2124901875090968996, https://x.com/Kubai087/status/2126103713727058041
 
@@ -4006,7 +4006,7 @@ These are suggestions; check them against my stack and versions.
 - 发布: 2026-11-24
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2125220063301271808
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -4051,7 +4051,7 @@ ID: blurred-color-gradient
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2125089189679259724
 - 案例原作者: Hamad Tanveer
 - 案例原帖: https://x.com/uiux_hamad/status/2124824980726951962
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -4150,7 +4150,7 @@ Then list the shared changes (a hover-intent helper, the library settings) separ
 - 发布: 2026-11-26
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2125741330328391991
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -4224,7 +4224,7 @@ Check the overlay components my product already has (menus and dropdowns, popove
 - 发布: 2026-11-29
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2127034023092605166
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -4269,7 +4269,156 @@ ID: visual-reference-rating
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2126909999192641801
 - 案例原作者: River Marchand
 - 案例原帖: https://x.com/Riyvir/status/2126768135512748128
-- 收录时间: 2026-11-30
+- 收录时间: 2026-12-01
+- 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
+
+笔记解释由本站整理。
+
+---
+
+# 元素入场动效 / Entrance motion
+
+ID: entrance-motion
+分类: 设计技巧
+标签: 菜单, 回弹, 展开, 工具栏, 入场
+
+菜单从按钮一侧展开，先看清内容，再让轮廓轻轻回落到位。
+
+## 来源媒体
+- [视频 · @Kubai087](https://x.com/Kubai087/status/2127553264422129781)
+
+## 解释（本站整理）
+入场动效交代新内容从哪里来，以及它和原界面是什么关系。菜单可以从触发按钮处展开；工具栏可以先撑开容器，再让内部操作依次出现。容器与内容的起点稍有先后，人眼就能跟上展开的方向。
+
+## 适用场景
+调整菜单、资料卡、弹窗或工具栏首次出现的瞬间时。
+
+## 怎么用
+- 先找到触发位置。菜单在按钮下方打开，就把变形原点放在靠近按钮的上缘；翻到上方时同步调整。
+- 让透明度先完成，轮廓再减速到位。小菜单可以略微回弹，大面板减小幅度，文字要尽早可读。
+- 有前后层级时，让背景轻微退后并停稳。用减少动态效果模式再试一次，确保内容仍立即可操作。
+
+## 应避免的问题
+让背景和新弹出的面板一起弹动，或让用户等整段动画结束才能点选。
+
+## 作者原帖指令与提示词（@Kubai087）
+Refine how things come into view in my product: every component and module that appears, opens, expands or is replaced. That covers overlays (menus, submenus, dropdowns, popovers, tooltips, hover cards, dialogs, sheets, drawers, command palettes, previews opened by a click), floating toolbars, toasts and banners, accordions and expanding sections, lists, grids and cards as they load or change, tab panels, and page or route changes. An entrance is never only a fade or a slide: movement, deformation and opacity work together, and so do the elements around the one that enters. A tuning panel shows the key numbers as sliders, set to the defaults below, so I can tune them live on my own screens. Diagnose first, and change only what I approve.
+
+This is a change to my product, not a demo. Work inside my code, on my stack, with my components and motion tokens. Keep what each element shows, where it ends up and what triggers it; change only how it comes in, goes out and moves what is around it. Do not add a dependency without asking. Every value below is a default to start from.
+
+0. Read the product first
+- Find everything that appears or changes in place, and the component behind each: my own, or a library (Radix, Headless UI, Floating UI, MUI, Ant Design, Motion / Framer Motion, React Spring, View Transitions, SwiftUI, Compose).
+- For each, note what triggers it (a button, a row in another menu, hover, a shortcut, a click on content, a text selection, data arriving, navigation), which way it comes from (down, up, a side, an edge of the window, centred, the point clicked), its size, what around it should react, and how it animates today: transform, origin, duration, curve, opacity, and whether a close interrupts an open cleanly.
+- Find the motion tokens (durations, curves, springs), how reduced motion is handled, and my slider, segmented-control and panel components, if any.
+- Tell me in a few lines what you found, then ask me where the tuning panel (section 4) should live: only in development (recommended), behind a toggle, or not at all.
+
+1. Five principles for every entrance
+a. A little bounce, sized to the element. Small things that open from a trigger (menus, popovers, small dialogs, chips) may run a few percent past their end and settle. The larger the element, the less it bounces: about 3% of its size at most for a large window, none for sheets, drawers, full panels and pages. Text never bounces on its own, and the page behind never bounces.
+b. Come from where it was triggered. Put the transform origin on the trigger's side (the corner by the button, the edge by the parent, the point clicked) and start 6-8px back toward it. Squash it along the way it opens, about 0.86 along that axis and 0.96 across it, and turn the squash and the offset with the direction when it flips. An element with no trigger (a centred palette, a page) scales evenly instead; one that slides in from an edge comes from that edge.
+c. Fast, and smaller the faster it is. Use fast-in, slow-out curves: cubic-bezier(0.22, 1, 0.36, 1) by default, cubic-bezier(0.2, 1.45, 0.35, 1) where a small overlay should bounce. Most entrances take 150-360ms. Opacity finishes in about half the transform's time, so the element is fully shown before it settles. The shorter the motion, the smaller its change: a 120ms entrance moves at most 4px and scales from 0.98; a 360ms one may squash to 0.86. Leaving is shorter, about 140-160ms on ease-in, with no bounce.
+d. Related elements move with it. Behind a dialog or preview, the content recedes to scale(0.95) and blurs about 4px over 360ms on cubic-bezier(0.2, 0.9, 0.1, 1), into its own background colour, without a bounce. Elements that share the space make room on the same curve and time as the one entering: the content under an expanding section moves down with its height, list items close up or open a gap, a stack of toasts shifts. An element that continues from one state to the next (a card that opens into a page) moves as one rather than being swapped.
+e. Container first, content after. The surface or container leads; the content inside starts 20-30ms later, sliding in from 4% of the width (6-10px) and from opacity 0.72 or 0; the items of a list or grid follow 20-40ms apart, up to about eight, then the rest together. The lag between the layers gives the give.
+
+2. Measured presets
+a. Menu or dropdown below or above its trigger: origin the corner nearest the trigger; from translateY(-6px) scale(0.96, 0.86), the offset pointing back toward the trigger; transform 360ms cubic-bezier(0.2, 1.45, 0.35, 1) (about 6.6% past the end); opacity 170ms ease.
+b. Submenu to one side: from translateX(-8px) scale(0.88, 0.98) with origin left center when it opens to the right; translateX(8px) and origin right center when it flips left. Same curve and opacity as a.
+c. Panel centred on the window (command palette, search, centred dialog): origin center, from translateY(8px) scale(0.94); a spring with a damping ratio of about 0.68 landing in 180ms (about 5% overshoot), as CSS linear(0, 0.0617, 0.2047, 0.3798, 0.5541, 0.708, 0.8325, 0.9253, 0.9888, 1.0278, 1.0478, 1.0542, 1.0518, 1.0446, 1.0352, 1.0256, 1.0171, 1.01, 1.0047, 1.0011, 1), falling back to 150ms cubic-bezier(0.18, 1.32, 0.32, 1); opacity 80ms ease-out. If it opens more than about 280ms after the key press, show it at once without the entrance.
+d. Window opened by a click on content (link or file preview, image viewer, card detail): origin the point clicked, clamped inside the window; from scale(0.78) on a spring with stiffness 600 and damping 26 (about 540ms, about 3% overshoot in size); opacity 110ms ease-out. The content behind recedes as in principle d. The window's own buttons follow 60ms later from scale(0.7) on a softer spring (stiffness 640, damping 38).
+e. Toolbar over content (text selection, floating actions): no overshoot. The surface fades in over 140ms and settles from translateY(-3px) scale(0.96) over 160ms, both ease. Its material widens from 0 over 240ms, the content area 20ms behind over 260ms, and the buttons slide in from 6-10px to the left, from opacity 0.72, over 280ms starting 30ms in, all on cubic-bezier(0.22, 1, 0.36, 1).
+f. Tooltip and hover card: from the side of the trigger, translate 4px toward it and scale(0.97), 140ms cubic-bezier(0.22, 1, 0.36, 1), opacity 100ms. No bounce.
+g. Accordion or expanding section: the height grows from 0 to its content (interpolate-size: allow-keywords, grid-template-rows from 0fr to 1fr, or a measured height) over 280ms cubic-bezier(0.22, 1, 0.36, 1), and what is below moves with it. The content fades in and slides 6px down, starting 40ms in; the chevron turns on the same curve. Collapsing takes 200ms, the content fading out first.
+h. List, grid or cards loading or changing: items rise 8px and fade in, 30ms apart, about eight at most, the rest together. A new item opens its own height from 0 while the others make room, then fades in; a removed one fades, then closes its gap.
+i. Toast or banner: from the edge it lives on, 12px out and scale(0.96), on a spring with stiffness 600 and damping 30; the toasts already shown shift on the same spring.
+j. Tab panel, sheet, drawer or page change: the outgoing view fades out over 120ms and moves 8px away from the direction of travel; the incoming one comes 8px from that direction over 240ms on cubic-bezier(0.22, 1, 0.36, 1), opacity 160ms. Sheets and drawers slide from their edge with no overshoot, the page behind receding as in principle d.
+
+3. Rules for every one
+- Animate transform and opacity (and heights or widths where the layout must move), and clear will-change when the motion ends.
+- A close or a new open interrupts the running motion from where it is, never from its start; opening and closing quickly never leaves an element stuck part-way, half transparent or in the wrong place.
+- When an element is already placed with a transform (centring with translate(-50%)), add the entrance on top of it (the Web Animations API with composite: 'add') so it lands where it was.
+- Springs: in CSS, sample the spring into linear() so it runs on the compositor. Libraries that take stiffness and damping (Motion, React Spring) use the numbers above with mass 1; SwiftUI and Compose take the damping ratio and a duration or response.
+- Reduced motion: no squash, offset, stagger or bounce; opacity only, and layout changes happen at once.
+
+4. The tuning panel
+- A small floating panel that tunes the entrances live on my real screens. A tab for each kind my product uses (the presets in section 2); under the tabs, one row per value: its name, a slider with the default marked on the track, and the value with its unit in a box.
+- Rows, defaults and ranges:
+  - Menu: Squash, the height it starts at, 0.86 (0.5-1); Offset 6px (0-24); Bounce, the curve's overshoot: cubic-bezier(0.2, y1, 0.35, 1) with y1 1.45 (1-2.2), shown as its overshoot, +6.6% (0-33%).
+  - Submenu: Squash, the width it starts at, 0.88 (0.5-1); Offset 8px (0-24); Bounce as for menus.
+  - Panel: Start scale 0.94 (0.6-1); Damping ratio 0.68 (0.35-1).
+  - Preview: Start scale 0.78 (0.5-1); Damping 26 at stiffness 600 (16-50).
+  - Toolbar: Lag, how far the buttons trail the surface, 30ms (0-120), the content area trailing by two thirds of it; Slide 10px (0-40).
+  - For the other kinds: Duration, Offset and Stagger, at the values above.
+  - On every tab: Speed, a factor on every duration, 1 (0.5-2).
+- Beside the tabs, a speed switch (1x and 0.25x) and a Replay button that plays the current element again at that speed; letting go of a slider replays it too. A Reset button, shown only once something has moved, puts the kind back to its defaults.
+- Under the rows, the curve: progress over time, with the overshoot's peak marked and its time in ms; it changes as the sliders move.
+- The panel writes the same motion tokens the components read, and a Copy button copies the current values in my project's token format, so what I settle on goes back into the code.
+- Use my slider and segmented-control components if I have them; otherwise a plain range input with an outlined track filled up to the value, an upright handle and a number box beside it, and tabs with a sliding knob.
+
+5. The report
+Before changing anything, give me one table, one row per element:
+| Element | Triggered by, from where | Preset (2a-2j) | Today (transform, origin, duration, curve, what moves around it) | Change |
+Then list the shared changes (motion tokens, a spring helper, a stagger helper, the surface components) separately from the per-element ones. Ask me which rows to change, and change only those.
+
+6. Check the result
+- Slow everything down (DevTools' animation panel at 25%) and check each element: it comes from its trigger, squashed along the way it opens, is fully visible before it settles, and bounces no more than its size allows.
+- A submenu that flips to the left squashes and offsets from its right edge; a preview grows from the exact point clicked; the page behind never bounces.
+- Content under an accordion, items around a new list entry and stacked toasts move on the same curve as the element that changed, with no jump.
+- Containers lead and their content follows; lists stagger and stop staggering after about eight items.
+- Opening and closing quickly many times never leaves anything stuck, half transparent or in the wrong place.
+- With reduced motion on, everything only fades.
+- Every slider moves its element live; Reset brings back the defaults above.
+
+提示词原文：https://vibedesign.tips/zh/027-elastic-entrances/
+
+## 来源
+- 原帖: https://x.com/Kubai087/status/2127553264422129781
+- 作者: 枯白 Kubai (@Kubai087)
+- 发布: 2026-12-01
+- 读取方式: 已通过 FxTwitter 逐条读取原帖文本
+- 预览接口: https://api.fxtwitter.com/Kubai087/status/2127553264422129781
+- 收录时间: 2026-12-01
+- 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
+
+笔记解释由本站整理。
+
+---
+
+# 品牌氛围板 / Brand moodboard
+
+ID: brand-moodboard
+分类: 设计技巧
+标签: 品牌, 参考图, Figma, 着色器, 视觉方向
+
+把同一张素材做成几种处理版本，让团队能具体比较想要的品牌气质。
+
+## 来源媒体
+- [图片 · @Kubai087](https://x.com/Kubai087/status/2127269237895115024)
+
+## 解释（本站整理）
+氛围板用一组画面讨论颜色、纹理和光感。Kubai 的做法是先选照片，再用 Figma 的着色器调节效果，例如改变动态模糊，让几种视觉方向可以并排比较。
+
+## 适用场景
+尚未选定视觉风格，需要用少量素材和团队讨论方向时。
+
+## 怎么用
+- 选一张和产品主题有关的照片，保留原图作参照。
+- 复制成几版，固定构图，每次优先改变一个参数，例如模糊的方向或强度。
+- 把代表性的版本并排放好，记录哪种处理符合品牌，以及它在什么位置适用。
+
+## 应避免的问题
+每个版本同时更换照片、配色和效果，导致团队说不清喜欢的究竟是哪一项。
+
+## 作者原帖指令与提示词（@Kubai087）
+出效果又快又好。在 Unsplash 找一些漂亮的图片+使用 Shaders 调几个参数，就能很快的输出品牌氛围板
+
+提示词原文：https://x.com/Kubai087/status/2127269237895115024
+
+## 来源
+- 原帖: https://x.com/Kubai087/status/2127269237895115024
+- 作者: 枯白 Kubai (@Kubai087)
+- 发布: 2026-11-30
+- 读取方式: 已通过 FxTwitter 逐条读取原帖文本
+- 预览接口: https://api.fxtwitter.com/Kubai087/status/2127269237895115024
+- 收录时间: 2026-12-01
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。

@@ -31,6 +31,8 @@ export const sources = {
   demoVideo: post("2124440619120759238", "2026-11-22", "Vibe Design Tips 发布演示", {retrievedAt:"2026-11-23"}),
   menuPractice: post("2124467225503645764", "2026-11-22", "Leyang 的子菜单斜向移动案例", {retrievedAt:"2026-11-23",originalCreator:"Leyang",originalCreatorUrl:"https://x.com/quanruzhuoxiu/status/2124466296939245649"}),
   readingProgress: post("2126103713727058041", "2026-11-27", "底栏收起时显示阅读进度", {retrievedAt:"2026-11-27"}),
+  s027: post("2127553264422129781", "2026-12-01", "999 个小技巧 · 027：元素入场动效", {episode:27, retrievedAt:"2026-12-01"}),
+  shaderMoodboard: post("2127269237895115024", "2026-11-30", "用着色器探索品牌氛围板", {retrievedAt:"2026-12-01"}),
   s026: post("2127034023092605166", "2026-11-29", "浮层避让", {"retrievedAt": "2026-11-30", "episode": 26}),
   ratedReferences: post("2126909999192641801", "2026-11-29", "为视觉参考评分", {"retrievedAt": "2026-11-30", "originalCreator": "River Marchand", "originalCreatorUrl": "https://x.com/Riyvir/status/2126768135512748128"}),
   accordionForm: post("2126884429918503170", "2026-11-29", "折叠表单的连续过渡", {"retrievedAt": "2026-11-30", "originalCreator": "Albert Dugba 🇬🇭", "originalCreatorUrl": "https://x.com/albertdugba__/status/2126654430003282056"}),
@@ -97,6 +99,7 @@ export const series = [
   { number: "024", title: "程序化点阵加载", source: sources.s024, entries: ["dot-grid-loading"] },
   { number: "025", title: "悬停延时", source: sources.s025, entries: ["hover-timing"] },
   { number: "026", title: "浮层避让", source: sources.s026, entries: ["overlay-positioning"] },
+  { number: "027", title: "元素入场动效", source: sources.s027, entries: ["entrance-motion"] },
 ];
 
 export const coverage = {

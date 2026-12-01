@@ -1226,5 +1226,39 @@
       "height": 1004,
       "alt": "图标内框的等距圆角"
     }
+  ],
+  "2127553264422129781": [
+    {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2127451382353661952/vid/avc1/480x640/-G1w5QTWijuUK_P8.mp4?tag=29",
+      "poster": "/assets/source-media/2127553264422129781-1.jpg?v=a23eb0a6abab4189",
+      "posterSource": "https://pbs.twimg.com/amplify_video_thumb/2127451382353661952/img/mHaRJtC3QeqjS0Xo.jpg",
+      "sourceUrl": "https://x.com/Kubai087/status/2127553264422129781",
+      "author": "@Kubai087",
+      "authorName": "枯白 Kubai",
+      "width": 2160,
+      "height": 2880,
+      "alt": "菜单、弹窗与工具栏的入场动效",
+      "localVideo": "/assets/source-media/2127451382353661952.mp4?v=2e2eac874422224e",
+      "localVideoSource": "https://video.twimg.com/amplify_video/2127451382353661952/vid/avc1/480x640/-G1w5QTWijuUK_P8.mp4?tag=29",
+      "localVideoWidth": 480,
+      "localVideoHeight": 640,
+      "duration": 37.933,
+      "localVideoBytes": 1096276
+    }
+  ],
+  "2127269237895115024": [
+    {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYWTRtiaUAAswOj.jpg?name=orig",
+      "poster": "/assets/source-media/2127269237895115024-1.jpg?v=a56fec10cf898724",
+      "posterSource": "https://pbs.twimg.com/media/HYWTRtiaUAAswOj.jpg?name=orig",
+      "sourceUrl": "https://x.com/Kubai087/status/2127269237895115024",
+      "author": "@Kubai087",
+      "authorName": "枯白 Kubai",
+      "width": 1026,
+      "height": 1160,
+      "alt": "用参数化效果制作品牌氛围板"
+    }
   ]
 }
