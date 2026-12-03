@@ -377,6 +377,7 @@ export const expandedEntries = [
     "category": "technique",
     "visual": "stack",
     "source": "s019",
+    "secondarySources": ["motionReading"],
     "tags": [
       "滚动",
       "卡片",
@@ -698,7 +699,7 @@ export const expandedEntries = [
     related: ['icon-simplification','skeuomorphism']
   },
   {
-    id: 'entrance-motion', topic: 'motion', title: '元素入场动效', english: 'Entrance motion', category: 'technique', visual: 'continuity', source: 's027',
+    id: 'entrance-motion', topic: 'motion', title: '元素入场动效', english: 'Entrance motion', category: 'technique', visual: 'continuity', source: 's027', secondarySources: ['motionReading'],
     tags: ['菜单','回弹','展开','工具栏','入场'],
     summary: '菜单从按钮一侧展开，先看清内容，再让轮廓轻轻回落到位。',
     definition: '入场动效交代新内容从哪里来，以及它和原界面是什么关系。菜单可以从触发按钮处展开；工具栏可以先撑开容器，再让内部操作依次出现。容器与内容的起点稍有先后，人眼就能跟上展开的方向。',
@@ -716,5 +717,15 @@ export const expandedEntries = [
     steps: ['选一张和产品主题有关的照片，保留原图作参照。','复制成几版，固定构图，每次优先改变一个参数，例如模糊的方向或强度。','把代表性的版本并排放好，记录哪种处理符合品牌，以及它在什么位置适用。'],
     avoid: '每个版本同时更换照片、配色和效果，导致团队说不清喜欢的究竟是哪一项。',
     related: ['visual-reference-rating','blurred-color-gradient']
+  },
+  {
+    id: 'layout-shift', topic: 'layout', title: '布局偏移', english: 'Layout shift', category: 'guideline', visual: 'alignment', source: 's028',
+    tags: ['布局稳定性','加载','数字','表单'],
+    summary: '图片加载、按钮提交或表单报错时，让用户正在读的内容和准备点击的控件留在原位。',
+    definition: '布局偏移指已经显示的元素意外换了位置。例如商品图载入时撑高卡片，原本在指尖下的购买按钮就会向下跳。',
+    when: '测试慢网加载、切换选项或连续提交表单时，发现附近的文字或操作目标跳动。',
+    steps: ['给媒体容器设定宽高比，让封面和最终内容占用同一块空间。','提交时锁住按钮当时的宽度。输入框下的提示与报错共用一行，换文案时保住行高。','计数使用等宽数字，跨位数时预留宽度并右对齐。逐个切换导航项，检查加粗是否挤动相邻文字。'],
+    avoid: '只在加载完成的静态页面上验收。用慢网、校验失败和数字从 99 变为 100 等状态复查。',
+    related: ['loading-states','alignment','continuity']
   }
 ];

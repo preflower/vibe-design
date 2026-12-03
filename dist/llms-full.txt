@@ -1,6 +1,6 @@
 # Vibe Design 完整设计笔记
 
-整理时间: 2026-12-01
+整理时间: 2026-12-03
 
 解释由本站编写。提示词作者按条标注。每条保留原帖与读取方式。请结合项目语义使用，不要将本文当作作者逐字表述。
 
@@ -60,7 +60,7 @@ When done, list every radius you changed as "element: old -> new".
 - 发布: 2026-10-28
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115469767650021796
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2126693747945873881
 
@@ -122,7 +122,7 @@ Design Token 是具有名字的设计决策，例如 surface、text-muted、spac
 - 发布: 2026-11-14
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2121615225816494303
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2123266417671958600
 
@@ -141,6 +141,7 @@ ID: skeuomorphism
 ## 来源媒体
 - [图片 · @levibkline](https://x.com/levibkline/status/2118371924594348505)
 - [图片 · @levibkline](https://x.com/levibkline/status/2118371924594348505)
+- [视频 · @visualexplr](https://x.com/visualexplr/status/2127831833463456181)
 
 ## 解释（本站整理）
 拟物设计借用实体物件的外观线索，让数字界面具有可感知的材质和层次。本站从 Kubai 对 Portrait 界面的点评出发，演示描边、浅渐变和光影怎样共同建立体积。
@@ -167,8 +168,9 @@ ID: skeuomorphism
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2118582684008251830
 - 案例原作者: Levi Kline (@levibkline)
 - 案例原帖: https://x.com/levibkline/status/2118371924594348505
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
+- 相关来源: https://x.com/Kubai087/status/2127944923852988685
 
 笔记解释由本站整理。
 
@@ -234,7 +236,7 @@ When done, list every radius you changed as "element: old -> new".
 - 发布: 2026-10-28
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115469767650021796
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2124738096772288883
 
@@ -286,7 +288,7 @@ ID: spacing-scale
 - 发布: 2026-11-14
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2121615225816494303
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -395,7 +397,7 @@ Put the frequent, disorienting ones with low cost first. Then ask me which ones 
 - 发布: 2026-11-11
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2120320609255043510
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2118570408953987093, https://x.com/Kubai087/status/2123076115464098210, https://x.com/Kubai087/status/2124440619120759238, https://x.com/Kubai087/status/2124511000015859990, https://x.com/Kubai087/status/2126237506362622019, https://x.com/Kubai087/status/2126884429918503170
 
@@ -521,7 +523,7 @@ For each one I pick, show me a short before and after (values and motion), in my
 - 发布: 2026-11-12
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2120682993563922586
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -646,7 +648,7 @@ For each one I pick, show me a short before and after (values and motion), in my
 - 发布: 2026-11-12
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2120682993563922586
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -808,7 +810,7 @@ These are suggestions; check them against my stack and its versions, and choose 
 - 发布: 2026-11-15
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2121892029403922717
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -913,7 +915,7 @@ Follow the page's light or dark theme and the project's tokens.
 - 发布: 2026-10-27
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115091203465290087
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2115766256913785271
 
@@ -957,7 +959,7 @@ ID: alignment
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115384977227661661
 - 案例原作者: @jaydwivedi_
 - 案例原帖: https://x.com/jaydwivedi_/status/2115379248013717822
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1000,7 +1002,7 @@ ID: typography-scale
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115384977227661661
 - 案例原作者: @jaydwivedi_
 - 案例原帖: https://x.com/jaydwivedi_/status/2115379248013717822
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1051,7 +1053,7 @@ ID: progressive-disclosure
 - 发布: 2026-11-14
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2121615225816494303
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1118,7 +1120,7 @@ with reduced motion keep only the line.
 - 发布: 2026-10-29
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115823717024735708
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1353,7 +1355,7 @@ tokens, and keep the cover exactly as the card is today.
 - 发布: 2026-10-30
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2116198373040759107
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1404,7 +1406,7 @@ ID: semantic-components
 - 发布: 2026-11-14
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2121615225816494303
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1503,7 +1505,7 @@ lg (16px label, u = 16/14 px, so height 45.7px, radius 11.4px, lift shadow
 - 发布: 2026-10-25
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2114378773655326873
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2126556785117147435
 
@@ -1573,7 +1575,7 @@ Keep every timing value as a named constant in one place, and keep the safe-zone
 - 发布: 2026-10-26
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2114729985143677258
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2124467225503645764
 
@@ -1678,7 +1680,7 @@ Follow the page's light or dark theme and the project's tokens.
 - 发布: 2026-10-27
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115091203465290087
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1774,7 +1776,7 @@ Polish the typography in my product with a set of CSS switches. Change only how 
 - 发布: 2026-10-31
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2116555064227811412
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1864,7 +1866,7 @@ Polish the layout of my docs or help center pages: the header, the page list, th
 - 发布: 2026-11-01
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2116911391437443471
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1947,7 +1949,7 @@ Fill in only what is missing, with the design system's existing parts.
 - 发布: 2026-11-03
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2117314098165862612
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -2049,7 +2051,7 @@ Hover brightens the tint by about 14% instead of lifting a shadow.
 - 发布: 2026-11-04
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2117782193108082923
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -2135,7 +2137,7 @@ Define them once, next to the other motion tokens, and use only these:
 - 发布: 2026-11-05
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2118143759984803898
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -2302,7 +2304,7 @@ The bubble rises from about 40px below its place and comes in the material's way
 - 发布: 2026-11-06
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2118508433704169726
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2124870165238354274
 
@@ -2427,7 +2429,7 @@ These are suggestions from what worked in the demo and what each platform offers
 - 发布: 2026-11-08
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2119359092334743735
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 期号说明: 原帖未标数字。根据发布时间、012/014 的顺序与公开系列整理交叉判断为 013。
 
@@ -2568,7 +2570,7 @@ These are suggestions; check them against my stack and its versions, and prefer 
 - 发布: 2026-11-10
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2119831380276523207
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -2687,7 +2689,7 @@ These are suggestions; check them against my stack and its versions, and prefer 
 - 发布: 2026-11-14
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2121449185014845794
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -2806,7 +2808,7 @@ These are suggestions; check them against my stack and its versions, and prefer 
 - 发布: 2026-11-14
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2121449185014845794
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -2955,8 +2957,9 @@ Check these against my stack and versions.
 - 发布: 2026-11-17
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2122492414598459820
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
+- 相关来源: https://x.com/Kubai087/status/2127947988446449877
 
 笔记解释由本站整理。
 
@@ -2998,7 +3001,7 @@ ID: optical-alignment
 - 发布: 2026-11-17
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2122514434069537097
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2125461223072485874, https://x.com/Kubai087/status/2126626256167055736
 
@@ -3040,7 +3043,7 @@ ID: onboarding-preview
 - 发布: 2026-11-10
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2120033693012291853
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -3141,7 +3144,7 @@ Overall: quiet, neutral, precise. Hairlines instead of borders, soft shadows tin
 - 发布: 2026-10-28
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115393082472681875
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -3184,7 +3187,7 @@ ID: icon-states
 - 发布: 2026-11-02
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2117125759487934952
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2124033523195806015, https://x.com/Kubai087/status/2125258824445743576
 
@@ -3243,7 +3246,7 @@ ID: icon-simplification
 - 发布: 2026-10-29
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115674219602452656
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2125378936158704001
 
@@ -3285,7 +3288,7 @@ ID: glass-fallback
 - 发布: 2026-11-05
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2118292026756321720
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -3331,7 +3334,7 @@ ID: graphic-halftone
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2114946376513786234
 - 案例原作者: @simoomdesign
 - 案例原帖: https://x.com/simoomdesign/status/2114628102458663022
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -3406,7 +3409,7 @@ Use my components, or the platform's own controls when I have none. Keep the val
 - 发布: 2026-11-19
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2123217190052827633
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -3531,7 +3534,7 @@ These are suggestions; check them against my stack and versions.
 - 发布: 2026-11-20
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2123579578098536608
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -3572,7 +3575,7 @@ ID: parallax-card
 - 发布: 2026-11-21
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2124108673089986975
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -3714,7 +3717,7 @@ These are suggestions; check them against my stack and its versions, and prefer 
 - 发布: 2026-11-21
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2124170395825873348
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -3865,7 +3868,7 @@ Group the rows by area (opening as an app, taps, bars at the foot, status bar an
 - 发布: 2026-11-24
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2125029129619644704
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2124901875090968996, https://x.com/Kubai087/status/2126103713727058041
 
@@ -4006,7 +4009,7 @@ These are suggestions; check them against my stack and versions.
 - 发布: 2026-11-24
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2125220063301271808
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -4051,7 +4054,7 @@ ID: blurred-color-gradient
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2125089189679259724
 - 案例原作者: Hamad Tanveer
 - 案例原帖: https://x.com/uiux_hamad/status/2124824980726951962
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -4150,7 +4153,7 @@ Then list the shared changes (a hover-intent helper, the library settings) separ
 - 发布: 2026-11-26
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2125741330328391991
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -4224,7 +4227,7 @@ Check the overlay components my product already has (menus and dropdowns, popove
 - 发布: 2026-11-29
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2127034023092605166
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -4269,7 +4272,7 @@ ID: visual-reference-rating
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2126909999192641801
 - 案例原作者: River Marchand
 - 案例原帖: https://x.com/Riyvir/status/2126768135512748128
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -4367,6 +4370,8 @@ Then list the shared changes (motion tokens, a spring helper, a stagger helper, 
 - With reduced motion on, everything only fades.
 - Every slider moves its element live; Reset brings back the defaults above.
 
+提示词原文：https://x.com/Kubai087/status/2127571505987162195
+
 提示词原文：https://vibedesign.tips/zh/027-elastic-entrances/
 
 ## 来源
@@ -4375,8 +4380,9 @@ Then list the shared changes (motion tokens, a spring helper, a stagger helper, 
 - 发布: 2026-12-01
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2127553264422129781
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
+- 相关来源: https://x.com/Kubai087/status/2127947988446449877
 
 笔记解释由本站整理。
 
@@ -4418,7 +4424,101 @@ ID: brand-moodboard
 - 发布: 2026-11-30
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2127269237895115024
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
+- 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
+
+笔记解释由本站整理。
+
+---
+
+# 布局偏移 / Layout shift
+
+ID: layout-shift
+分类: 设计规范
+标签: 布局稳定性, 加载, 数字, 表单
+
+图片加载、按钮提交或表单报错时，让用户正在读的内容和准备点击的控件留在原位。
+
+## 来源媒体
+- [视频 · @Kubai087](https://x.com/Kubai087/status/2128290620401697210)
+
+## 解释（本站整理）
+布局偏移指已经显示的元素意外换了位置。例如商品图载入时撑高卡片，原本在指尖下的购买按钮就会向下跳。
+
+## 适用场景
+测试慢网加载、切换选项或连续提交表单时，发现附近的文字或操作目标跳动。
+
+## 怎么用
+- 给媒体容器设定宽高比，让封面和最终内容占用同一块空间。
+- 提交时锁住按钮当时的宽度。输入框下的提示与报错共用一行，换文案时保住行高。
+- 计数使用等宽数字，跨位数时预留宽度并右对齐。逐个切换导航项，检查加粗是否挤动相邻文字。
+
+## 应避免的问题
+只在加载完成的静态页面上验收。用慢网、校验失败和数字从 99 变为 100 等状态复查。
+
+## 作者原帖指令与提示词（@Kubai087）
+Remove layout shift from my product: every place where something already on screen moves after it has appeared, whether because something near it changed size, something was inserted before it, or a font or style arrived late. Text being read gets pushed away; the button about to be pressed moves out from under the pointer. The rule behind every fix is the same: an element takes the same room in every state it can be in (loading, loaded, empty, chosen, busy, done, with an error, translated, in another theme), and changes happen inside that room; where a size really has to change, it eases to the new size instead of jumping. Diagnose first, and change only what I approve.
+
+Work only on my product, with what it already has. This is a change to my code, not a demo, a redesign or a new system:
+- Fix things where they are built: in my shared components, styles and tokens first, so every use gets the fix, then in the screens that build their own.
+- Use my own components, libraries and conventions (my image component, my skeletons, my button, my form field, my tabs, my toast, my design tokens). Use the platform (CSS, HTML attributes) before adding code.
+- Do not add a dependency, a new component library, a skeleton system or a layout-shift monitor unless I ask. Do not change how anything looks or behaves once it has settled; change only how much room it takes while it changes.
+
+0. Read the product first
+Find what changes size or appears after the first paint, and what moves because of it. Look through, at least:
+- Media: images, avatars, logos, thumbnails, background images, video and audio players, iframes and embeds (maps, social posts, payment and video widgets), ad slots, charts and canvases that size themselves after their data arrives, icons that load as images or fonts.
+- Content that loads: lists, tables, grids and feeds; cards; search results and their counts; comment threads; dashboards' widgets; pages that render on the server and change on the client (hydration, feature flags, A/B tests, user-specific content); infinite scroll and "load more"; empty states that turn into content; skeletons and spinners that are replaced.
+- Text: web fonts swapping in; translated strings longer than the original; labels that change ("Follow" / "Following", "Copy" / "Copied", "Show more" / "Show less"); relative times ("just now" / "2 minutes ago"); names and titles that load; text that turns bold or changes size when chosen or hovered; truncation that kicks in late.
+- Numbers: prices and totals, counts and badges (9 becoming 10), likes and views, timers and countdowns, progress percentages, scores, stock or rate figures, chart axes and legends.
+- Controls with states: buttons with loading, success or copied states; toggles such as follow, like, save and subscribe; tabs, segmented controls, navigation and filters marked by weight; dropdowns and selects whose label is the chosen option; chips and tags added or removed; steppers; accordions and "read more"; search fields that widen.
+- Forms: validation errors, helper text, character counters, password-strength meters, success messages, fields that appear depending on another, autofill.
+- Things inserted into the flow: cookie and consent banners, announcement bars, "new posts" bars, install prompts, toasts and alerts placed in the flow, sticky or hiding headers whose height changes, the on-screen keyboard on phones.
+- The page itself: scrollbars appearing, scroll locking for dialogs, layout that changes after a font, a stylesheet or a script arrives, breakpoints decided by script, hover and focus styles that add borders or padding.
+For each, note what triggers it and what moves. If the product runs in a browser, record a page load and the main flows with Chrome DevTools (Performance panel's Layout shifts track; Rendering > Layout shift regions, which flashes what moved) and note the worst ones and the page's CLS. Tell me in a few lines what you found.
+
+1. Fixes, most common and most harmful first
+a. Media. Give every img and video width and height attributes, or its box aspect-ratio and object-fit; give embeds, maps, players, charts and ad slots a fixed size or aspect-ratio before they load. Show my existing placeholder or skeleton in the reserved room (a pale surface, a slow light sweep, or a small blurred preview) and fade the content in over it. Avatars and logos keep their size whether the image loaded or a fallback shows.
+b. Buttons and controls whose label or icon changes. Do not reserve the width of the longest label: the shorter ones would sit in empty room. While the control is busy (saving, sending, following), hold the width it had when pressed, set from its own measured width, and show only a spinner, centred, in place of the label; keep the height too. When it settles on a label of another length (Follow / Following, Save / Saved, Show more / Show less), measure the new label and ease the control's width to it over about 240ms on an ease-out, cross-fading the old label out and the new one in, so what sits beside it glides instead of jumping; with reduced motion, change at once. Controls that flip often (play/pause, like) use labels of about the same length, or change only icon and colour. Where a control's width changes, put it at the end of its row, next to free room, when the layout allows.
+c. Messages under fields. Keep a line under each field that can show one: a hint when there is one, empty room otherwise, replaced by the error in the same place. Counters and strength meters have their room from the start. A message longer than its room wraps inside room planned for it, or goes in a tooltip. Fields that appear depending on another reveal with an animated height, not a jump.
+d. Numbers. Give every number that changes, and every column of numbers, font-variant-numeric: tabular-nums. Where the number of digits can change (9% to 10%, 99+ badges, prices), give its box a min-width in ch for the longest value and right-align it when what follows must stay put. Badges keep one size from 1 to 99+.
+e. Text marked by weight or size. Keep each tab, filter or nav item at its bold width: .tab { display: inline-grid; } .tab::after { content: attr(data-label); font-weight: 700; height: 0; visibility: hidden; overflow: hidden; }, or mark the chosen item with colour, a background, an underline or a variable font's grade instead. Hover and focus never add borders or padding that change size: use outline, box-shadow or a border that is always there but transparent.
+f. Content that loads. Skeletons and placeholders match what replaces them: the same line heights, image ratios and number of rows, using my components in their loading state. Lists that update while being read keep the reader's position (overflow-anchor, or anchor the scroll on the item in view) and add new items at the end or behind a "show new" control. Empty states take about the room of the content that replaces them. What the server renders matches the first client render.
+g. Inserted UI. Banners, cookie notices, "new posts" bars and toasts float over the content, or have their room reserved from the start, or are inserted only below what the reader can see. Sticky headers keep one height; if they shrink on scroll, the content does not move with them.
+h. Fonts. Match the fallback to the web font with @font-face size-adjust, ascent-override, descent-override and line-gap-override (or the font tooling my framework already has), preload the main font, and use font-display: optional where a late font is not worth a jump.
+i. Scrollbars and scroll locking. Use scrollbar-gutter: stable on scrolling elements (html for the page); when a dialog locks scrolling, keep the gutter so the page does not move sideways.
+j. Movement that is meant. An accordion opening, a list item added or removed, toasts stacking: the elements around them should move, so animate that movement (height, grid rows or a transform) on my motion tokens instead of letting it jump.
+
+2. Rules
+- Decide every element's room from its largest state, not its first one; controls whose label changes are the exception (1b).
+- Change size only on purpose, and animate it when it is on purpose.
+- Use transforms and opacity for things that appear or move; they do not push other elements.
+- Never switch an element between display: none and shown inside the flow without reserving its room.
+- Check text against my longest translation, not only the language I write in.
+
+3. The report
+Before changing anything, give me one table, one row per jump:
+| Where | Component | Triggered by | What moves, and how far | Fix (1a-1j) | Shared or local |
+Then list the shared changes (in which components, styles or tokens) separately from the per-screen ones, and say what each shared change also fixes elsewhere. Ask me which rows to change, and change only those.
+
+4. Check the result
+- Throttle the network (Slow 4G) and the CPU, and reload each main page: nothing below an image, an embed, a font or loaded data moves when it arrives.
+- Go through every tab bar, filter and navigation: nothing moves when another item is chosen or hovered.
+- Watch every updating number: nothing beside it moves, including when the number gains a digit.
+- Press every control that changes its label: it keeps its width while busy, and its neighbours glide, never jump, when the label changes.
+- Submit every form with errors and with success: what is below stays put.
+- Open and close dialogs and menus: the page does not move sideways.
+- Try the longest translation and a narrow phone width.
+- Each page's CLS is under 0.1. CLS leaves out shifts that come within half a second of a click or key press, so it does not show a button that widens when pressed, an error that appears on submit or a tab that grows when chosen, though they move what is under the pointer. Check those with Rendering > Layout shift regions on (the main flows should flash nothing) and by eye, one by one.
+
+提示词原文：https://vibedesign.tips/zh/028-layout-shift/
+
+## 来源
+- 原帖: https://x.com/Kubai087/status/2128290620401697210
+- 作者: 枯白 Kubai (@Kubai087)
+- 发布: 2026-12-03
+- 读取方式: 已通过 FxTwitter 逐条读取原帖文本
+- 预览接口: https://api.fxtwitter.com/Kubai087/status/2128290620401697210
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。

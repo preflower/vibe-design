@@ -3,7 +3,7 @@ import { expandedEntries } from './expanded.mjs';
 import { sources, series } from './sources.mjs';
 export { sources, series, coverage } from './sources.mjs';
 
-export const updated = '2026-12-01';
+export const updated = '2026-12-03';
 export const origin = 'https://vibe-design.carefulgardenia8.chatgpt.site';
 export const topics = { all:'全部内容', layout:'布局与排版', visual:'视觉表现', components:'交互模式', feedback:'交互反馈', motion:'动效设计', system:'设计系统与规范' };
 export const topicHints = {
@@ -37,7 +37,7 @@ export const entries = [
     code: ':root {\n  --space-3: 12px;\n  --radius-control: 8px;\n  --color-action: oklch(0.5 0.2 295);\n}\n.button { border-radius: var(--radius-control); }', related: ['spacing-scale','semantic-components']
   },
   {
-    id: 'skeuomorphism', topic: 'visual', title: '拟物设计', english: 'Skeuomorphism', category: 'style', visual: 'skeuo', source: 'skeuo', tags: ['材质','光影','层次'],
+    id: 'skeuomorphism', topic: 'visual', title: '拟物设计', english: 'Skeuomorphism', category: 'style', visual: 'skeuo', source: 'skeuo', secondarySources: ['physicalIndex'], tags: ['材质','光影','层次'],
     summary: '用真实世界的光、边缘和材质，解释一个数字物件。',
     definition: '拟物设计借用实体物件的外观线索，让数字界面具有可感知的材质和层次。本站从 Kubai 对 Portrait 界面的点评出发，演示描边、浅渐变和光影怎样共同建立体积。',
     when: '需要触感的播放器、工具按钮、仪表或具有鲜明性格的小型界面。',

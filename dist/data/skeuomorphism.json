@@ -22,6 +22,22 @@
     "originalCreatorUrl": "https://x.com/levibkline/status/2118371924594348505",
     "relation": "Kubai 引用或点评此帖"
   },
+  "secondarySources": [
+    {
+      "id": "2127944923852988685",
+      "author": "枯白 Kubai",
+      "handle": "@Kubai087",
+      "title": "从书脊、杂志和卡牌提取交互形式",
+      "published": "2026-12-02",
+      "url": "https://x.com/Kubai087/status/2127944923852988685",
+      "retrievedAt": "2026-12-03",
+      "verification": "已通过 FxTwitter 逐条读取原帖文本",
+      "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2127944923852988685",
+      "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+      "originalCreator": "Visual Explorer · 作品设计 @juli_fella",
+      "originalCreatorUrl": "https://x.com/visualexplr/status/2127831833463456181"
+    }
+  ],
   "tags": [
     "材质",
     "光影",
@@ -46,6 +62,5 @@
   "promptAuthor": "vibe-design",
   "promptKind": "editorial",
   "promptSourceUrls": [],
-  "episode": null,
-  "secondarySources": []
+  "episode": null
 }

@@ -15,7 +15,7 @@ const tasks = [
     'mobile-web-adaptation','design-tokens','typography-scale','spacing-scale','nested-radius','continuous-corners','semantic-components','choice-controls','icon-states'
   ] },
   { id:'layout', label:'组织页面内容', hint:'排版、对齐、分组与章节导航', notes:[
-    'bento-grid','typography-scale','spacing-scale','alignment','optical-alignment','mixed-typesetting',
+    'layout-shift','bento-grid','typography-scale','spacing-scale','alignment','optical-alignment','mixed-typesetting',
     'progressive-disclosure','wiki-navigation'
   ] },
   { id:'controls', label:'设计组件与反馈', hint:'选用控件，处理等待、成功和失败', notes:[

@@ -19,6 +19,22 @@
     "discoveryUrl": "https://teapawt.org/Kubai087?cursor=DAAHCgABHXX4BJo%5F%5F%2DsLAAIAAAATMjEyMjU0NDI0NzQ5NjkzNzc2NggAAwAAAAIAAA",
     "episode": 19
   },
+  "secondarySources": [
+    {
+      "id": "2127947988446449877",
+      "author": "枯白 Kubai",
+      "handle": "@Kubai087",
+      "title": "入场与卡片滚动的延伸图解",
+      "published": "2026-12-02",
+      "url": "https://x.com/Kubai087/status/2127947988446449877",
+      "retrievedAt": "2026-12-03",
+      "verification": "已通过 FxTwitter 逐条读取原帖文本",
+      "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2127947988446449877",
+      "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+      "originalCreator": "雷电芽衣",
+      "originalCreatorUrl": "https://x.com/ZacharyZhang/status/2127945353873768523"
+    }
+  ],
   "tags": [
     "滚动",
     "卡片",
@@ -45,6 +61,5 @@
   "promptSourceUrls": [
     "https://x.com/Kubai087/status/2122496665571803155"
   ],
-  "episode": "019",
-  "secondarySources": []
+  "episode": "019"
 }

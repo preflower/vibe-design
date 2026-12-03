@@ -579,6 +579,26 @@
       "entries": [
         "entrance-motion"
       ]
+    },
+    {
+      "number": "028",
+      "title": "消除布局偏移",
+      "source": {
+        "id": "2128290620401697210",
+        "author": "枯白 Kubai",
+        "handle": "@Kubai087",
+        "title": "999 个小技巧 · 028：消除布局偏移",
+        "published": "2026-12-03",
+        "url": "https://x.com/Kubai087/status/2128290620401697210",
+        "retrievedAt": "2026-12-03",
+        "verification": "已通过 FxTwitter 逐条读取原帖文本",
+        "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2128290620401697210",
+        "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+        "episode": 28
+      },
+      "entries": [
+        "layout-shift"
+      ]
     }
   ]
 }

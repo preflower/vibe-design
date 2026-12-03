@@ -1260,5 +1260,45 @@
       "height": 1160,
       "alt": "用参数化效果制作品牌氛围板"
     }
+  ],
+  "2128290620401697210": [
+    {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2128201597784371200/vid/avc1/480x640/S_zv8IEXCC2gkUR1.mp4?tag=29",
+      "poster": "/assets/source-media/2128290620401697210-1.jpg?v=f1f1e63d053da959",
+      "posterSource": "https://pbs.twimg.com/amplify_video_thumb/2128201597784371200/img/J406_oTKXnGUkgCc.jpg",
+      "sourceUrl": "https://x.com/Kubai087/status/2128290620401697210",
+      "author": "@Kubai087",
+      "authorName": "枯白 Kubai",
+      "width": 2160,
+      "height": 2880,
+      "alt": "媒体加载、按钮和数字变化时的布局稳定性",
+      "localVideo": "/assets/source-media/2128201597784371200.mp4?v=ae38eba941698ab6",
+      "localVideoSource": "https://video.twimg.com/amplify_video/2128201597784371200/vid/avc1/480x640/S_zv8IEXCC2gkUR1.mp4?tag=29",
+      "localVideoWidth": 480,
+      "localVideoHeight": 640,
+      "duration": 55.658,
+      "localVideoBytes": 1529856
+    }
+  ],
+  "2127944923852988685": [
+    {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2127831796213493760/vid/avc1/576x360/H81AaOXPjYMwGElD.mp4?tag=29",
+      "poster": "/assets/source-media/2127944923852988685-1.jpg?v=068afcd86d2d64a3",
+      "posterSource": "https://pbs.twimg.com/amplify_video_thumb/2127831796213493760/img/bxzLC3logta8rKhl.jpg",
+      "sourceUrl": "https://x.com/visualexplr/status/2127831833463456181",
+      "author": "@visualexplr",
+      "authorName": "Visual Explorer",
+      "width": 1920,
+      "height": 1200,
+      "alt": "从书脊与卡牌取材的作品索引交互，设计来自 @juli_fella",
+      "localVideo": "/assets/source-media/2127831796213493760.mp4?v=eed1f1b133f69ba5",
+      "localVideoSource": "https://video.twimg.com/amplify_video/2127831796213493760/vid/avc1/576x360/H81AaOXPjYMwGElD.mp4?tag=29",
+      "localVideoWidth": 576,
+      "localVideoHeight": 360,
+      "duration": 4.666,
+      "localVideoBytes": 148273
+    }
   ]
 }

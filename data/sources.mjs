@@ -31,6 +31,9 @@ export const sources = {
   demoVideo: post("2124440619120759238", "2026-11-22", "Vibe Design Tips 发布演示", {retrievedAt:"2026-11-23"}),
   menuPractice: post("2124467225503645764", "2026-11-22", "Leyang 的子菜单斜向移动案例", {retrievedAt:"2026-11-23",originalCreator:"Leyang",originalCreatorUrl:"https://x.com/quanruzhuoxiu/status/2124466296939245649"}),
   readingProgress: post("2126103713727058041", "2026-11-27", "底栏收起时显示阅读进度", {retrievedAt:"2026-11-27"}),
+  s028: post("2128290620401697210", "2026-12-03", "999 个小技巧 · 028：消除布局偏移", {episode:28, retrievedAt:"2026-12-03"}),
+  physicalIndex: post("2127944923852988685", "2026-12-02", "从书脊、杂志和卡牌提取交互形式", {retrievedAt:"2026-12-03", originalCreator:"Visual Explorer · 作品设计 @juli_fella", originalCreatorUrl:"https://x.com/visualexplr/status/2127831833463456181"}),
+  motionReading: post("2127947988446449877", "2026-12-02", "入场与卡片滚动的延伸图解", {retrievedAt:"2026-12-03",originalCreator:"雷电芽衣",originalCreatorUrl:"https://x.com/ZacharyZhang/status/2127945353873768523"}),
   s027: post("2127553264422129781", "2026-12-01", "999 个小技巧 · 027：元素入场动效", {episode:27, retrievedAt:"2026-12-01"}),
   shaderMoodboard: post("2127269237895115024", "2026-11-30", "用着色器探索品牌氛围板", {retrievedAt:"2026-12-01"}),
   s026: post("2127034023092605166", "2026-11-29", "浮层避让", {"retrievedAt": "2026-11-30", "episode": 26}),
@@ -100,6 +103,7 @@ export const series = [
   { number: "025", title: "悬停延时", source: sources.s025, entries: ["hover-timing"] },
   { number: "026", title: "浮层避让", source: sources.s026, entries: ["overlay-positioning"] },
   { number: "027", title: "元素入场动效", source: sources.s027, entries: ["entrance-motion"] },
+  { number: "028", title: "消除布局偏移", source: sources.s028, entries: ["layout-shift"] },
 ];
 
 export const coverage = {

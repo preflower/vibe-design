@@ -9,6 +9,7 @@ ID: skeuomorphism
 ## 来源媒体
 - [图片 · @levibkline](https://x.com/levibkline/status/2118371924594348505)
 - [图片 · @levibkline](https://x.com/levibkline/status/2118371924594348505)
+- [视频 · @visualexplr](https://x.com/visualexplr/status/2127831833463456181)
 
 ## 解释（本站整理）
 拟物设计借用实体物件的外观线索，让数字界面具有可感知的材质和层次。本站从 Kubai 对 Portrait 界面的点评出发，演示描边、浅渐变和光影怎样共同建立体积。
@@ -35,7 +36,8 @@ ID: skeuomorphism
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2118582684008251830
 - 案例原作者: Levi Kline (@levibkline)
 - 案例原帖: https://x.com/levibkline/status/2118371924594348505
-- 收录时间: 2026-12-01
+- 收录时间: 2026-12-03
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
+- 相关来源: https://x.com/Kubai087/status/2127944923852988685
 
 笔记解释由本站整理。

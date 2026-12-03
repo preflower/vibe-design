@@ -1,6 +1,6 @@
 # Vibe Design
 
-> 给用户与 AI 的静态设计知识库。49 条笔记，选题来自 61 篇公开帖子。
+> 给用户与 AI 的静态设计知识库。50 条笔记，选题来自 64 篇公开帖子。
 
 ## 阅读约定
 - 正文是本站解释，非原帖逐字摘录。
@@ -66,3 +66,4 @@
 - [视觉参考评分 / Rating visual references](https://vibe-design.carefulgardenia8.chatgpt.site/entries/visual-reference-rating/index.md): 给参考图打分时写下喜欢哪一处，把笼统的风格偏好变成可讨论的设计选择。
 - [元素入场动效 / Entrance motion](https://vibe-design.carefulgardenia8.chatgpt.site/entries/entrance-motion/index.md): 菜单从按钮一侧展开，先看清内容，再让轮廓轻轻回落到位。
 - [品牌氛围板 / Brand moodboard](https://vibe-design.carefulgardenia8.chatgpt.site/entries/brand-moodboard/index.md): 把同一张素材做成几种处理版本，让团队能具体比较想要的品牌气质。
+- [布局偏移 / Layout shift](https://vibe-design.carefulgardenia8.chatgpt.site/entries/layout-shift/index.md): 图片加载、按钮提交或表单报错时，让用户正在读的内容和准备点击的控件留在原位。
