@@ -11,6 +11,10 @@ ID: graphic-halftone
 - [图片 · @simoomdesign](https://x.com/simoomdesign/status/2114628102458663022)
 - [图片 · @simoomdesign](https://x.com/simoomdesign/status/2114628102458663022)
 - [图片 · @simoomdesign](https://x.com/simoomdesign/status/2114628102458663022)
+- [图片 · @fan545861965280](https://x.com/fan545861965280/status/2128447129614201191)
+- [图片 · @fan545861965280](https://x.com/fan545861965280/status/2128447129614201191)
+- [图片 · @fan545861965280](https://x.com/fan545861965280/status/2128447129614201191)
+- [图片 · @fan545861965280](https://x.com/fan545861965280/status/2128447129614201191)
 
 ## 解释（本站整理）
 半调用重复单元中的点大小、密度或覆盖面积表现明暗。Kubai 点评一组落地页卡片时，把半调和 ASCII、Dither 视作不同的纹理选项。
@@ -37,7 +41,8 @@ ID: graphic-halftone
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2114946376513786234
 - 案例原作者: @simoomdesign
 - 案例原帖: https://x.com/simoomdesign/status/2114628102458663022
-- 收录时间: 2026-12-03
+- 收录时间: 2026-12-04
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
+- 相关来源: https://x.com/Kubai087/status/2128447909255680247
 
 笔记解释由本站整理。

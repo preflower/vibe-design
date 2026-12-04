@@ -18,6 +18,22 @@
     "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
     "episode": 24
   },
+  "secondarySources": [
+    {
+      "id": "2128370588335092043",
+      "author": "枯白 Kubai",
+      "handle": "@Kubai087",
+      "title": "Dots Engine 点阵加载效果库",
+      "published": "2026-12-03",
+      "url": "https://x.com/Kubai087/status/2128370588335092043",
+      "retrievedAt": "2026-12-04",
+      "verification": "已通过 FxTwitter 逐条读取原帖文本",
+      "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2128370588335092043",
+      "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+      "originalCreator": "Dots Engine",
+      "originalCreatorUrl": "https://dotsengine.dev/"
+    }
+  ],
   "tags": [
     "点阵",
     "加载",
@@ -46,6 +62,5 @@
   "promptSourceUrls": [
     "https://x.com/Kubai087/status/2125220175591145682"
   ],
-  "episode": "024",
-  "secondarySources": []
+  "episode": "024"
 }

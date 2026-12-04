@@ -577,6 +577,7 @@ export const expandedEntries = [
     "category": "technique",
     "visual": "halftone",
     "source": "halftone",
+    "secondarySources": ["asciiPlugin"],
     "tags": [
       "半调",
       "印刷",
@@ -649,7 +650,7 @@ export const expandedEntries = [
     related: ['wiki-navigation','tactile-buttons','continuity']
   },
   {
-    id: 'dot-grid-loading', topic: 'feedback', title: '程序化点阵加载', english: 'Procedural dot-grid loading', category: 'technique', visual: 'loading', source: 's024',
+    id: 'dot-grid-loading', topic: 'feedback', title: '程序化点阵加载', english: 'Procedural dot-grid loading', category: 'technique', visual: 'loading', source: 's024', secondarySources: ['dotsEngine'],
     tags: ['点阵','加载','图像生成','入场动效'],
     summary: '在成图的位置先显示一片起伏的点阵，图片准备好后从同一区域显现。',
     definition: '每个点都有自己的位置。让大小或亮度随位置和时间变化，整片点阵就能形成波纹。Kubai 把等待时的点阵和成图时的揭示效果分开设置，同一种等待动画可以接上不同的入场方式。',
@@ -727,5 +728,15 @@ export const expandedEntries = [
     steps: ['给媒体容器设定宽高比，让封面和最终内容占用同一块空间。','提交时锁住按钮当时的宽度。输入框下的提示与报错共用一行，换文案时保住行高。','计数使用等宽数字，跨位数时预留宽度并右对齐。逐个切换导航项，检查加粗是否挤动相邻文字。'],
     avoid: '只在加载完成的静态页面上验收。用慢网、校验失败和数字从 99 变为 100 等状态复查。',
     related: ['loading-states','alignment','continuity']
+  },
+  {
+    id: 'semantic-truncation', topic: 'layout', title: '按语义截断文本', english: 'Semantic text truncation', category: 'technique', visual: 'alignment', source: 'truncate',
+    tags: ['省略号','表格','文件名','长文本'],
+    summary: '一列名称放不下时，保留能让人认出每一项的部分。',
+    definition: '截断的位置取决于用户靠什么区分内容。会话标题通常靠开头辨认，文件名可能要同时看开头和扩展名，连续编号则往往只差最后几位。',
+    when: '表格、侧栏或文件列表空间有限，默认省略末尾会让多项看起来完全相同时。',
+    steps: ['把相邻几项放在一起，找出重复部分和真正有区别的字符。','按字段选择省略位置。例如同一系列的第 004 和 005 集，可以在列标题交代系列名，行内突出编号。','缩窄窗口并检查重名情况。让用户能查看、复制完整值，读屏也能读到全称。'],
+    avoid: '统一截掉固定数量的字符。两个路径可能连文件名都相同，这时还要保留能区分它们的目录。',
+    related: ['alignment','progressive-disclosure','layout-shift']
   }
 ];

@@ -3,7 +3,7 @@ import { expandedEntries } from './expanded.mjs';
 import { sources, series } from './sources.mjs';
 export { sources, series, coverage } from './sources.mjs';
 
-export const updated = '2026-12-03';
+export const updated = '2026-12-04';
 export const origin = 'https://vibe-design.carefulgardenia8.chatgpt.site';
 export const topics = { all:'全部内容', layout:'布局与排版', visual:'视觉表现', components:'交互模式', feedback:'交互反馈', motion:'动效设计', system:'设计系统与规范' };
 export const topicHints = {
@@ -107,7 +107,7 @@ export const entries = [
     related: ['skeuomorphism','continuity']
   },
   {
-    id: 'ascii', topic: 'visual', title: '字符艺术', english: 'ASCII art', category: 'style', visual: 'ascii', source: 's003', secondarySources: ['ascii'], tags: ['字符','复古','图像'],
+    id: 'ascii', topic: 'visual', title: '字符艺术', english: 'ASCII art', category: 'style', visual: 'ascii', source: 's003', secondarySources: ['ascii','asciiPlugin'], tags: ['字符','复古','图像'],
     summary: '用有限的字符密度，重建图像的明暗和轮廓。',
     definition: '字符艺术用字形代替像素。把图像切成采样格，再根据每格亮度选择疏密不同的字符，就能保留轮廓。原帖第 003 期说明了字符采样，并提供可调参数。Kubai 另转引 @imperry 的首页动画作为应用案例。',
     when: '实验性个人站、技术主题视觉，以及少量具有性格的装饰。',

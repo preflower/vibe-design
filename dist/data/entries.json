@@ -3,7 +3,7 @@
   "version": 1,
   "name": "Vibe Design",
   "language": "zh-CN",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "editorialPolicy": "解释由本站编写，提示词按条保留作者与出处。",
   "entries": [
     {
@@ -641,6 +641,20 @@
           "originalCreator": "糖串 sensei (@imperry)",
           "originalCreatorUrl": "https://x.com/imperry/status/2115766055541055884",
           "relation": "Kubai 引用或点评此帖"
+        },
+        {
+          "id": "2128447909255680247",
+          "author": "枯白 Kubai",
+          "handle": "@Kubai087",
+          "title": "Figma 插件 ASCII Dither 的字符与网点效果",
+          "published": "2026-12-03",
+          "url": "https://x.com/Kubai087/status/2128447909255680247",
+          "retrievedAt": "2026-12-04",
+          "verification": "已通过 FxTwitter 逐条读取原帖文本",
+          "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2128447909255680247",
+          "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+          "originalCreator": "Mufan686",
+          "originalCreatorUrl": "https://x.com/fan545861965280/status/2128447129614201191"
         }
       ],
       "tags": [
@@ -2123,6 +2137,22 @@
         "originalCreatorUrl": "https://x.com/simoomdesign/status/2114628102458663022",
         "relation": "Kubai 引用或点评此帖"
       },
+      "secondarySources": [
+        {
+          "id": "2128447909255680247",
+          "author": "枯白 Kubai",
+          "handle": "@Kubai087",
+          "title": "Figma 插件 ASCII Dither 的字符与网点效果",
+          "published": "2026-12-03",
+          "url": "https://x.com/Kubai087/status/2128447909255680247",
+          "retrievedAt": "2026-12-04",
+          "verification": "已通过 FxTwitter 逐条读取原帖文本",
+          "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2128447909255680247",
+          "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+          "originalCreator": "Mufan686",
+          "originalCreatorUrl": "https://x.com/fan545861965280/status/2128447129614201191"
+        }
+      ],
       "tags": [
         "半调",
         "印刷",
@@ -2147,8 +2177,7 @@
       "promptAuthor": "vibe-design",
       "promptKind": "editorial",
       "promptSourceUrls": [],
-      "episode": null,
-      "secondarySources": []
+      "episode": null
     },
     {
       "id": "choice-controls",
@@ -2453,6 +2482,22 @@
         "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
         "episode": 24
       },
+      "secondarySources": [
+        {
+          "id": "2128370588335092043",
+          "author": "枯白 Kubai",
+          "handle": "@Kubai087",
+          "title": "Dots Engine 点阵加载效果库",
+          "published": "2026-12-03",
+          "url": "https://x.com/Kubai087/status/2128370588335092043",
+          "retrievedAt": "2026-12-04",
+          "verification": "已通过 FxTwitter 逐条读取原帖文本",
+          "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2128370588335092043",
+          "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+          "originalCreator": "Dots Engine",
+          "originalCreatorUrl": "https://dotsengine.dev/"
+        }
+      ],
       "tags": [
         "点阵",
         "加载",
@@ -2481,8 +2526,7 @@
       "promptSourceUrls": [
         "https://x.com/Kubai087/status/2125220175591145682"
       ],
-      "episode": "024",
-      "secondarySources": []
+      "episode": "024"
     },
     {
       "id": "blurred-color-gradient",
@@ -2855,9 +2899,62 @@
       "promptAuthor": "@Kubai087",
       "promptKind": "original",
       "promptSourceUrls": [
+        "https://x.com/Kubai087/status/2128294096821481956",
         "https://vibedesign.tips/zh/028-layout-shift/"
       ],
       "episode": "028",
+      "secondarySources": []
+    },
+    {
+      "id": "semantic-truncation",
+      "topic": "layout",
+      "title": "按语义截断文本",
+      "english": "Semantic text truncation",
+      "category": "technique",
+      "visual": "alignment",
+      "source": {
+        "id": "2128514979678843327",
+        "author": "枯白 Kubai",
+        "handle": "@Kubai087",
+        "title": "按语义截断文本",
+        "published": "2026-12-03",
+        "url": "https://x.com/Kubai087/status/2128514979678843327",
+        "retrievedAt": "2026-12-04",
+        "verification": "已通过 FxTwitter 逐条读取原帖文本",
+        "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2128514979678843327",
+        "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+        "originalCreator": "Nil . Dev .",
+        "originalCreatorUrl": "https://x.com/Nil_phy_dreamer/status/2128451792451129829"
+      },
+      "tags": [
+        "省略号",
+        "表格",
+        "文件名",
+        "长文本"
+      ],
+      "summary": "一列名称放不下时，保留能让人认出每一项的部分。",
+      "definition": "截断的位置取决于用户靠什么区分内容。会话标题通常靠开头辨认，文件名可能要同时看开头和扩展名，连续编号则往往只差最后几位。",
+      "when": "表格、侧栏或文件列表空间有限，默认省略末尾会让多项看起来完全相同时。",
+      "steps": [
+        "把相邻几项放在一起，找出重复部分和真正有区别的字符。",
+        "按字段选择省略位置。例如同一系列的第 004 和 005 集，可以在列标题交代系列名，行内突出编号。",
+        "缩窄窗口并检查重名情况。让用户能查看、复制完整值，读屏也能读到全称。"
+      ],
+      "avoid": "统一截掉固定数量的字符。两个路径可能连文件名都相同，这时还要保留能区分它们的目录。",
+      "related": [
+        "alignment",
+        "progressive-disclosure",
+        "layout-shift"
+      ],
+      "number": "51",
+      "contentType": "editorial-explanation",
+      "prompt": "还有一种方法，就是根据语义动态显示，截断重复的地方\n\n比如 episode 01004、episode 01005，那就只显示 ...004 和 ...005\n\n适用于表格等数据量大、特征显著的场景",
+      "promptAuthor": "@Kubai087",
+      "promptKind": "instructions",
+      "promptSourceUrls": [
+        "https://x.com/Kubai087/status/2128514979678843327"
+      ],
+      "episode": null,
       "secondarySources": []
     }
   ]

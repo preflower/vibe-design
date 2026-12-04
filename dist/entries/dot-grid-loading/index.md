@@ -8,6 +8,7 @@ ID: dot-grid-loading
 
 ## 来源媒体
 - [视频 · @Kubai087](https://x.com/Kubai087/status/2125220063301271808)
+- [图片 · Dots Engine](https://dotsengine.dev/)
 
 ## 解释（本站整理）
 每个点都有自己的位置。让大小或亮度随位置和时间变化，整片点阵就能形成波纹。Kubai 把等待时的点阵和成图时的揭示效果分开设置，同一种等待动画可以接上不同的入场方式。
@@ -131,7 +132,8 @@ These are suggestions; check them against my stack and versions.
 - 发布: 2026-11-24
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2125220063301271808
-- 收录时间: 2026-12-03
+- 收录时间: 2026-12-04
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
+- 相关来源: https://x.com/Kubai087/status/2128370588335092043
 
 笔记解释由本站整理。

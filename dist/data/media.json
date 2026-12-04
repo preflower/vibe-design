@@ -1300,5 +1300,89 @@
       "duration": 4.666,
       "localVideoBytes": 148273
     }
+  ],
+  "2128514979678843327": [
+    {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2128450678968221696/vid/avc1/1258x720/jFI4xw2i6vTBfnCh.mp4?tag=29",
+      "poster": "/assets/source-media/2128451792451129829-1.jpg?v=3ad1590f11d28bd1",
+      "posterSource": "https://pbs.twimg.com/amplify_video_thumb/2128450678968221696/img/e-ypVPsXTTvyaVLJ.jpg",
+      "sourceUrl": "https://x.com/Nil_phy_dreamer/status/2128451792451129829",
+      "author": "@Nil_phy_dreamer",
+      "authorName": "Nil . Dev .",
+      "width": 3778,
+      "height": 2160,
+      "alt": "同一段文字在开头、中间和末尾省略的比较",
+      "localVideo": "/assets/source-media/2128450678968221696.mp4?v=5a1bd0923af45346",
+      "localVideoSource": "https://video.twimg.com/amplify_video/2128450678968221696/vid/avc1/1258x720/jFI4xw2i6vTBfnCh.mp4?tag=29",
+      "localVideoWidth": 1258,
+      "localVideoHeight": 720,
+      "duration": 18.3,
+      "localVideoBytes": 791093
+    }
+  ],
+  "2128447909255680247": [
+    {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYnDGA7b0AEu4D8.jpg?name=orig",
+      "poster": "/assets/source-media/2128447129614201191-1.jpg?v=eccbe040c2a9dc5e",
+      "posterSource": "https://pbs.twimg.com/media/HYnDGA7b0AEu4D8.jpg?name=orig",
+      "sourceUrl": "https://x.com/fan545861965280/status/2128447129614201191",
+      "author": "@fan545861965280",
+      "authorName": "Mufan686",
+      "width": 1352,
+      "height": 716,
+      "alt": "ASCII Dither 的 Figma 插件页面"
+    },
+    {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYnDGBFbMAA49M6.jpg?name=orig",
+      "poster": "/assets/source-media/2128447129614201191-2.jpg?v=13fc38953878fa7c",
+      "posterSource": "https://pbs.twimg.com/media/HYnDGBFbMAA49M6.jpg?name=orig",
+      "sourceUrl": "https://x.com/fan545861965280/status/2128447129614201191",
+      "author": "@fan545861965280",
+      "authorName": "Mufan686",
+      "width": 2080,
+      "height": 1560,
+      "alt": "用字符表现绿色山丘的明暗"
+    },
+    {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYnDGBBasAIaaec.png?name=orig",
+      "poster": "/assets/source-media/2128447129614201191-3.png?v=c3b9d79e66ba2f2a",
+      "posterSource": "https://pbs.twimg.com/media/HYnDGBBasAIaaec.png?name=orig",
+      "sourceUrl": "https://x.com/fan545861965280/status/2128447129614201191",
+      "author": "@fan545861965280",
+      "authorName": "Mufan686",
+      "width": 2080,
+      "height": 1560,
+      "alt": "用网点表现橙色天空与山丘"
+    },
+    {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYnDGA_bEAAxJCg.jpg?name=orig",
+      "poster": "/assets/source-media/2128447129614201191-4.jpg?v=201a868ddd0eff3f",
+      "posterSource": "https://pbs.twimg.com/media/HYnDGA_bEAAxJCg.jpg?name=orig",
+      "sourceUrl": "https://x.com/fan545861965280/status/2128447129614201191",
+      "author": "@fan545861965280",
+      "authorName": "Mufan686",
+      "width": 1920,
+      "height": 1080,
+      "alt": "放大比较网点与字符两种纹理"
+    }
+  ],
+  "2128370588335092043": [
+    {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/card_img/2127827398905212928/N42_0EPr?format=png&name=800x419",
+      "poster": "/assets/source-media/2128370588335092043-1.png?v=e8e75115003c3167",
+      "posterSource": "https://pbs.twimg.com/card_img/2127827398905212928/N42_0EPr?format=png&name=800x419",
+      "sourceUrl": "https://dotsengine.dev/",
+      "author": "Dots Engine",
+      "authorName": "Dots Engine",
+      "width": 800,
+      "height": 419,
+      "alt": "Dots Engine 点阵加载效果库"
+    }
   ]
 }
