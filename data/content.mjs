@@ -3,7 +3,7 @@ import { expandedEntries } from './expanded.mjs';
 import { sources, series } from './sources.mjs';
 export { sources, series, coverage } from './sources.mjs';
 
-export const updated = '2026-12-04';
+export const updated = '2026-12-07';
 export const origin = 'https://vibe-design.carefulgardenia8.chatgpt.site';
 export const topics = { all:'全部内容', layout:'布局与排版', visual:'视觉表现', components:'交互模式', feedback:'交互反馈', motion:'动效设计', system:'设计系统与规范' };
 export const topicHints = {
@@ -185,7 +185,7 @@ export const entries = [
     number: String(index + 1).padStart(2, '0'),
     contentType: 'editorial-explanation',
     prompt: original?.text ?? entry.prompt,
-    promptAuthor: original ? source.handle : 'vibe-design',
+    promptAuthor: original ? (source.promptAuthor ?? source.handle) : 'vibe-design',
     promptKind: original ? (original.kind || 'original') : 'editorial',
     promptSourceUrls: original?.urls ?? [],
     episode: series.find(issue => issue.entries.includes(entry.id))?.number ?? null,

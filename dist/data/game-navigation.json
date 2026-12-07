@@ -1,0 +1,52 @@
+{
+  "id": "game-navigation",
+  "topic": "components",
+  "title": "游戏化导航",
+  "english": "Game-inspired navigation",
+  "category": "technique",
+  "visual": "stack",
+  "source": {
+    "id": "2129421770612695244",
+    "author": "枯白 Kubai",
+    "handle": "@Kubai087",
+    "title": "用角色卡片组织工具入口",
+    "published": "2026-12-06",
+    "url": "https://x.com/Kubai087/status/2129421770612695244",
+    "retrievedAt": "2026-12-07",
+    "verification": "已通过 FxTwitter 逐条读取原帖文本",
+    "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2129421770612695244",
+    "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+    "originalCreator": "程序员端哥",
+    "originalCreatorUrl": "https://x.com/duange6099/status/2129371972429865433"
+  },
+  "tags": [
+    "首页",
+    "导航",
+    "角色",
+    "卡牌"
+  ],
+  "summary": "把选择工具做成选角色，让每张卡片代表一个明确的去处。",
+  "definition": "游戏化导航借用选角色或选关的操作方式。比如在工具集合页里，画笔角色可以代表绘图，剪刀角色代表裁剪，用户点选后直接进入对应工具。",
+  "when": "首页只有几个主要入口，希望用户一眼看出有哪些选择，也愿意逐个探索时。",
+  "steps": [
+    "列出主要任务，为每个任务选一个能体现用途的角色或物件。",
+    "卡片上保留工具名称，让整张卡片都能打开对应页面。",
+    "用键盘和手机各走一遍，确认焦点清楚，触屏用户也能直接看到名称。"
+  ],
+  "avoid": "只写角色名，把实际功能藏在悬停说明里，让用户逐个猜入口。",
+  "related": [
+    "progressive-disclosure",
+    "semantic-components",
+    "book-reveal"
+  ],
+  "number": "54",
+  "contentType": "editorial-explanation",
+  "prompt": "如果不知道怎么做自己的内容/和工具集合站，可以参考下端哥的思路：\n\n设想一个游戏化的首屏，然后把各种入口变为卡牌或角色，这样的点击引导完全 0 成本",
+  "promptAuthor": "@Kubai087",
+  "promptKind": "instructions",
+  "promptSourceUrls": [
+    "https://x.com/Kubai087/status/2129421770612695244"
+  ],
+  "episode": null,
+  "secondarySources": []
+}

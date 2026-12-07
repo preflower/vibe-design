@@ -38,7 +38,11 @@ for(const entry of entries){
  assert.ok(entry.prompt.trim());
  if(entry.promptKind==='editorial')assert.equal(entry.promptAuthor,'vibe-design');
  else {
-  assert.equal(entry.promptAuthor,entry.source.handle);
+  assert.equal(entry.promptAuthor,entry.source.promptAuthor ?? entry.source.handle);
+  if(entry.source.promptAuthor){
+   assert.ok(entry.promptSourceUrls.includes(entry.source.originalCreatorUrl));
+   assert.ok(entry.source.originalCreatorUrl.startsWith(`https://x.com/${entry.promptAuthor.slice(1)}/status/`));
+  }
   assert.ok(entry.promptSourceUrls.length>0);
  }
 

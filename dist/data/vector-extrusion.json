@@ -1,0 +1,49 @@
+{
+  "id": "vector-extrusion",
+  "topic": "visual",
+  "title": "矢量挤出与贴图",
+  "english": "Vector extrusion and texture mapping",
+  "category": "technique",
+  "visual": "skeuo",
+  "source": {
+    "id": "2128692284137120043",
+    "author": "枯白 Kubai",
+    "handle": "@Kubai087",
+    "title": "在 Figma 中制作带贴图的立体矢量图",
+    "published": "2026-12-04",
+    "url": "https://x.com/Kubai087/status/2128692284137120043",
+    "retrievedAt": "2026-12-06",
+    "verification": "已通过 FxTwitter 逐条读取原帖文本",
+    "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2128692284137120043",
+    "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+    "originalCreator": "Rancho",
+    "originalCreatorUrl": "https://x.com/RanchoJX/status/2128688059533365505"
+  },
+  "tags": [
+    "Figma",
+    "立体图形",
+    "贴图",
+    "矢量"
+  ],
+  "summary": "给平面轮廓拉出厚度，再把图案贴到对应的面上。",
+  "definition": "挤出决定物体有多厚，贴图决定表面显示什么。Rancho 用 Simple 3D 演示了如何调整形体、放置图案，并把结果作为矢量图形放回 Figma。",
+  "when": "需要给包装、徽章或产品插图做立体效果，还要在设计稿里继续调整图形时。",
+  "steps": [
+    "从简单轮廓开始，拉出厚度，调整角度直到正面和侧面都能辨认。",
+    "将标识贴到目标面上，检查图案方向和边缘裁切。",
+    "输出矢量图后缩到实际使用尺寸，检查文字和窄边是否仍然清楚。"
+  ],
+  "avoid": "让正面和侧面的图案保持相同朝向，破坏物体的透视关系。",
+  "prompt": "为这个产品标识设计一枚立体徽章。保留正面轮廓和文字，给侧面少量厚度，让图案沿所在面的透视方向排列。提供可编辑的矢量图，并检查缩小后的辨识度。",
+  "related": [
+    "skeuomorphism",
+    "icon-simplification"
+  ],
+  "number": "53",
+  "contentType": "editorial-explanation",
+  "promptAuthor": "vibe-design",
+  "promptKind": "editorial",
+  "promptSourceUrls": [],
+  "episode": null,
+  "secondarySources": []
+}

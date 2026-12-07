@@ -1,6 +1,6 @@
 # Vibe Design 完整设计笔记
 
-整理时间: 2026-12-04
+整理时间: 2026-12-07
 
 解释由本站编写。提示词作者按条标注。每条保留原帖与读取方式。请结合项目语义使用，不要将本文当作作者逐字表述。
 
@@ -60,7 +60,7 @@ When done, list every radius you changed as "element: old -> new".
 - 发布: 2026-10-28
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115469767650021796
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2126693747945873881
 
@@ -122,7 +122,7 @@ Design Token 是具有名字的设计决策，例如 surface、text-muted、spac
 - 发布: 2026-11-14
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2121615225816494303
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2123266417671958600
 
@@ -168,7 +168,7 @@ ID: skeuomorphism
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2118582684008251830
 - 案例原作者: Levi Kline (@levibkline)
 - 案例原帖: https://x.com/levibkline/status/2118371924594348505
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2127944923852988685
 
@@ -236,7 +236,7 @@ When done, list every radius you changed as "element: old -> new".
 - 发布: 2026-10-28
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115469767650021796
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2124738096772288883
 
@@ -288,7 +288,7 @@ ID: spacing-scale
 - 发布: 2026-11-14
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2121615225816494303
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -397,7 +397,7 @@ Put the frequent, disorienting ones with low cost first. Then ask me which ones 
 - 发布: 2026-11-11
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2120320609255043510
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2118570408953987093, https://x.com/Kubai087/status/2123076115464098210, https://x.com/Kubai087/status/2124440619120759238, https://x.com/Kubai087/status/2124511000015859990, https://x.com/Kubai087/status/2126237506362622019, https://x.com/Kubai087/status/2126884429918503170
 
@@ -523,7 +523,7 @@ For each one I pick, show me a short before and after (values and motion), in my
 - 发布: 2026-11-12
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2120682993563922586
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -648,7 +648,7 @@ For each one I pick, show me a short before and after (values and motion), in my
 - 发布: 2026-11-12
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2120682993563922586
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -810,7 +810,7 @@ These are suggestions; check them against my stack and its versions, and choose 
 - 发布: 2026-11-15
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2121892029403922717
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -919,7 +919,7 @@ Follow the page's light or dark theme and the project's tokens.
 - 发布: 2026-10-27
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115091203465290087
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2115766256913785271, https://x.com/Kubai087/status/2128447909255680247
 
@@ -963,7 +963,7 @@ ID: alignment
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115384977227661661
 - 案例原作者: @jaydwivedi_
 - 案例原帖: https://x.com/jaydwivedi_/status/2115379248013717822
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1006,7 +1006,7 @@ ID: typography-scale
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115384977227661661
 - 案例原作者: @jaydwivedi_
 - 案例原帖: https://x.com/jaydwivedi_/status/2115379248013717822
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1057,7 +1057,7 @@ ID: progressive-disclosure
 - 发布: 2026-11-14
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2121615225816494303
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1124,7 +1124,7 @@ with reduced motion keep only the line.
 - 发布: 2026-10-29
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115823717024735708
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1359,7 +1359,7 @@ tokens, and keep the cover exactly as the card is today.
 - 发布: 2026-10-30
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2116198373040759107
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1410,7 +1410,7 @@ ID: semantic-components
 - 发布: 2026-11-14
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2121615225816494303
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1509,7 +1509,7 @@ lg (16px label, u = 16/14 px, so height 45.7px, radius 11.4px, lift shadow
 - 发布: 2026-10-25
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2114378773655326873
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2126556785117147435
 
@@ -1579,7 +1579,7 @@ Keep every timing value as a named constant in one place, and keep the safe-zone
 - 发布: 2026-10-26
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2114729985143677258
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2124467225503645764
 
@@ -1684,7 +1684,7 @@ Follow the page's light or dark theme and the project's tokens.
 - 发布: 2026-10-27
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115091203465290087
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1780,7 +1780,7 @@ Polish the typography in my product with a set of CSS switches. Change only how 
 - 发布: 2026-10-31
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2116555064227811412
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1870,7 +1870,7 @@ Polish the layout of my docs or help center pages: the header, the page list, th
 - 发布: 2026-11-01
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2116911391437443471
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1953,7 +1953,7 @@ Fill in only what is missing, with the design system's existing parts.
 - 发布: 2026-11-03
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2117314098165862612
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -2055,7 +2055,7 @@ Hover brightens the tint by about 14% instead of lifting a shadow.
 - 发布: 2026-11-04
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2117782193108082923
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -2141,7 +2141,7 @@ Define them once, next to the other motion tokens, and use only these:
 - 发布: 2026-11-05
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2118143759984803898
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -2308,7 +2308,7 @@ The bubble rises from about 40px below its place and comes in the material's way
 - 发布: 2026-11-06
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2118508433704169726
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2124870165238354274
 
@@ -2433,7 +2433,7 @@ These are suggestions from what worked in the demo and what each platform offers
 - 发布: 2026-11-08
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2119359092334743735
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 期号说明: 原帖未标数字。根据发布时间、012/014 的顺序与公开系列整理交叉判断为 013。
 
@@ -2574,7 +2574,7 @@ These are suggestions; check them against my stack and its versions, and prefer 
 - 发布: 2026-11-10
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2119831380276523207
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -2693,7 +2693,7 @@ These are suggestions; check them against my stack and its versions, and prefer 
 - 发布: 2026-11-14
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2121449185014845794
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -2812,7 +2812,7 @@ These are suggestions; check them against my stack and its versions, and prefer 
 - 发布: 2026-11-14
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2121449185014845794
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -2961,7 +2961,7 @@ Check these against my stack and versions.
 - 发布: 2026-11-17
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2122492414598459820
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2127947988446449877
 
@@ -3005,7 +3005,7 @@ ID: optical-alignment
 - 发布: 2026-11-17
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2122514434069537097
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2125461223072485874, https://x.com/Kubai087/status/2126626256167055736
 
@@ -3047,7 +3047,7 @@ ID: onboarding-preview
 - 发布: 2026-11-10
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2120033693012291853
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -3148,7 +3148,7 @@ Overall: quiet, neutral, precise. Hairlines instead of borders, soft shadows tin
 - 发布: 2026-10-28
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115393082472681875
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -3167,6 +3167,7 @@ ID: icon-states
 - [视频 · @lakshman04](https://x.com/lakshman04/status/2116909712449155396)
 - [视频 · @Kubai087](https://x.com/Kubai087/status/2124033523195806015)
 - [视频 · @Kubai087](https://x.com/Kubai087/status/2125258824445743576)
+- [图片 · Kubai Icons](https://icons.kubai.design/)
 
 ## 解释（本站整理）
 功能图标延续控件语义。原帖提出用线性、实心和带斜线等变体表达状态，文字或辅助技术也应能读到状态。Kubai Icons 2.0 的原片展示了同组图标如何用双色区分图层，再让局部图形运动。在文件夹图标的演示里，作者先在 Figma 画好首帧和尾帧，再用形变连接两个轮廓。
@@ -3191,9 +3192,9 @@ ID: icon-states
 - 发布: 2026-11-02
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2117125759487934952
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
-- 相关来源: https://x.com/Kubai087/status/2124033523195806015, https://x.com/Kubai087/status/2125258824445743576
+- 相关来源: https://x.com/Kubai087/status/2124033523195806015, https://x.com/Kubai087/status/2125258824445743576, https://x.com/Kubai087/status/2128738513214685353
 
 笔记解释由本站整理。
 
@@ -3250,7 +3251,7 @@ ID: icon-simplification
 - 发布: 2026-10-29
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115674219602452656
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2125378936158704001
 
@@ -3292,7 +3293,7 @@ ID: glass-fallback
 - 发布: 2026-11-05
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2118292026756321720
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -3342,7 +3343,7 @@ ID: graphic-halftone
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2114946376513786234
 - 案例原作者: @simoomdesign
 - 案例原帖: https://x.com/simoomdesign/status/2114628102458663022
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2128447909255680247
 
@@ -3418,7 +3419,7 @@ Use my components, or the platform's own controls when I have none. Keep the val
 - 发布: 2026-11-19
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2123217190052827633
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -3543,7 +3544,7 @@ These are suggestions; check them against my stack and versions.
 - 发布: 2026-11-20
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2123579578098536608
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -3584,7 +3585,7 @@ ID: parallax-card
 - 发布: 2026-11-21
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2124108673089986975
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -3726,7 +3727,7 @@ These are suggestions; check them against my stack and its versions, and prefer 
 - 发布: 2026-11-21
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2124170395825873348
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -3877,7 +3878,7 @@ Group the rows by area (opening as an app, taps, bars at the foot, status bar an
 - 发布: 2026-11-24
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2125029129619644704
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2124901875090968996, https://x.com/Kubai087/status/2126103713727058041
 
@@ -4019,7 +4020,7 @@ These are suggestions; check them against my stack and versions.
 - 发布: 2026-11-24
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2125220063301271808
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2128370588335092043
 
@@ -4065,7 +4066,7 @@ ID: blurred-color-gradient
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2125089189679259724
 - 案例原作者: Hamad Tanveer
 - 案例原帖: https://x.com/uiux_hamad/status/2124824980726951962
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -4164,7 +4165,7 @@ Then list the shared changes (a hover-intent helper, the library settings) separ
 - 发布: 2026-11-26
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2125741330328391991
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -4238,7 +4239,7 @@ Check the overlay components my product already has (menus and dropdowns, popove
 - 发布: 2026-11-29
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2127034023092605166
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -4283,7 +4284,7 @@ ID: visual-reference-rating
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2126909999192641801
 - 案例原作者: River Marchand
 - 案例原帖: https://x.com/Riyvir/status/2126768135512748128
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -4391,7 +4392,7 @@ Then list the shared changes (motion tokens, a spring helper, a stagger helper, 
 - 发布: 2026-12-01
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2127553264422129781
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2127947988446449877
 
@@ -4435,7 +4436,7 @@ ID: brand-moodboard
 - 发布: 2026-11-30
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2127269237895115024
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -4531,7 +4532,7 @@ Then list the shared changes (in which components, styles or tokens) separately 
 - 发布: 2026-12-03
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2128290620401697210
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -4580,7 +4581,172 @@ ID: semantic-truncation
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2128514979678843327
 - 案例原作者: Nil . Dev .
 - 案例原帖: https://x.com/Nil_phy_dreamer/status/2128451792451129829
-- 收录时间: 2026-12-04
+- 收录时间: 2026-12-07
+- 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
+
+笔记解释由本站整理。
+
+---
+
+# 多方案并行设计 / Parallel design
+
+ID: parallel-design
+分类: 设计技巧
+标签: 首页, 方案对比, 线框图, 视觉方向
+
+让几版首页展示同一组真实内容，并排比较用户先看到什么、下一步能做什么。
+
+## 来源媒体
+- [图片 · @ianneo_ai](https://x.com/ianneo_ai/status/2128824110746878115)
+- [图片 · @ianneo_ai](https://x.com/ianneo_ai/status/2128824110746878115)
+- [图片 · @ianneo_ai](https://x.com/ianneo_ai/status/2128824110746878115)
+- [图片 · @ianneo_ai](https://x.com/ianneo_ai/status/2128824110746878115)
+- [图片 · @ianneo_ai](https://x.com/ianneo_ai/status/2128824110746878115)
+- [图片 · @ianneo_ai](https://x.com/ianneo_ai/status/2128824110746878115)
+- [图片 · @ianneo_ai](https://x.com/ianneo_ai/status/2128824110746878115)
+- [图片 · @ianneo_ai](https://x.com/ianneo_ai/status/2128824110746878115)
+- [图片 · @ianneo_ai](https://x.com/ianneo_ai/status/2128824110746878115)
+- [图片 · @ianneo_ai](https://x.com/ianneo_ai/status/2128824110746878115)
+- [图片 · @ianneo_ai](https://x.com/ianneo_ai/status/2128824110746878115)
+- [图片 · @ianneo_ai](https://x.com/ianneo_ai/status/2128824110746878115)
+- [视频 · @ianneo_ai](https://x.com/ianneo_ai/status/2128141346666099153)
+- [视频 · @Kubai087](https://x.com/Kubai087/status/2129428932646879475)
+
+## 解释（本站整理）
+并行设计是在选定方向前，同时尝试几种不同的布局。伊恩用同一趟航班的登机信息做了三版首页，选定一版后才把它的视觉规则带到航路和客舱页面。
+
+## 适用场景
+新应用还没定下首页结构，团队对哪条信息最重要、主视觉该占多大有分歧时。
+
+## 怎么用
+- 写下用户打开页面要回答的问题，例如登机口在哪、还有多久登机。固定数据和屏幕尺寸。
+- 并排做几版草图，分别突出时间、地点或行程。让同事逐版找登机口，记录哪里需要停下来找。
+- 选定结构后放大检查图标边缘和间距，再用同一套样式做第二屏，验证它能否容纳不同内容。伊恩的八段提示词可按进度逐段使用。
+
+## 应避免的问题
+每版都换文案和数据，最后很难判断是布局更清楚，还是那一版恰好内容更少。
+
+## 作者原帖指令与提示词（@ianneo_ai）
+帮我做一个国际航班 App 的登机首页，直接写成单文件 HTML，一次性并排做 A、B、C 三套不同构图的方案给我挑。页面里的 3D 客机你直接帮我生图放进去，先用白模试试，每版换个不同角度，干净白底就行。数据全部虚构但看着要像真的，整体干净白底、配一点浅灰和清透的蓝色，排版大气一点，不要卡片套卡片
+
+如果有喜欢的风格也可以直接附截图补一句，风格参考附图，只借配色和质感。有其他喜欢的模块或局部也以此类推
+
+红框圈出来的这几处帮我原地修一下。右上角按钮边缘发脏、虚线下面多出一条白线、两边半圆撕口没抠干净，背景里多余的杂线也清掉。只动圈出来的地方，其他原本做好的细节别删
+
+帮我出三套不同构图的首页线框草稿，不要上颜色和磨砂效果，用干净的黑白灰网格线框排出来，主视觉先用纯白白模占位，再用蓝色手写批注标出关键布局思路，方便先对齐结构和内容
+
+围绕同一架宽体客机，生成一张 3x3 九宫格哑光白模图，包含正前斜拍、纯正视、后斜拍、正侧、纯俯视、纯后视、低角仰拍、高空斜俯视和低角后仰九个角度，纯白柔光底，不要带网格线和边框，方便切图去底后多屏复用
+
+直接读取当前目录里定稿的方案 B 源码，沿用设计风格，按登机、航路、客舱的时间线扩成三屏单文件 HTML。后两屏按各自场景重新排版，不要照抄第一屏的壳子，地图用虚构效果
+
+帮我给刚定好的这三屏加一点微动效，动作轻一点、自然一点，别做花里胡哨的廉价动画。第一屏机翼两头的灯微微闪一下，第二屏让飞机沿着航线顺滑地飞起来，第三屏点底部按钮时，14A 那个座椅能跟着顺滑地直坐、半躺、平躺切换
+
+读一下刚定稿的首页源码，沿用这套银白金属加浅天蓝的风格和排版，帮我再扩三个不同飞行产品的首页，比如直升机、无人机。各自重新生一张同风格俯视 3D 图放进去，把里面的数据和底部卡片换成各自场景的内容，四张并排展示出来
+
+帮我把刚做好的草稿、三版首页和最终三屏拼成一张横版过程图，按需求、草稿、多方案、终稿从左往右排开。上面用手写字标出每个阶段，中间加细细的弯箭头连起来，再把选中的方案 B 稍微标亮一点，背景干净浅灰蓝、留白多一点就行
+
+提示词原文：https://x.com/ianneo_ai/status/2128824110746878115
+
+## 来源
+- 原帖: https://x.com/Kubai087/status/2128828468033192320
+- 作者: 枯白 Kubai (@Kubai087)
+- 发布: 2026-12-04
+- 读取方式: 已通过 FxTwitter 逐条读取原帖文本
+- 预览接口: https://api.fxtwitter.com/Kubai087/status/2128828468033192320
+- 案例原作者: Ian (伊恩)
+- 案例原帖: https://x.com/ianneo_ai/status/2128824110746878115
+- 收录时间: 2026-12-07
+- 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
+- 相关来源: https://x.com/Kubai087/status/2129428932646879475
+
+笔记解释由本站整理。
+
+---
+
+# 矢量挤出与贴图 / Vector extrusion and texture mapping
+
+ID: vector-extrusion
+分类: 设计技巧
+标签: Figma, 立体图形, 贴图, 矢量
+
+给平面轮廓拉出厚度，再把图案贴到对应的面上。
+
+## 来源媒体
+- [视频 · @RanchoJX](https://x.com/RanchoJX/status/2128688059533365505)
+
+## 解释（本站整理）
+挤出决定物体有多厚，贴图决定表面显示什么。Rancho 用 Simple 3D 演示了如何调整形体、放置图案，并把结果作为矢量图形放回 Figma。
+
+## 适用场景
+需要给包装、徽章或产品插图做立体效果，还要在设计稿里继续调整图形时。
+
+## 怎么用
+- 从简单轮廓开始，拉出厚度，调整角度直到正面和侧面都能辨认。
+- 将标识贴到目标面上，检查图案方向和边缘裁切。
+- 输出矢量图后缩到实际使用尺寸，检查文字和窄边是否仍然清楚。
+
+## 应避免的问题
+让正面和侧面的图案保持相同朝向，破坏物体的透视关系。
+
+## 本站练习提示词（vibe-design）
+为这个产品标识设计一枚立体徽章。保留正面轮廓和文字，给侧面少量厚度，让图案沿所在面的透视方向排列。提供可编辑的矢量图，并检查缩小后的辨识度。
+
+## 来源
+- 原帖: https://x.com/Kubai087/status/2128692284137120043
+- 作者: 枯白 Kubai (@Kubai087)
+- 发布: 2026-12-04
+- 读取方式: 已通过 FxTwitter 逐条读取原帖文本
+- 预览接口: https://api.fxtwitter.com/Kubai087/status/2128692284137120043
+- 案例原作者: Rancho
+- 案例原帖: https://x.com/RanchoJX/status/2128688059533365505
+- 收录时间: 2026-12-07
+- 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
+
+笔记解释由本站整理。
+
+---
+
+# 游戏化导航 / Game-inspired navigation
+
+ID: game-navigation
+分类: 设计技巧
+标签: 首页, 导航, 角色, 卡牌
+
+把选择工具做成选角色，让每张卡片代表一个明确的去处。
+
+## 来源媒体
+- [视频 · @duange6099](https://x.com/duange6099/status/2129371972429865433)
+
+## 解释（本站整理）
+游戏化导航借用选角色或选关的操作方式。比如在工具集合页里，画笔角色可以代表绘图，剪刀角色代表裁剪，用户点选后直接进入对应工具。
+
+## 适用场景
+首页只有几个主要入口，希望用户一眼看出有哪些选择，也愿意逐个探索时。
+
+## 怎么用
+- 列出主要任务，为每个任务选一个能体现用途的角色或物件。
+- 卡片上保留工具名称，让整张卡片都能打开对应页面。
+- 用键盘和手机各走一遍，确认焦点清楚，触屏用户也能直接看到名称。
+
+## 应避免的问题
+只写角色名，把实际功能藏在悬停说明里，让用户逐个猜入口。
+
+## 作者原帖指令与提示词（@Kubai087）
+如果不知道怎么做自己的内容/和工具集合站，可以参考下端哥的思路：
+
+设想一个游戏化的首屏，然后把各种入口变为卡牌或角色，这样的点击引导完全 0 成本
+
+提示词原文：https://x.com/Kubai087/status/2129421770612695244
+
+## 来源
+- 原帖: https://x.com/Kubai087/status/2129421770612695244
+- 作者: 枯白 Kubai (@Kubai087)
+- 发布: 2026-12-06
+- 读取方式: 已通过 FxTwitter 逐条读取原帖文本
+- 预览接口: https://api.fxtwitter.com/Kubai087/status/2129421770612695244
+- 案例原作者: 程序员端哥
+- 案例原帖: https://x.com/duange6099/status/2129371972429865433
+- 收录时间: 2026-12-07
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。

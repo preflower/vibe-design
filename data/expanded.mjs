@@ -491,7 +491,7 @@ export const expandedEntries = [
     "category": "guideline",
     "visual": "semantic",
     "source": "icons",
-    "secondarySources": ["duotoneIcons", "folderMorph"],
+    "secondarySources": ["duotoneIcons", "folderMorph", "motionIcons"],
     "tags": [
       "图标",
       "开关",
@@ -738,5 +738,36 @@ export const expandedEntries = [
     steps: ['把相邻几项放在一起，找出重复部分和真正有区别的字符。','按字段选择省略位置。例如同一系列的第 004 和 005 集，可以在列标题交代系列名，行内突出编号。','缩窄窗口并检查重名情况。让用户能查看、复制完整值，读屏也能读到全称。'],
     avoid: '统一截掉固定数量的字符。两个路径可能连文件名都相同，这时还要保留能区分它们的目录。',
     related: ['alignment','progressive-disclosure','layout-shift']
+  },
+  {
+    id: 'parallel-design', topic: 'visual', title: '多方案并行设计', english: 'Parallel design', category: 'technique', visual: 'optical', source: 'parallelDesign', secondarySources: ['landingVariants'],
+    tags: ['首页','方案对比','线框图','视觉方向'],
+    summary: '让几版首页展示同一组真实内容，并排比较用户先看到什么、下一步能做什么。',
+    definition: '并行设计是在选定方向前，同时尝试几种不同的布局。伊恩用同一趟航班的登机信息做了三版首页，选定一版后才把它的视觉规则带到航路和客舱页面。',
+    when: '新应用还没定下首页结构，团队对哪条信息最重要、主视觉该占多大有分歧时。',
+    steps: ['写下用户打开页面要回答的问题，例如登机口在哪、还有多久登机。固定数据和屏幕尺寸。','并排做几版草图，分别突出时间、地点或行程。让同事逐版找登机口，记录哪里需要停下来找。','选定结构后放大检查图标边缘和间距，再用同一套样式做第二屏，验证它能否容纳不同内容。伊恩的八段提示词可按进度逐段使用。'],
+    avoid: '每版都换文案和数据，最后很难判断是布局更清楚，还是那一版恰好内容更少。',
+    related: ['brand-moodboard','visual-reference-rating','alignment']
+  },
+  {
+    id: 'vector-extrusion', topic: 'visual', title: '矢量挤出与贴图', english: 'Vector extrusion and texture mapping', category: 'technique', visual: 'skeuo', source: 'vectorDepth',
+    tags: ['Figma','立体图形','贴图','矢量'],
+    summary: '给平面轮廓拉出厚度，再把图案贴到对应的面上。',
+    definition: '挤出决定物体有多厚，贴图决定表面显示什么。Rancho 用 Simple 3D 演示了如何调整形体、放置图案，并把结果作为矢量图形放回 Figma。',
+    when: '需要给包装、徽章或产品插图做立体效果，还要在设计稿里继续调整图形时。',
+    steps: ['从简单轮廓开始，拉出厚度，调整角度直到正面和侧面都能辨认。','将标识贴到目标面上，检查图案方向和边缘裁切。','输出矢量图后缩到实际使用尺寸，检查文字和窄边是否仍然清楚。'],
+    avoid: '让正面和侧面的图案保持相同朝向，破坏物体的透视关系。',
+    prompt: '为这个产品标识设计一枚立体徽章。保留正面轮廓和文字，给侧面少量厚度，让图案沿所在面的透视方向排列。提供可编辑的矢量图，并检查缩小后的辨识度。',
+    related: ['skeuomorphism','icon-simplification']
+  },
+  {
+    id: 'game-navigation', topic: 'components', title: '游戏化导航', english: 'Game-inspired navigation', category: 'technique', visual: 'stack', source: 'gameNav',
+    tags: ['首页','导航','角色','卡牌'],
+    summary: '把选择工具做成选角色，让每张卡片代表一个明确的去处。',
+    definition: '游戏化导航借用选角色或选关的操作方式。比如在工具集合页里，画笔角色可以代表绘图，剪刀角色代表裁剪，用户点选后直接进入对应工具。',
+    when: '首页只有几个主要入口，希望用户一眼看出有哪些选择，也愿意逐个探索时。',
+    steps: ['列出主要任务，为每个任务选一个能体现用途的角色或物件。','卡片上保留工具名称，让整张卡片都能打开对应页面。','用键盘和手机各走一遍，确认焦点清楚，触屏用户也能直接看到名称。'],
+    avoid: '只写角色名，把实际功能藏在悬停说明里，让用户逐个猜入口。',
+    related: ['progressive-disclosure','semantic-components','book-reveal']
   }
 ];

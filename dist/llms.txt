@@ -1,6 +1,6 @@
 # Vibe Design
 
-> 给用户与 AI 的静态设计知识库。51 条笔记，选题来自 67 篇公开帖子。
+> 给用户与 AI 的静态设计知识库。54 条笔记，选题来自 72 篇公开帖子。
 
 ## 阅读约定
 - 正文是本站解释，非原帖逐字摘录。
@@ -68,3 +68,6 @@
 - [品牌氛围板 / Brand moodboard](https://vibe-design.carefulgardenia8.chatgpt.site/entries/brand-moodboard/index.md): 把同一张素材做成几种处理版本，让团队能具体比较想要的品牌气质。
 - [布局偏移 / Layout shift](https://vibe-design.carefulgardenia8.chatgpt.site/entries/layout-shift/index.md): 图片加载、按钮提交或表单报错时，让用户正在读的内容和准备点击的控件留在原位。
 - [按语义截断文本 / Semantic text truncation](https://vibe-design.carefulgardenia8.chatgpt.site/entries/semantic-truncation/index.md): 一列名称放不下时，保留能让人认出每一项的部分。
+- [多方案并行设计 / Parallel design](https://vibe-design.carefulgardenia8.chatgpt.site/entries/parallel-design/index.md): 让几版首页展示同一组真实内容，并排比较用户先看到什么、下一步能做什么。
+- [矢量挤出与贴图 / Vector extrusion and texture mapping](https://vibe-design.carefulgardenia8.chatgpt.site/entries/vector-extrusion/index.md): 给平面轮廓拉出厚度，再把图案贴到对应的面上。
+- [游戏化导航 / Game-inspired navigation](https://vibe-design.carefulgardenia8.chatgpt.site/entries/game-navigation/index.md): 把选择工具做成选角色，让每张卡片代表一个明确的去处。
