@@ -599,6 +599,26 @@
       "entries": [
         "layout-shift"
       ]
+    },
+    {
+      "number": "029",
+      "title": "内容溢出处理",
+      "source": {
+        "id": "2130102559582933352",
+        "author": "枯白 Kubai",
+        "handle": "@Kubai087",
+        "title": "999 个小技巧 · 029：内容溢出处理",
+        "published": "2026-12-08",
+        "url": "https://x.com/Kubai087/status/2130102559582933352",
+        "retrievedAt": "2026-12-08",
+        "verification": "已通过 FxTwitter 逐条读取原帖文本",
+        "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2130102559582933352",
+        "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+        "episode": 29
+      },
+      "entries": [
+        "content-overflow"
+      ]
     }
   ]
 }

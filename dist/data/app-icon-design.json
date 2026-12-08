@@ -1,0 +1,67 @@
+{
+  "id": "app-icon-design",
+  "topic": "visual",
+  "title": "应用启动图标",
+  "english": "App launcher icon",
+  "category": "technique",
+  "visual": "optical",
+  "source": {
+    "id": "2129825786463133802",
+    "author": "枯白 Kubai",
+    "handle": "@Kubai087",
+    "title": "App 启动图标设计的九个误区",
+    "published": "2026-12-07",
+    "url": "https://x.com/Kubai087/status/2129825786463133802",
+    "retrievedAt": "2026-12-08",
+    "verification": "已通过 FxTwitter 逐条读取原帖文本",
+    "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2129825786463133802",
+    "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。"
+  },
+  "secondarySources": [
+    {
+      "id": "2129910716257951820",
+      "author": "枯白 Kubai",
+      "handle": "@Kubai087",
+      "title": "应用图标与品牌识别",
+      "published": "2026-12-07",
+      "url": "https://x.com/Kubai087/status/2129910716257951820",
+      "retrievedAt": "2026-12-08",
+      "verification": "已通过 FxTwitter 逐条读取原帖文本",
+      "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2129910716257951820",
+      "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+      "originalCreator": "Yahyavision",
+      "originalCreatorUrl": "https://x.com/yahyavision/status/2129908795404939562"
+    }
+  ],
+  "tags": [
+    "App 图标",
+    "品牌识别",
+    "构图",
+    "深色模式",
+    "Icon Composer"
+  ],
+  "summary": "把图标放回手机主屏，检查用户能否从一排应用中认出它。",
+  "definition": "启动图标是用户打开应用时寻找的视觉标记。它可以沿用品牌符号，也可以用角色或物件表达产品特点。画面里有多个元素时，要让其中一个先被看见。",
+  "when": "准备发布应用、把品牌标识改成桌面图标，或需要适配深色和单色外观时。",
+  "steps": [
+    "选一个容易辨认的主体，分别试居中、放大和从边角探出的构图。",
+    "把几版缩到主屏尺寸，与常用应用并排看。先检查轮廓，再决定保留哪些纹理。",
+    "对照背景调整投影颜色。例如浅黄色背景可以试橙色阴影。",
+    "在深色、浅色和单色外观下分别预览，确认裁切和明暗变化后仍能辨认主体。"
+  ],
+  "avoid": "让多个元素一样大、一样亮，或只在放大的画板上判断细节。",
+  "related": [
+    "icon-simplification",
+    "brand-moodboard",
+    "liquid-glass"
+  ],
+  "number": "56",
+  "contentType": "editorial-explanation",
+  "prompt": "基于长期的设计经验，我总结的关于 App icon/启动图标设计的 9 个误区：\n\n1. App 图标等于品牌形象\n\n品牌形象是受众对于品牌认知的集合。图标只代表了某种视觉钩子，更重要的是用户怎么感受。围绕产品构建的各种故事比视觉符号更重要。\n\n2. 所有产品都适合用抽象符号当图标\n\n抽象符号的优势在于其内涵可解释，且在各种媒介之上有较大的适配自由度。而 APP 图标更重要的是抓人眼球、产生美好联想、引人点击——因此有的图标会加强立体感、拟人感，采用与企业图标完全不同的表现手法。\n\n3. App 图标不能有太多细节\n\n液态玻璃是最好的佐证。不必过于追求简化的线条、较大的图形，保证主体清晰即可，剩下的交给缩放算法。\n\n4. 图标内容应该丰富\n\n如果有多个角色，让一个角色比其他的都大。如果有多个元素，让元素存在逻辑联系（如星系、雁群等）\n\n5. 图标必须居中\n\n不妨把圆角矩形当成一个窗口，让主体在其中一角露出大半部分。这也是一种视觉加强\n\n6. 图标的投影应该用黑灰色\n\n用比背景色饱和度更高、色相更纯的一档色彩效果更好。比如浅粉用用红，黄色用橙\n\n7. 白色图标也应该尽可能多地藏色\n\n尽可能使用纯色、单色的渐变，避免引入过多的色相\n\n8. 图标在深浅模式下长得一样\n\n从 iOS 18 开始，你可以为深浅模式设计不同的图标——不一定只换个底色，也可以做一些夜晚状态下的视觉处理（小宇宙是个好例子）\n\n9. 我不知道什么是 icon composer\n\n这是 Apple 出的一款图标设计工具，可以为图标分层适配液态玻璃渲染，并预览深浅色、单色渲染模式下的效果。\n\n大部分简约图标都可以借助这个获得 200% 的质感提升",
+  "promptAuthor": "@Kubai087",
+  "promptKind": "instructions",
+  "promptSourceUrls": [
+    "https://x.com/Kubai087/status/2129825786463133802"
+  ],
+  "episode": null
+}

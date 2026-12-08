@@ -8,6 +8,7 @@ ID: semantic-truncation
 
 ## 来源媒体
 - [视频 · @Nil_phy_dreamer](https://x.com/Nil_phy_dreamer/status/2128451792451129829)
+- [视频 · @Kubai087](https://x.com/Kubai087/status/2130102559582933352)
 
 ## 解释（本站整理）
 截断的位置取决于用户靠什么区分内容。会话标题通常靠开头辨认，文件名可能要同时看开头和扩展名，连续编号则往往只差最后几位。
@@ -40,7 +41,8 @@ ID: semantic-truncation
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2128514979678843327
 - 案例原作者: Nil . Dev .
 - 案例原帖: https://x.com/Nil_phy_dreamer/status/2128451792451129829
-- 收录时间: 2026-12-07
+- 收录时间: 2026-12-08
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
+- 相关来源: https://x.com/Kubai087/status/2130102559582933352
 
 笔记解释由本站整理。

@@ -8,6 +8,7 @@ ID: hover-timing
 
 ## 来源媒体
 - [视频 · @Kubai087](https://x.com/Kubai087/status/2125741330328391991)
+- [视频 · @Kubai087](https://x.com/Kubai087/status/2130102559582933352)
 
 ## 解释（本站整理）
 一排工具按钮若碰到就弹出提示，光标横穿时会闪过一串标签。但用户已经停下来读了第一个提示，移向相邻按钮时，再等一次就显得迟钝。可以让同组提示共享这个浏览状态。
@@ -90,7 +91,8 @@ Then list the shared changes (a hover-intent helper, the library settings) separ
 - 发布: 2026-11-26
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2125741330328391991
-- 收录时间: 2026-12-07
+- 收录时间: 2026-12-08
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
+- 相关来源: https://x.com/Kubai087/status/2130102559582933352
 
 笔记解释由本站整理。

@@ -1622,5 +1622,67 @@
       "duration": 38.65,
       "localVideoBytes": 3069258
     }
+  ],
+  "2130102559582933352": [
+    {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2129979895950553089/vid/avc1/480x640/i1ql6sLVGIzicDHf.mp4?tag=29",
+      "poster": "/assets/source-media/2130102559582933352-1.jpg?v=bf85dab8074fa781",
+      "posterSource": "https://pbs.twimg.com/amplify_video_thumb/2129979895950553089/img/cAZWoQ_5L3wYbZfd.jpg",
+      "sourceUrl": "https://x.com/Kubai087/status/2130102559582933352",
+      "author": "@Kubai087",
+      "authorName": "枯白 Kubai",
+      "width": 2160,
+      "height": 2880,
+      "alt": "文字省略、滚动提示、按需显示提示框和精简控件的对比",
+      "localVideo": "/assets/source-media/2129979895950553089.mp4?v=9214ba167f7e2251",
+      "localVideoSource": "https://video.twimg.com/amplify_video/2129979895950553089/vid/avc1/480x640/i1ql6sLVGIzicDHf.mp4?tag=29",
+      "localVideoWidth": 480,
+      "localVideoHeight": 640,
+      "duration": 72.683,
+      "localVideoBytes": 2309947
+    }
+  ],
+  "2129825786463133802": [
+    {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HY6pQyeagAAMSSv.jpg?name=orig",
+      "poster": "/assets/source-media/2129825786463133802-1.jpg?v=f22bdb9c7864cbe0",
+      "posterSource": "https://pbs.twimg.com/media/HY6pQyeagAAMSSv.jpg?name=orig",
+      "sourceUrl": "https://x.com/Kubai087/status/2129825786463133802",
+      "author": "@Kubai087",
+      "authorName": "枯白 Kubai",
+      "width": 1886,
+      "height": 2120,
+      "alt": "App 启动图标设计示例"
+    }
+  ],
+  "2129895473175724541": [
+    {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HY7CW6gakAAX4cl.jpg?name=orig",
+      "poster": "/assets/source-media/2129853412221288632-1.jpg?v=61c429985f0e1a83",
+      "posterSource": "https://pbs.twimg.com/media/HY7CW6gakAAX4cl.jpg?name=orig",
+      "sourceUrl": "https://x.com/huge_icons/status/2129853412221288632",
+      "author": "@huge_icons",
+      "authorName": "Hugeicons",
+      "width": 4096,
+      "height": 3622,
+      "alt": "Hugeicons 在不同图标风格下的房屋造型"
+    }
+  ],
+  "2129910716257951820": [
+    {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HY5nFhUWwAEFwZx.jpg?name=orig",
+      "poster": "/assets/source-media/2129908795404939562-1.jpg?v=0d7e69d1ec22cb25",
+      "posterSource": "https://pbs.twimg.com/media/HY5nFhUWwAEFwZx.jpg?name=orig",
+      "sourceUrl": "https://x.com/yahyavision/status/2129908795404939562",
+      "author": "@yahyavision",
+      "authorName": "Yahyavision",
+      "width": 3730,
+      "height": 2098,
+      "alt": "不同应用图标的主体轮廓、配色与构图对比"
+    }
   ]
 }

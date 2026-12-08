@@ -39,6 +39,10 @@ export const sources = {
   parallelDesign: post("2128828468033192320", "2026-12-04", "用同一组航班数据比较三版首页", {"retrievedAt": "2026-12-06", "originalCreator": "Ian (伊恩)", "originalCreatorUrl": "https://x.com/ianneo_ai/status/2128824110746878115", "promptAuthor": "@ianneo_ai"}),
   vectorDepth: post("2128692284137120043", "2026-12-04", "在 Figma 中制作带贴图的立体矢量图", {"retrievedAt": "2026-12-06", "originalCreator": "Rancho", "originalCreatorUrl": "https://x.com/RanchoJX/status/2128688059533365505"}),
   motionIcons: post("2128738513214685353", "2026-12-04", "Kubai Icons 动态图标库", {"retrievedAt": "2026-12-06", "originalCreator": "锁毅博", "originalCreatorUrl": "https://x.com/xiaobobo0713/status/2128713992419827845"}),
+  s029: post("2130102559582933352", "2026-12-08", "999 个小技巧 · 029：内容溢出处理", {"retrievedAt": "2026-12-08", "episode": 29}),
+  launcherIcon: post("2129825786463133802", "2026-12-07", "App 启动图标设计的九个误区", {"retrievedAt": "2026-12-08"}),
+  iconFamilies: post("2129895473175724541", "2026-12-07", "同一图标的多种风格", {"retrievedAt": "2026-12-08", "originalCreator": "Hugeicons", "originalCreatorUrl": "https://x.com/huge_icons/status/2129853412221288632"}),
+  brandIcons: post("2129910716257951820", "2026-12-07", "应用图标与品牌识别", {"retrievedAt": "2026-12-08", "originalCreator": "Yahyavision", "originalCreatorUrl": "https://x.com/yahyavision/status/2129908795404939562"}),
   s028: post("2128290620401697210", "2026-12-03", "999 个小技巧 · 028：消除布局偏移", {episode:28, retrievedAt:"2026-12-03"}),
   physicalIndex: post("2127944923852988685", "2026-12-02", "从书脊、杂志和卡牌提取交互形式", {retrievedAt:"2026-12-03", originalCreator:"Visual Explorer · 作品设计 @juli_fella", originalCreatorUrl:"https://x.com/visualexplr/status/2127831833463456181"}),
   motionReading: post("2127947988446449877", "2026-12-02", "入场与卡片滚动的延伸图解", {retrievedAt:"2026-12-03",originalCreator:"雷电芽衣",originalCreatorUrl:"https://x.com/ZacharyZhang/status/2127945353873768523"}),
@@ -112,6 +116,7 @@ export const series = [
   { number: "026", title: "浮层避让", source: sources.s026, entries: ["overlay-positioning"] },
   { number: "027", title: "元素入场动效", source: sources.s027, entries: ["entrance-motion"] },
   { number: "028", title: "消除布局偏移", source: sources.s028, entries: ["layout-shift"] },
+  { number: "029", title: "内容溢出处理", source: sources.s029, entries: ["content-overflow"] },
 ];
 
 export const coverage = {

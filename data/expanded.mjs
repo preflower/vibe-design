@@ -491,7 +491,7 @@ export const expandedEntries = [
     "category": "guideline",
     "visual": "semantic",
     "source": "icons",
-    "secondarySources": ["duotoneIcons", "folderMorph", "motionIcons"],
+    "secondarySources": ["duotoneIcons", "folderMorph", "motionIcons", "iconFamilies"],
     "tags": [
       "图标",
       "开关",
@@ -670,7 +670,7 @@ export const expandedEntries = [
     related: ['holographic','message-bubbles']
   },
   {
-    id: 'hover-timing', topic: 'components', title: '悬停延时', english: 'Hover timing', category: 'technique', visual: 'cascade', source: 's025',
+    id: 'hover-timing', topic: 'components', title: '悬停延时', english: 'Hover timing', category: 'technique', visual: 'cascade', source: 's025', secondarySources: ['s029'],
     tags: ['工具提示','悬停','延迟','浮层','工具栏'],
     summary: '光标路过时稍等，用户开始逐个查看时立即切换，移向浮层时给手留一点余地。',
     definition: '一排工具按钮若碰到就弹出提示，光标横穿时会闪过一串标签。但用户已经停下来读了第一个提示，移向相邻按钮时，再等一次就显得迟钝。可以让同组提示共享这个浏览状态。',
@@ -730,7 +730,7 @@ export const expandedEntries = [
     related: ['loading-states','alignment','continuity']
   },
   {
-    id: 'semantic-truncation', topic: 'layout', title: '按语义截断文本', english: 'Semantic text truncation', category: 'technique', visual: 'alignment', source: 'truncate',
+    id: 'semantic-truncation', topic: 'layout', title: '按语义截断文本', english: 'Semantic text truncation', category: 'technique', visual: 'alignment', source: 'truncate', secondarySources: ['s029'],
     tags: ['省略号','表格','文件名','长文本'],
     summary: '一列名称放不下时，保留能让人认出每一项的部分。',
     definition: '截断的位置取决于用户靠什么区分内容。会话标题通常靠开头辨认，文件名可能要同时看开头和扩展名，连续编号则往往只差最后几位。',
@@ -769,5 +769,25 @@ export const expandedEntries = [
     steps: ['列出主要任务，为每个任务选一个能体现用途的角色或物件。','卡片上保留工具名称，让整张卡片都能打开对应页面。','用键盘和手机各走一遍，确认焦点清楚，触屏用户也能直接看到名称。'],
     avoid: '只写角色名，把实际功能藏在悬停说明里，让用户逐个猜入口。',
     related: ['progressive-disclosure','semantic-components','book-reveal']
+  },
+  {
+    id: 'content-overflow', topic: 'layout', title: '内容溢出处理', english: 'Content overflow', category: 'technique', visual: 'alignment', source: 's029',
+    tags: ['响应式布局','文本截断','滚动提示','工具提示','窄屏'],
+    summary: '一行放不下时，先判断用户需要读全、区分各项，还是只要知道后面还有内容。',
+    definition: '内容溢出指文字或控件超出了容器能显示的范围。比如订单列表变窄时，金额要完整显示，订单号可以省略重复前缀，一排筛选项则可以横向滚动。',
+    when: '换成长文件名、其他语言或窄屏后，列表难以区分、工具栏挤成两行，或用户找不到后面的选项时。',
+    steps: ['先保留金额等必须读全的信息。对照相邻项目，找出名称中能省略的重复部分。','横向列表还有内容时，在对应边缘加渐隐或滚动箭头。到达末端就撤掉该侧提示。','只有文字被截断时才补充全文提示。同组提示之间切换可直接显示，触屏也要能查看全文。','空间仍然不足时，把熟悉的次要动作缩成图标，保留可访问名称，再用最长文案复查。'],
+    avoid: '给所有字段统一加省略号，或把完整信息藏在只能用鼠标触发的提示里。',
+    related: ['semantic-truncation','hover-timing','layout-shift']
+  },
+  {
+    id: 'app-icon-design', topic: 'visual', title: '应用启动图标', english: 'App launcher icon', category: 'technique', visual: 'optical', source: 'launcherIcon', secondarySources: ['brandIcons'],
+    tags: ['App 图标','品牌识别','构图','深色模式','Icon Composer'],
+    summary: '把图标放回手机主屏，检查用户能否从一排应用中认出它。',
+    definition: '启动图标是用户打开应用时寻找的视觉标记。它可以沿用品牌符号，也可以用角色或物件表达产品特点。画面里有多个元素时，要让其中一个先被看见。',
+    when: '准备发布应用、把品牌标识改成桌面图标，或需要适配深色和单色外观时。',
+    steps: ['选一个容易辨认的主体，分别试居中、放大和从边角探出的构图。','把几版缩到主屏尺寸，与常用应用并排看。先检查轮廓，再决定保留哪些纹理。','对照背景调整投影颜色。例如浅黄色背景可以试橙色阴影。','在深色、浅色和单色外观下分别预览，确认裁切和明暗变化后仍能辨认主体。'],
+    avoid: '让多个元素一样大、一样亮，或只在放大的画板上判断细节。',
+    related: ['icon-simplification','brand-moodboard','liquid-glass']
   }
 ];
