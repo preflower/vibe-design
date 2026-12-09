@@ -3,7 +3,7 @@
   "version": 1,
   "name": "Vibe Design",
   "language": "zh-CN",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "editorialPolicy": "解释由本站编写，提示词按条保留作者与出处。",
   "entries": [
     {
@@ -1141,6 +1141,22 @@
         "discoveryUrl": "https://teapawt.org/Kubai087?cursor=DAAHCgABHXX4BJo%5F%5Fv0LAAIAAAATMjExNTI1NDEwMzI0MDgxODczMAgAAwAAAAIAAA",
         "episode": 3
       },
+      "secondarySources": [
+        {
+          "id": "2130118576447381899",
+          "author": "枯白 Kubai",
+          "handle": "@Kubai087",
+          "title": "Bklit 图表库的抖动效果",
+          "published": "2026-12-08",
+          "url": "https://x.com/Kubai087/status/2130118576447381899",
+          "retrievedAt": "2026-12-09",
+          "verification": "已通过 FxTwitter 逐条读取原帖文本",
+          "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2130118576447381899",
+          "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+          "originalCreator": "Bklit",
+          "originalCreatorUrl": "https://bklit.com/docs/utility/dither"
+        }
+      ],
       "tags": [
         "Dither",
         "像素",
@@ -1167,8 +1183,7 @@
       "promptSourceUrls": [
         "https://x.com/Kubai087/status/2115091203465290087"
       ],
-      "episode": "003",
-      "secondarySources": []
+      "episode": "003"
     },
     {
       "id": "mixed-typesetting",
@@ -1342,6 +1357,22 @@
         "discoveryUrl": "https://teapawt.org/Kubai087?cursor=DAAHCgABHXX4BJo%5F%5F28LAAIAAAATMjExNzc4MjMzNzY5ODMyNDg0NggAAwAAAAIAAA",
         "episode": 10
       },
+      "secondarySources": [
+        {
+          "id": "2130119142300922164",
+          "author": "枯白 Kubai",
+          "handle": "@Kubai087",
+          "title": "Soundscapes 的玻璃图标与单色符号",
+          "published": "2026-12-08",
+          "url": "https://x.com/Kubai087/status/2130119142300922164",
+          "retrievedAt": "2026-12-09",
+          "verification": "已通过 FxTwitter 逐条读取原帖文本",
+          "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2130119142300922164",
+          "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+          "originalCreator": "Andreas Storm",
+          "originalCreatorUrl": "https://x.com/avstorm/status/2130016832786694178"
+        }
+      ],
       "tags": [
         "玻璃",
         "折射",
@@ -1368,8 +1399,7 @@
       "promptSourceUrls": [
         "https://x.com/Kubai087/status/2117782337698324846"
       ],
-      "episode": "010",
-      "secondarySources": []
+      "episode": "010"
     },
     {
       "id": "motion-easing",
@@ -2004,6 +2034,18 @@
           "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
           "originalCreator": "Hugeicons",
           "originalCreatorUrl": "https://x.com/huge_icons/status/2129853412221288632"
+        },
+        {
+          "id": "2130195734901473347",
+          "author": "枯白 Kubai",
+          "handle": "@Kubai087",
+          "title": "美容与美发图标的三种风格和悬停动效",
+          "published": "2026-12-08",
+          "url": "https://x.com/Kubai087/status/2130195734901473347",
+          "retrievedAt": "2026-12-09",
+          "verification": "已通过 FxTwitter 逐条读取原帖文本",
+          "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2130195734901473347",
+          "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。"
         }
       ],
       "tags": [
@@ -2455,6 +2497,20 @@
           "verification": "已通过 FxTwitter 逐条读取原帖文本",
           "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2126103713727058041",
           "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。"
+        },
+        {
+          "id": "2130356290421719552",
+          "author": "枯白 Kubai",
+          "handle": "@Kubai087",
+          "title": "用 /viewport-audit 检查不同宽度下的布局",
+          "published": "2026-12-08",
+          "url": "https://x.com/Kubai087/status/2130356290421719552",
+          "retrievedAt": "2026-12-09",
+          "verification": "已通过 FxTwitter 逐条读取原帖文本",
+          "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2130356290421719552",
+          "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+          "originalCreator": "Jakub Krehel",
+          "originalCreatorUrl": "https://x.com/jakubkrehel/status/2130348809188196370"
         }
       ],
       "tags": [
@@ -2468,6 +2524,7 @@
       "definition": "桌面标签栏搬到手机后，拇指可能够不到；原本用鼠标触发的悬停效果，也可能在抬手后继续保留。Kubai 在移动阅读页里把常用导航放到底部，向下阅读时收起，向上滚动或点按时展开。在后续演示里，收起的底栏改用数字显示阅读进度，让读者在导航让出空间后仍知道自己读到了哪里。",
       "when": "把已有网站适配到手机，尤其是有长文、固定导航或全屏弹窗的页面时。",
       "steps": [
+        "先在几个不同宽度下检查页面。Jakub Krehel 的 /viewport-audit 可以用截图标出布局问题，修复后再用真机复查。",
         "点按后移开手指，检查是否留下黑块或悬停态。若关闭默认点击高亮，要提供清楚的按压反馈，并保留键盘焦点。",
         "用一只手切换常用栏目，再上下滚动。检查收起的底栏是否容易找回，最后一行内容是否被遮住。",
         "在 Safari 真机上打开和关闭弹窗，比较屏幕边缘、浏览器工具栏与页面背景的颜色。",
@@ -3228,6 +3285,7 @@
       "promptAuthor": "@Kubai087",
       "promptKind": "original",
       "promptSourceUrls": [
+        "https://x.com/Kubai087/status/2130106349631815799",
         "https://vibedesign.tips/zh/029-text-overflow/"
       ],
       "episode": "029",
@@ -3266,6 +3324,20 @@
           "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
           "originalCreator": "Yahyavision",
           "originalCreatorUrl": "https://x.com/yahyavision/status/2129908795404939562"
+        },
+        {
+          "id": "2130119142300922164",
+          "author": "枯白 Kubai",
+          "handle": "@Kubai087",
+          "title": "Soundscapes 的玻璃图标与单色符号",
+          "published": "2026-12-08",
+          "url": "https://x.com/Kubai087/status/2130119142300922164",
+          "retrievedAt": "2026-12-09",
+          "verification": "已通过 FxTwitter 逐条读取原帖文本",
+          "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2130119142300922164",
+          "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+          "originalCreator": "Andreas Storm",
+          "originalCreatorUrl": "https://x.com/avstorm/status/2130016832786694178"
         }
       ],
       "tags": [
@@ -3299,6 +3371,107 @@
         "https://x.com/Kubai087/status/2129825786463133802"
       ],
       "episode": null
+    },
+    {
+      "id": "particle-slider",
+      "topic": "components",
+      "title": "粒子滑块",
+      "english": "Particle slider",
+      "category": "technique",
+      "visual": "tactile",
+      "source": {
+        "id": "2130342987075027189",
+        "author": "枯白 Kubai",
+        "handle": "@Kubai087",
+        "title": "用粒子聚散表现滑块档位",
+        "published": "2026-12-08",
+        "url": "https://x.com/Kubai087/status/2130342987075027189",
+        "retrievedAt": "2026-12-09",
+        "verification": "已通过 FxTwitter 逐条读取原帖文本",
+        "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2130342987075027189",
+        "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+        "originalCreator": "zadriel",
+        "originalCreatorUrl": "https://x.com/UXzadriel/status/2130272239559782532"
+      },
+      "tags": [
+        "滑杆",
+        "拖动",
+        "档位",
+        "粒子动效",
+        "操作反馈"
+      ],
+      "summary": "拖动滑块时，让粒子跟着散开、聚拢，帮助用户感知档位变化。",
+      "definition": "滑块的位置表示当前值，粒子负责表现变化过程。zadriel 的示例把圆形滑块拆成粒子，移动时沿轨道散开，到达新位置后重新聚成圆形。",
+      "when": "调节强度、用量或效果等级，希望拖动过程有明显反馈，同时需要看清最终值时。",
+      "steps": [
+        "先让普通滑块支持拖动、点击和键盘调节，显示当前档位。",
+        "让粒子跟随滑块的实际位置，快速反向拖动时也能立即跟上。",
+        "停下后让粒子聚回滑块。开启减少动态效果时，直接移动滑块并更新数值。"
+      ],
+      "avoid": "让用户等粒子聚拢后才能继续操作，或让粒子盖住刻度。",
+      "prompt": "为现有强度滑块加入粒子反馈。滑块和数值随输入即时更新，拖动时少量粒子向外散开，停下后聚回当前位置。保留键盘操作和可访问名称，开启减少动态效果时关闭粒子。",
+      "related": [
+        "tactile-buttons",
+        "drag-feedback",
+        "motion-easing"
+      ],
+      "number": "57",
+      "contentType": "editorial-explanation",
+      "promptAuthor": "vibe-design",
+      "promptKind": "editorial",
+      "promptSourceUrls": [],
+      "episode": null,
+      "secondarySources": []
+    },
+    {
+      "id": "visual-metaphor",
+      "topic": "visual",
+      "title": "视觉隐喻",
+      "english": "Visual metaphor",
+      "category": "technique",
+      "visual": "holo",
+      "source": {
+        "id": "2130219583361667456",
+        "author": "枯白 Kubai",
+        "handle": "@Kubai087",
+        "title": "Google 用能量统一色彩与动效",
+        "published": "2026-12-08",
+        "url": "https://x.com/Kubai087/status/2130219583361667456",
+        "retrievedAt": "2026-12-09",
+        "verification": "已通过 FxTwitter 逐条读取原帖文本",
+        "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2130219583361667456",
+        "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+        "originalCreator": "Google Design",
+        "originalCreatorUrl": "https://x.com/GoogleDesign/status/2130086786558992666"
+      },
+      "tags": [
+        "品牌",
+        "视觉方向",
+        "渐变",
+        "动效"
+      ],
+      "summary": "选一个熟悉的概念，用它决定产品的颜色、形状和动作。",
+      "definition": "视觉隐喻借用人们熟悉的事物来表达抽象感受。Google Design 用「能量」表现智能，让标志中的光感、渐变和响应操作的动作传递同一种感觉。",
+      "when": "团队能说出想传达的感受，但在做图标、等待状态和页面动效时，各自选了不同的表达方式。",
+      "steps": [
+        "写下产品想让人感受到什么，再选一个能让人联想到这种感受的事物。",
+        "把它拆成看得见的特征。例如光可以聚拢、扩散、变亮，分别试在选中、展开和响应输入上。",
+        "把静态图标、加载过程和完成状态并排检查，保留能帮助用户理解状态的特征。"
+      ],
+      "avoid": "给所有元素套上同一种发光效果，让用户分不清哪个状态发生了变化。",
+      "prompt": "从产品想传达的感受出发，提出两个视觉隐喻。分别说明它们会怎样影响形状、颜色和动作，用同一个输入框的空闲、处理中、完成三个状态演示。保证静止时也能区分状态。",
+      "related": [
+        "brand-moodboard",
+        "parallel-design",
+        "skeuomorphism"
+      ],
+      "number": "58",
+      "contentType": "editorial-explanation",
+      "promptAuthor": "vibe-design",
+      "promptKind": "editorial",
+      "promptSourceUrls": [],
+      "episode": null,
+      "secondarySources": []
     }
   ]
 }

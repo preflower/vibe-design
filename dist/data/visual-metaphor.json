@@ -1,0 +1,50 @@
+{
+  "id": "visual-metaphor",
+  "topic": "visual",
+  "title": "视觉隐喻",
+  "english": "Visual metaphor",
+  "category": "technique",
+  "visual": "holo",
+  "source": {
+    "id": "2130219583361667456",
+    "author": "枯白 Kubai",
+    "handle": "@Kubai087",
+    "title": "Google 用能量统一色彩与动效",
+    "published": "2026-12-08",
+    "url": "https://x.com/Kubai087/status/2130219583361667456",
+    "retrievedAt": "2026-12-09",
+    "verification": "已通过 FxTwitter 逐条读取原帖文本",
+    "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2130219583361667456",
+    "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+    "originalCreator": "Google Design",
+    "originalCreatorUrl": "https://x.com/GoogleDesign/status/2130086786558992666"
+  },
+  "tags": [
+    "品牌",
+    "视觉方向",
+    "渐变",
+    "动效"
+  ],
+  "summary": "选一个熟悉的概念，用它决定产品的颜色、形状和动作。",
+  "definition": "视觉隐喻借用人们熟悉的事物来表达抽象感受。Google Design 用「能量」表现智能，让标志中的光感、渐变和响应操作的动作传递同一种感觉。",
+  "when": "团队能说出想传达的感受，但在做图标、等待状态和页面动效时，各自选了不同的表达方式。",
+  "steps": [
+    "写下产品想让人感受到什么，再选一个能让人联想到这种感受的事物。",
+    "把它拆成看得见的特征。例如光可以聚拢、扩散、变亮，分别试在选中、展开和响应输入上。",
+    "把静态图标、加载过程和完成状态并排检查，保留能帮助用户理解状态的特征。"
+  ],
+  "avoid": "给所有元素套上同一种发光效果，让用户分不清哪个状态发生了变化。",
+  "prompt": "从产品想传达的感受出发，提出两个视觉隐喻。分别说明它们会怎样影响形状、颜色和动作，用同一个输入框的空闲、处理中、完成三个状态演示。保证静止时也能区分状态。",
+  "related": [
+    "brand-moodboard",
+    "parallel-design",
+    "skeuomorphism"
+  ],
+  "number": "58",
+  "contentType": "editorial-explanation",
+  "promptAuthor": "vibe-design",
+  "promptKind": "editorial",
+  "promptSourceUrls": [],
+  "episode": null,
+  "secondarySources": []
+}

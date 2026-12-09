@@ -90,7 +90,7 @@ lg (16px label, u = 16/14 px, so height 45.7px, radius 11.4px, lift shadow
 - 发布: 2026-10-25
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2114378773655326873
-- 收录时间: 2026-12-08
+- 收录时间: 2026-12-09
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2126556785117147435
 

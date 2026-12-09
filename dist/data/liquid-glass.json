@@ -19,6 +19,22 @@
     "discoveryUrl": "https://teapawt.org/Kubai087?cursor=DAAHCgABHXX4BJo%5F%5F28LAAIAAAATMjExNzc4MjMzNzY5ODMyNDg0NggAAwAAAAIAAA",
     "episode": 10
   },
+  "secondarySources": [
+    {
+      "id": "2130119142300922164",
+      "author": "枯白 Kubai",
+      "handle": "@Kubai087",
+      "title": "Soundscapes 的玻璃图标与单色符号",
+      "published": "2026-12-08",
+      "url": "https://x.com/Kubai087/status/2130119142300922164",
+      "retrievedAt": "2026-12-09",
+      "verification": "已通过 FxTwitter 逐条读取原帖文本",
+      "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2130119142300922164",
+      "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+      "originalCreator": "Andreas Storm",
+      "originalCreatorUrl": "https://x.com/avstorm/status/2130016832786694178"
+    }
+  ],
   "tags": [
     "玻璃",
     "折射",
@@ -45,6 +61,5 @@
   "promptSourceUrls": [
     "https://x.com/Kubai087/status/2117782337698324846"
   ],
-  "episode": "010",
-  "secondarySources": []
+  "episode": "010"
 }

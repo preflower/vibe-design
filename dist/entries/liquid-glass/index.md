@@ -8,6 +8,8 @@ ID: liquid-glass
 
 ## 来源媒体
 - [视频 · @Kubai087](https://x.com/Kubai087/status/2117782193108082923)
+- [图片 · @avstorm](https://x.com/avstorm/status/2130016832786694178)
+- [图片 · @avstorm](https://x.com/avstorm/status/2130016832786694178)
 
 ## 解释（本站整理）
 原帖将材质拆成背景处理、阴影、折射、着色、高光和文字处理。本站示意聚焦背景与层次，折射应依据平台和性能预算另外评估。
@@ -93,7 +95,8 @@ Hover brightens the tint by about 14% instead of lifting a shadow.
 - 发布: 2026-11-04
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2117782193108082923
-- 收录时间: 2026-12-08
+- 收录时间: 2026-12-09
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
+- 相关来源: https://x.com/Kubai087/status/2130119142300922164
 
 笔记解释由本站整理。

@@ -19,6 +19,22 @@
     "discoveryUrl": "https://teapawt.org/Kubai087?cursor=DAAHCgABHXX4BJo%5F%5Fv0LAAIAAAATMjExNTI1NDEwMzI0MDgxODczMAgAAwAAAAIAAA",
     "episode": 3
   },
+  "secondarySources": [
+    {
+      "id": "2130118576447381899",
+      "author": "枯白 Kubai",
+      "handle": "@Kubai087",
+      "title": "Bklit 图表库的抖动效果",
+      "published": "2026-12-08",
+      "url": "https://x.com/Kubai087/status/2130118576447381899",
+      "retrievedAt": "2026-12-09",
+      "verification": "已通过 FxTwitter 逐条读取原帖文本",
+      "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2130118576447381899",
+      "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+      "originalCreator": "Bklit",
+      "originalCreatorUrl": "https://bklit.com/docs/utility/dither"
+    }
+  ],
   "tags": [
     "Dither",
     "像素",
@@ -45,6 +61,5 @@
   "promptSourceUrls": [
     "https://x.com/Kubai087/status/2115091203465290087"
   ],
-  "episode": "003",
-  "secondarySources": []
+  "episode": "003"
 }

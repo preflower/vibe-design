@@ -1,0 +1,51 @@
+{
+  "id": "particle-slider",
+  "topic": "components",
+  "title": "粒子滑块",
+  "english": "Particle slider",
+  "category": "technique",
+  "visual": "tactile",
+  "source": {
+    "id": "2130342987075027189",
+    "author": "枯白 Kubai",
+    "handle": "@Kubai087",
+    "title": "用粒子聚散表现滑块档位",
+    "published": "2026-12-08",
+    "url": "https://x.com/Kubai087/status/2130342987075027189",
+    "retrievedAt": "2026-12-09",
+    "verification": "已通过 FxTwitter 逐条读取原帖文本",
+    "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2130342987075027189",
+    "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+    "originalCreator": "zadriel",
+    "originalCreatorUrl": "https://x.com/UXzadriel/status/2130272239559782532"
+  },
+  "tags": [
+    "滑杆",
+    "拖动",
+    "档位",
+    "粒子动效",
+    "操作反馈"
+  ],
+  "summary": "拖动滑块时，让粒子跟着散开、聚拢，帮助用户感知档位变化。",
+  "definition": "滑块的位置表示当前值，粒子负责表现变化过程。zadriel 的示例把圆形滑块拆成粒子，移动时沿轨道散开，到达新位置后重新聚成圆形。",
+  "when": "调节强度、用量或效果等级，希望拖动过程有明显反馈，同时需要看清最终值时。",
+  "steps": [
+    "先让普通滑块支持拖动、点击和键盘调节，显示当前档位。",
+    "让粒子跟随滑块的实际位置，快速反向拖动时也能立即跟上。",
+    "停下后让粒子聚回滑块。开启减少动态效果时，直接移动滑块并更新数值。"
+  ],
+  "avoid": "让用户等粒子聚拢后才能继续操作，或让粒子盖住刻度。",
+  "prompt": "为现有强度滑块加入粒子反馈。滑块和数值随输入即时更新，拖动时少量粒子向外散开，停下后聚回当前位置。保留键盘操作和可访问名称，开启减少动态效果时关闭粒子。",
+  "related": [
+    "tactile-buttons",
+    "drag-feedback",
+    "motion-easing"
+  ],
+  "number": "57",
+  "contentType": "editorial-explanation",
+  "promptAuthor": "vibe-design",
+  "promptKind": "editorial",
+  "promptSourceUrls": [],
+  "episode": null,
+  "secondarySources": []
+}

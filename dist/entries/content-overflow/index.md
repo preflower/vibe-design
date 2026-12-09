@@ -74,6 +74,8 @@ Then list the shared changes (in which components, styles or tokens) separately 
 - No number, status or date is cut at any width.
 - A screen reader reads the full text of every cut element.
 
+提示词原文：https://x.com/Kubai087/status/2130106349631815799
+
 提示词原文：https://vibedesign.tips/zh/029-text-overflow/
 
 ## 来源
@@ -82,7 +84,7 @@ Then list the shared changes (in which components, styles or tokens) separately 
 - 发布: 2026-12-08
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2130102559582933352
-- 收录时间: 2026-12-08
+- 收录时间: 2026-12-09
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。

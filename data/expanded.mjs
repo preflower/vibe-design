@@ -65,6 +65,7 @@ export const expandedEntries = [
     "category": "technique",
     "visual": "dither",
     "source": "s003",
+    "secondarySources": ["chartDither"],
     "tags": [
       "Dither",
       "像素",
@@ -178,6 +179,7 @@ export const expandedEntries = [
     "category": "style",
     "visual": "glass",
     "source": "s010",
+    "secondarySources": ["soundscapesIcon"],
     "tags": [
       "玻璃",
       "折射",
@@ -491,7 +493,7 @@ export const expandedEntries = [
     "category": "guideline",
     "visual": "semantic",
     "source": "icons",
-    "secondarySources": ["duotoneIcons", "folderMorph", "motionIcons", "iconFamilies"],
+    "secondarySources": ["duotoneIcons", "folderMorph", "motionIcons", "iconFamilies", "salonIcons"],
     "tags": [
       "图标",
       "开关",
@@ -641,11 +643,11 @@ export const expandedEntries = [
   },
   {
     id: 'mobile-web-adaptation', topic: 'system', title: '移动网页适配', english: 'Mobile web adaptation', category: 'guideline', visual: 'semantic',
-    source: 's023', secondarySources: ['mobileReading','readingProgress'], tags: ['移动端','触控','底部导航','Safari','PWA'],
+    source: 's023', secondarySources: ['mobileReading','readingProgress','viewportAudit'], tags: ['移动端','触控','底部导航','Safari','PWA'],
     summary: '用手机点按、滚动和打开弹窗，检查桌面布局缩窄后容易漏掉的交互。',
     definition: '桌面标签栏搬到手机后，拇指可能够不到；原本用鼠标触发的悬停效果，也可能在抬手后继续保留。Kubai 在移动阅读页里把常用导航放到底部，向下阅读时收起，向上滚动或点按时展开。在后续演示里，收起的底栏改用数字显示阅读进度，让读者在导航让出空间后仍知道自己读到了哪里。',
     when: '把已有网站适配到手机，尤其是有长文、固定导航或全屏弹窗的页面时。',
-    steps: ['点按后移开手指，检查是否留下黑块或悬停态。若关闭默认点击高亮，要提供清楚的按压反馈，并保留键盘焦点。','用一只手切换常用栏目，再上下滚动。检查收起的底栏是否容易找回，最后一行内容是否被遮住。','在 Safari 真机上打开和关闭弹窗，比较屏幕边缘、浏览器工具栏与页面背景的颜色。','如果支持添加到主屏幕，再从桌面图标冷启动一次，检查启动页、导航和底部安全区。'],
+    steps: ['先在几个不同宽度下检查页面。Jakub Krehel 的 /viewport-audit 可以用截图标出布局问题，修复后再用真机复查。','点按后移开手指，检查是否留下黑块或悬停态。若关闭默认点击高亮，要提供清楚的按压反馈，并保留键盘焦点。','用一只手切换常用栏目，再上下滚动。检查收起的底栏是否容易找回，最后一行内容是否被遮住。','在 Safari 真机上打开和关闭弹窗，比较屏幕边缘、浏览器工具栏与页面背景的颜色。','如果支持添加到主屏幕，再从桌面图标冷启动一次，检查启动页、导航和底部安全区。'],
     avoid: '只在桌面浏览器里缩窄窗口，就认定触控、浏览器工具栏和独立启动都已适配。',
     related: ['wiki-navigation','tactile-buttons','continuity']
   },
@@ -781,7 +783,7 @@ export const expandedEntries = [
     related: ['semantic-truncation','hover-timing','layout-shift']
   },
   {
-    id: 'app-icon-design', topic: 'visual', title: '应用启动图标', english: 'App launcher icon', category: 'technique', visual: 'optical', source: 'launcherIcon', secondarySources: ['brandIcons'],
+    id: 'app-icon-design', topic: 'visual', title: '应用启动图标', english: 'App launcher icon', category: 'technique', visual: 'optical', source: 'launcherIcon', secondarySources: ['brandIcons','soundscapesIcon'],
     tags: ['App 图标','品牌识别','构图','深色模式','Icon Composer'],
     summary: '把图标放回手机主屏，检查用户能否从一排应用中认出它。',
     definition: '启动图标是用户打开应用时寻找的视觉标记。它可以沿用品牌符号，也可以用角色或物件表达产品特点。画面里有多个元素时，要让其中一个先被看见。',
@@ -789,5 +791,27 @@ export const expandedEntries = [
     steps: ['选一个容易辨认的主体，分别试居中、放大和从边角探出的构图。','把几版缩到主屏尺寸，与常用应用并排看。先检查轮廓，再决定保留哪些纹理。','对照背景调整投影颜色。例如浅黄色背景可以试橙色阴影。','在深色、浅色和单色外观下分别预览，确认裁切和明暗变化后仍能辨认主体。'],
     avoid: '让多个元素一样大、一样亮，或只在放大的画板上判断细节。',
     related: ['icon-simplification','brand-moodboard','liquid-glass']
+  },
+  {
+    id: 'particle-slider', topic: 'components', title: '粒子滑块', english: 'Particle slider', category: 'technique', visual: 'tactile', source: 'particleSlider',
+    tags: ['滑杆','拖动','档位','粒子动效','操作反馈'],
+    summary: '拖动滑块时，让粒子跟着散开、聚拢，帮助用户感知档位变化。',
+    definition: '滑块的位置表示当前值，粒子负责表现变化过程。zadriel 的示例把圆形滑块拆成粒子，移动时沿轨道散开，到达新位置后重新聚成圆形。',
+    when: '调节强度、用量或效果等级，希望拖动过程有明显反馈，同时需要看清最终值时。',
+    steps: ['先让普通滑块支持拖动、点击和键盘调节，显示当前档位。','让粒子跟随滑块的实际位置，快速反向拖动时也能立即跟上。','停下后让粒子聚回滑块。开启减少动态效果时，直接移动滑块并更新数值。'],
+    avoid: '让用户等粒子聚拢后才能继续操作，或让粒子盖住刻度。',
+    prompt: '为现有强度滑块加入粒子反馈。滑块和数值随输入即时更新，拖动时少量粒子向外散开，停下后聚回当前位置。保留键盘操作和可访问名称，开启减少动态效果时关闭粒子。',
+    related: ['tactile-buttons','drag-feedback','motion-easing']
+  },
+  {
+    id: 'visual-metaphor', topic: 'visual', title: '视觉隐喻', english: 'Visual metaphor', category: 'technique', visual: 'holo', source: 'energyMetaphor',
+    tags: ['品牌','视觉方向','渐变','动效'],
+    summary: '选一个熟悉的概念，用它决定产品的颜色、形状和动作。',
+    definition: '视觉隐喻借用人们熟悉的事物来表达抽象感受。Google Design 用「能量」表现智能，让标志中的光感、渐变和响应操作的动作传递同一种感觉。',
+    when: '团队能说出想传达的感受，但在做图标、等待状态和页面动效时，各自选了不同的表达方式。',
+    steps: ['写下产品想让人感受到什么，再选一个能让人联想到这种感受的事物。','把它拆成看得见的特征。例如光可以聚拢、扩散、变亮，分别试在选中、展开和响应输入上。','把静态图标、加载过程和完成状态并排检查，保留能帮助用户理解状态的特征。'],
+    avoid: '给所有元素套上同一种发光效果，让用户分不清哪个状态发生了变化。',
+    prompt: '从产品想传达的感受出发，提出两个视觉隐喻。分别说明它们会怎样影响形状、颜色和动作，用同一个输入框的空闲、处理中、完成三个状态演示。保证静止时也能区分状态。',
+    related: ['brand-moodboard','parallel-design','skeuomorphism']
   }
 ];

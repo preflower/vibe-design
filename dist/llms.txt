@@ -1,6 +1,6 @@
 # Vibe Design
 
-> 给用户与 AI 的静态设计知识库。56 条笔记，选题来自 76 篇公开帖子。
+> 给用户与 AI 的静态设计知识库。58 条笔记，选题来自 82 篇公开帖子。
 
 ## 阅读约定
 - 正文是本站解释，非原帖逐字摘录。
@@ -73,3 +73,5 @@
 - [游戏化导航 / Game-inspired navigation](https://vibe-design.carefulgardenia8.chatgpt.site/entries/game-navigation/index.md): 把选择工具做成选角色，让每张卡片代表一个明确的去处。
 - [内容溢出处理 / Content overflow](https://vibe-design.carefulgardenia8.chatgpt.site/entries/content-overflow/index.md): 一行放不下时，先判断用户需要读全、区分各项，还是只要知道后面还有内容。
 - [应用启动图标 / App launcher icon](https://vibe-design.carefulgardenia8.chatgpt.site/entries/app-icon-design/index.md): 把图标放回手机主屏，检查用户能否从一排应用中认出它。
+- [粒子滑块 / Particle slider](https://vibe-design.carefulgardenia8.chatgpt.site/entries/particle-slider/index.md): 拖动滑块时，让粒子跟着散开、聚拢，帮助用户感知档位变化。
+- [视觉隐喻 / Visual metaphor](https://vibe-design.carefulgardenia8.chatgpt.site/entries/visual-metaphor/index.md): 选一个熟悉的概念，用它决定产品的颜色、形状和动作。

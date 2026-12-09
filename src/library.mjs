@@ -9,7 +9,7 @@ const counts = Object.fromEntries(Object.keys(topics).map(topic => [
 
 const tasks = [
   { id:'direction', label:'确定视觉风格', hint:'比较拟物、玻璃与字符艺术', notes:[
-    'parallel-design','visual-reference-rating','brand-moodboard','skeuomorphism','liquid-glass','ascii'
+    'visual-metaphor','parallel-design','visual-reference-rating','brand-moodboard','skeuomorphism','liquid-glass','ascii'
   ] },
   { id:'build', label:'建立设计规范', hint:'统一字号、间距、圆角和组件用法', notes:[
     'mobile-web-adaptation','design-tokens','typography-scale','spacing-scale','nested-radius','continuous-corners','semantic-components','choice-controls','icon-states'
@@ -19,11 +19,11 @@ const tasks = [
     'progressive-disclosure','wiki-navigation','game-navigation'
   ] },
   { id:'controls', label:'设计组件与反馈', hint:'选用控件，处理等待、成功和失败', notes:[
-    'semantic-components','choice-controls','overlay-choice','overlay-positioning','hover-timing','cascade-safe-zone','progressive-disclosure',
+    'semantic-components','choice-controls','particle-slider','overlay-choice','overlay-positioning','hover-timing','cascade-safe-zone','progressive-disclosure',
     'dot-grid-loading','empty-states','loading-states','optimistic-ui','toast','notification','onboarding-preview','drag-feedback','icon-states'
   ] },
   { id:'animate', label:'编排界面动效', hint:'找按压、展开、退场和滚动的参考', notes:[
-    'tactile-buttons','book-reveal','drag-feedback','entrance-motion','exit-motion','scroll-cards','ring-carousel','parallax-card','halo-ripple','continuity','motion-easing'
+    'tactile-buttons','book-reveal','drag-feedback','particle-slider','entrance-motion','exit-motion','scroll-cards','ring-carousel','parallax-card','halo-ripple','continuity','motion-easing'
   ] },
   { id:'details', label:'打磨视觉细节', hint:'调整图标、材质和纹理', notes:[
     'optical-alignment','app-icon-design','icon-simplification','vector-extrusion','tactile-buttons',

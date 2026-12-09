@@ -10,6 +10,7 @@ ID: mobile-web-adaptation
 - [视频 · @Kubai087](https://x.com/Kubai087/status/2125029129619644704)
 - [视频 · @Kubai087](https://x.com/Kubai087/status/2124901875090968996)
 - [视频 · @Kubai087](https://x.com/Kubai087/status/2126103713727058041)
+- [图片 · @jakubkrehel](https://x.com/jakubkrehel/status/2130348809188196370)
 
 ## 解释（本站整理）
 桌面标签栏搬到手机后，拇指可能够不到；原本用鼠标触发的悬停效果，也可能在抬手后继续保留。Kubai 在移动阅读页里把常用导航放到底部，向下阅读时收起，向上滚动或点按时展开。在后续演示里，收起的底栏改用数字显示阅读进度，让读者在导航让出空间后仍知道自己读到了哪里。
@@ -18,6 +19,7 @@ ID: mobile-web-adaptation
 把已有网站适配到手机，尤其是有长文、固定导航或全屏弹窗的页面时。
 
 ## 怎么用
+- 先在几个不同宽度下检查页面。Jakub Krehel 的 /viewport-audit 可以用截图标出布局问题，修复后再用真机复查。
 - 点按后移开手指，检查是否留下黑块或悬停态。若关闭默认点击高亮，要提供清楚的按压反馈，并保留键盘焦点。
 - 用一只手切换常用栏目，再上下滚动。检查收起的底栏是否容易找回，最后一行内容是否被遮住。
 - 在 Safari 真机上打开和关闭弹窗，比较屏幕边缘、浏览器工具栏与页面背景的颜色。
@@ -142,8 +144,8 @@ Group the rows by area (opening as an app, taps, bars at the foot, status bar an
 - 发布: 2026-11-24
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2125029129619644704
-- 收录时间: 2026-12-08
+- 收录时间: 2026-12-09
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
-- 相关来源: https://x.com/Kubai087/status/2124901875090968996, https://x.com/Kubai087/status/2126103713727058041
+- 相关来源: https://x.com/Kubai087/status/2124901875090968996, https://x.com/Kubai087/status/2126103713727058041, https://x.com/Kubai087/status/2130356290421719552
 
 笔记解释由本站整理。
