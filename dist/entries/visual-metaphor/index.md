@@ -8,9 +8,13 @@ ID: visual-metaphor
 
 ## 来源媒体
 - [视频 · @GoogleDesign](https://x.com/GoogleDesign/status/2130086786558992666)
+- [图片 · @Kubai087](https://x.com/Kubai087/status/2130822306545201487)
+- [图片 · @Kubai087](https://x.com/Kubai087/status/2130822306545201487)
+- [图片 · @Kubai087](https://x.com/Kubai087/status/2130822306545201487)
+- [图片 · @Kubai087](https://x.com/Kubai087/status/2130822306545201487)
 
 ## 解释（本站整理）
-视觉隐喻借用人们熟悉的事物来表达抽象感受。Google Design 用「能量」表现智能，让标志中的光感、渐变和响应操作的动作传递同一种感觉。
+视觉隐喻借用人们熟悉的事物来表达抽象感受。Google Design 用「能量」表现智能，让标志中的光感、渐变和响应操作的动作传递同一种感觉。Anorha 则把电商包裹画成带叶片的种子，用随风传播表现商品分发到多个渠道。
 
 ## 适用场景
 团队能说出想传达的感受，但在做图标、等待状态和页面动效时，各自选了不同的表达方式。
@@ -34,7 +38,8 @@ ID: visual-metaphor
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2130219583361667456
 - 案例原作者: Google Design
 - 案例原帖: https://x.com/GoogleDesign/status/2130086786558992666
-- 收录时间: 2026-12-09
+- 收录时间: 2026-12-10
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
+- 相关来源: https://x.com/Kubai087/status/2130822306545201487
 
 笔记解释由本站整理。

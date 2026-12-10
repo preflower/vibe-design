@@ -1,4 +1,4 @@
-import searchIndex from './search-index.82b49df3ece5d4d6.js';
+import searchIndex from './search-index.584e4b5698a4f783.js';
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
 let toastTimer;

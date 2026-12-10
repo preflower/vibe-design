@@ -8,6 +8,7 @@ ID: mixed-typesetting
 
 ## 来源媒体
 - [视频 · @Kubai087](https://x.com/Kubai087/status/2116555064227811412)
+- [视频 · @elirousso](https://x.com/elirousso/status/2130377159176814675)
 
 ## 解释（本站整理）
 同一个容器在不同语言下会出现不同的字宽和断行。原帖建议结合实际布局选择文案，并用 CSS 处理对齐、句读与行宽。
@@ -17,7 +18,7 @@ ID: mixed-typesetting
 
 ## 怎么用
 - 用真实的双语内容走查最短和最长场景。
-- 对短标题评估平衡换行，正文保留自然换行。
+- 短标题末行只剩一两个字时，试用 CSS 的 text-wrap: balance，让各行长度更接近。正文保留自然换行。
 - 指定正确的 lang，针对浏览器支持情况测试避头尾和自动字间距。
 
 ## 应避免的问题
@@ -87,7 +88,8 @@ Polish the typography in my product with a set of CSS switches. Change only how 
 - 发布: 2026-10-31
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2116555064227811412
-- 收录时间: 2026-12-09
+- 收录时间: 2026-12-10
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
+- 相关来源: https://x.com/Kubai087/status/2130527252203147716
 
 笔记解释由本站整理。

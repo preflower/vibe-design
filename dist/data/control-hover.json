@@ -1,0 +1,52 @@
+{
+  "id": "control-hover",
+  "topic": "components",
+  "title": "控件悬停联动",
+  "english": "Parent hover trigger",
+  "category": "technique",
+  "visual": "semantic",
+  "source": {
+    "id": "2130586595229417939",
+    "author": "枯白 Kubai",
+    "handle": "@Kubai087",
+    "title": "移入按钮任意位置触发图标动效",
+    "published": "2026-12-09",
+    "url": "https://x.com/Kubai087/status/2130586595229417939",
+    "retrievedAt": "2026-12-10",
+    "verification": "已通过 FxTwitter 逐条读取原帖文本",
+    "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2130586595229417939",
+    "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。"
+  },
+  "tags": [
+    "图标动效",
+    "按钮",
+    "悬停",
+    "菜单"
+  ],
+  "summary": "鼠标移到按钮的文字或留白上，旁边的图标也能播放动效。",
+  "definition": "把图标的播放条件绑定到所属控件。比如一整行都能打开文件夹，光标进入这一行时，文件夹图标就可以展开。移到同一行的文字上时，动画继续播放。",
+  "when": "按钮、链接或菜单项里有小图标，用户常把鼠标移到文字上操作时。",
+  "steps": [
+    "找到真正接收点击的控件，让它负责触发动效。",
+    "使用 Kubai Icons 时可设置 trigger=\"auto\"，让图标寻找最近的按钮、链接或菜单项。",
+    "测试从图标移到文字、移出控件和禁用三种情况，检查动画是否重复触发。"
+  ],
+  "avoid": "把触发范围扩大到整个工具栏，导致多个无关图标一起播放。",
+  "related": [
+    "icon-states",
+    "hover-timing",
+    "tactile-buttons"
+  ],
+  "number": "59",
+  "contentType": "editorial-explanation",
+  "prompt": "现在只需设置 trigger=\"auto\"，图标就会自动识别外层最近的按钮、链接或菜单项，鼠标移到控件上任意位置都会播放动效。\n\n不该动的情况也会自动排除，比如控件外的图标、禁用的按钮。",
+  "promptAuthor": "@Kubai087",
+  "promptKind": "instructions",
+  "promptSourceUrls": [
+    "https://x.com/Kubai087/status/2130586595229417939",
+    "https://x.com/Kubai087/status/2130587605595304109",
+    "https://icons.kubai.design/docs/guides/button-hover/#auto"
+  ],
+  "episode": null,
+  "secondarySources": []
+}

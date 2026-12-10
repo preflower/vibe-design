@@ -1,0 +1,53 @@
+{
+  "id": "onboarding-flow",
+  "topic": "components",
+  "title": "首次使用引导",
+  "english": "User onboarding flow",
+  "category": "technique",
+  "visual": "wiki",
+  "source": {
+    "id": "2130508470671864095",
+    "author": "枯白 Kubai",
+    "handle": "@Kubai087",
+    "title": "从用户问题到核心功能的上手引导",
+    "published": "2026-12-09",
+    "url": "https://x.com/Kubai087/status/2130508470671864095",
+    "retrievedAt": "2026-12-10",
+    "verification": "已通过 FxTwitter 逐条读取原帖文本",
+    "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2130508470671864095",
+    "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+    "originalCreator": "diff.w",
+    "originalCreatorUrl": "https://x.com/83dwn/status/2130489736171032843",
+    "promptAuthor": "@83dwn"
+  },
+  "tags": [
+    "新手引导",
+    "产品价值",
+    "首次体验",
+    "Onboarding"
+  ],
+  "summary": "从用户想解决的问题开场，尽早让他们看到产品能做到什么。",
+  "definition": "首次使用引导帮助新用户决定下一步。diff.w 的案例先提出问题，再解释解决方法、展示核心功能，最后介绍付费选项。",
+  "when": "新用户打开应用后，还不清楚该从哪里开始，或注册前需要了解产品价值时。",
+  "steps": [
+    "用一句用户熟悉的话描述问题。",
+    "用一项具体操作展示结果，把不影响首次体验的问题留到以后。",
+    "让最后一步通向刚演示的任务。若涉及订阅，说明哪些能力需要付费。"
+  ],
+  "avoid": "一开始就收集大量信息，却迟迟没有展示这些信息会怎样改善体验。",
+  "related": [
+    "onboarding-preview",
+    "empty-states",
+    "progressive-disclosure"
+  ],
+  "number": "61",
+  "contentType": "editorial-explanation",
+  "prompt": "现在做 onboarding 流程已经驾轻就熟了，整体上不会有什么跳失，从开始到结束完成率大概有 85% 以上，这个点可以分享一下。\n\n我的 onboarding 流程包含这么几个方面：\n\n1. 抛出一个问题或者痛点，引起用户的共鸣\n2. 告诉用户我的这个产品怎么样解决这个问题\n3. 展示核心功能，也就是对应的解决方案\n4. paywall\n\n有些 onboarding 会有各种各样的问卷，比如说年龄、性别、渠道来源等等。我个人觉得这些对用户的价值和意义不大，所以我的 onboarding 不包含这些，除非特别有必要让用户提供一些信息\n\n我觉得好的 onboarding 流程有以下特征：\n\n1. 整个过程经过设计，甚至可以说是导演，具有逻辑性和连续性。有的时候你可以去借鉴甚至抄袭别人的 onboarding，但抄袭之前你也先要理解：理解他们为什么这么做，理解你自己产品的特点是什么，哪些可以照搬，哪些不能照搬。\n\n2. 内容要简洁，特别是文字。如果能够用大标题讲清楚的，那就只要保留大标题；实在不行，给一个简短的描述就可以\n\n3. 恰当的动画效果：现在用 AI 做动画上手成本很低，但要注意的是，动画是讲故事的一种方式，不要让它反倒起到了干扰用户的负面效果。所以动画最好是低调、含蓄、丝滑，可以加一点点有趣",
+  "promptAuthor": "@83dwn",
+  "promptKind": "instructions",
+  "promptSourceUrls": [
+    "https://x.com/83dwn/status/2130489736171032843"
+  ],
+  "episode": null,
+  "secondarySources": []
+}

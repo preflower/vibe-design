@@ -19,6 +19,22 @@
     "discoveryUrl": "https://teapawt.org/Kubai087?cursor=DAAHCgABHXX4BJo%5F%5F18LAAIAAAATMjExNzA4NTEyNDI0MDI0ODkwOAgAAwAAAAIAAA",
     "episode": 7
   },
+  "secondarySources": [
+    {
+      "id": "2130527252203147716",
+      "author": "枯白 Kubai",
+      "handle": "@Kubai087",
+      "title": "短标题的平衡换行",
+      "published": "2026-12-09",
+      "url": "https://x.com/Kubai087/status/2130527252203147716",
+      "retrievedAt": "2026-12-10",
+      "verification": "已通过 FxTwitter 逐条读取原帖文本",
+      "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2130527252203147716",
+      "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+      "originalCreator": "Eli Rousso",
+      "originalCreatorUrl": "https://x.com/elirousso/status/2130377159176814675"
+    }
+  ],
   "tags": [
     "排版",
     "i18n",
@@ -29,7 +45,7 @@
   "when": "适合国际化产品、按钮标签和窄屏正文。",
   "steps": [
     "用真实的双语内容走查最短和最长场景。",
-    "对短标题评估平衡换行，正文保留自然换行。",
+    "短标题末行只剩一两个字时，试用 CSS 的 text-wrap: balance，让各行长度更接近。正文保留自然换行。",
     "指定正确的 lang，针对浏览器支持情况测试避头尾和自动字间距。"
   ],
   "avoid": "用固定高度或禁止换行隐藏断行问题。",
@@ -45,6 +61,5 @@
   "promptSourceUrls": [
     "https://x.com/Kubai087/status/2116555520274493582"
   ],
-  "episode": "007",
-  "secondarySources": []
+  "episode": "007"
 }

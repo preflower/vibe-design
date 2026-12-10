@@ -1,0 +1,63 @@
+{
+  "id": "bottom-sheet",
+  "topic": "components",
+  "title": "底部抽屉",
+  "english": "Bottom sheet",
+  "category": "term",
+  "visual": "stack",
+  "source": {
+    "id": "2130660137551741208",
+    "author": "枯白 Kubai",
+    "handle": "@Kubai087",
+    "title": "Safari 中抽屉与屏幕圆角的衔接",
+    "published": "2026-12-09",
+    "url": "https://x.com/Kubai087/status/2130660137551741208",
+    "retrievedAt": "2026-12-10",
+    "verification": "已通过 FxTwitter 逐条读取原帖文本",
+    "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2130660137551741208",
+    "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+    "originalCreator": "SkyWT",
+    "originalCreatorUrl": "https://x.com/skywt2003/status/2130653129641500858"
+  },
+  "secondarySources": [
+    {
+      "id": "2130491696630861833",
+      "author": "枯白 Kubai",
+      "handle": "@Kubai087",
+      "title": "移动端用抽屉呈现弹窗内容",
+      "published": "2026-12-09",
+      "url": "https://x.com/Kubai087/status/2130491696630861833",
+      "retrievedAt": "2026-12-10",
+      "verification": "已通过 FxTwitter 逐条读取原帖文本",
+      "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2130491696630861833",
+      "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。"
+    }
+  ],
+  "tags": [
+    "移动端",
+    "弹窗",
+    "Safari",
+    "安全区"
+  ],
+  "summary": "从屏幕底部展开临时面板，让用户在当前页面完成选择。",
+  "definition": "底部抽屉贴近屏幕下边缘，适合放筛选、分享或少量设置。桌面上的居中弹窗可以在手机上改用这种形式。SkyWT 的案例展示了抽屉与屏幕圆角、浏览器工具栏的衔接。",
+  "when": "用户需要短暂调整选项，完成后还要接着浏览原页面时。",
+  "steps": [
+    "把标题、关闭入口和主要操作放在容易找到的位置。",
+    "内容变长时让面板内部滚动，给底部操作留出安全区。",
+    "在真机上切换横竖屏、展开浏览器工具栏并唤起键盘，检查最后一项能否触达。"
+  ],
+  "avoid": "只能下滑关闭，或让底部确认按钮被键盘遮住。",
+  "prompt": "把现有筛选弹窗适配为手机底部抽屉，沿用筛选状态。提供明确的关闭按钮，处理长列表、屏幕安全区和软键盘遮挡。关闭后恢复触发按钮的焦点和页面滚动位置。",
+  "related": [
+    "mobile-web-adaptation",
+    "overlay-choice",
+    "overlay-positioning"
+  ],
+  "number": "60",
+  "contentType": "editorial-explanation",
+  "promptAuthor": "vibe-design",
+  "promptKind": "editorial",
+  "promptSourceUrls": [],
+  "episode": null
+}

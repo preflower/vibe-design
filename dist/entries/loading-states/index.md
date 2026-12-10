@@ -8,6 +8,7 @@ ID: loading-states
 
 ## 来源媒体
 - [视频 · @Kubai087](https://x.com/Kubai087/status/2121449185014845794)
+- [视频 · @Inmerson](https://x.com/Inmerson/status/2130181329262150112)
 
 ## 解释（本站整理）
 短操作适合在触发处标记忙碌，已知布局可用骨架占位，可量化的长任务显示真实进度。非常短的等待可延后提示出现，避免闪烁。
@@ -110,7 +111,8 @@ These are suggestions; check them against my stack and its versions, and prefer 
 - 发布: 2026-11-14
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2121449185014845794
-- 收录时间: 2026-12-09
+- 收录时间: 2026-12-10
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
+- 相关来源: https://x.com/Kubai087/status/2130567578720629174
 
 笔记解释由本站整理。

@@ -34,7 +34,7 @@ ID: particle-slider
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2130342987075027189
 - 案例原作者: zadriel
 - 案例原帖: https://x.com/UXzadriel/status/2130272239559782532
-- 收录时间: 2026-12-09
+- 收录时间: 2026-12-10
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。

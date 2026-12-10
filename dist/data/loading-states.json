@@ -19,6 +19,22 @@
     "discoveryUrl": "https://teapawt.org/Kubai087?cursor=DAAHCgABHXX4BJo%5F%5F9kLAAIAAAATMjEyMTk1OTIxMjg0MjczNDAwMAgAAwAAAAIAAA",
     "episode": 17
   },
+  "secondarySources": [
+    {
+      "id": "2130567578720629174",
+      "author": "枯白 Kubai",
+      "handle": "@Kubai087",
+      "title": "Gemini 图片生成过程中的动态反馈",
+      "published": "2026-12-09",
+      "url": "https://x.com/Kubai087/status/2130567578720629174",
+      "retrievedAt": "2026-12-10",
+      "verification": "已通过 FxTwitter 逐条读取原帖文本",
+      "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2130567578720629174",
+      "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+      "originalCreator": "Inmersion",
+      "originalCreatorUrl": "https://x.com/Inmerson/status/2130181329262150112"
+    }
+  ],
   "tags": [
     "Skeleton",
     "Spinner",
@@ -47,6 +63,5 @@
   "promptSourceUrls": [
     "https://x.com/Kubai087/status/2121449497171841362"
   ],
-  "episode": "017",
-  "secondarySources": []
+  "episode": "017"
 }

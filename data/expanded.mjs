@@ -94,6 +94,7 @@ export const expandedEntries = [
     "category": "technique",
     "visual": "type",
     "source": "s007",
+    "secondarySources": ["balanceLines"],
     "tags": [
       "排版",
       "i18n",
@@ -104,7 +105,7 @@ export const expandedEntries = [
     "when": "适合国际化产品、按钮标签和窄屏正文。",
     "steps": [
       "用真实的双语内容走查最短和最长场景。",
-      "对短标题评估平衡换行，正文保留自然换行。",
+      "短标题末行只剩一两个字时，试用 CSS 的 text-wrap: balance，让各行长度更接近。正文保留自然换行。",
       "指定正确的 lang，针对浏览器支持情况测试避头尾和自动字间距。"
     ],
     "avoid": "用固定高度或禁止换行隐藏断行问题。",
@@ -321,6 +322,7 @@ export const expandedEntries = [
     "category": "guideline",
     "visual": "loading",
     "source": "s017",
+    "secondarySources": ["generationMotion"],
     "tags": [
       "Skeleton",
       "Spinner",
@@ -643,7 +645,7 @@ export const expandedEntries = [
   },
   {
     id: 'mobile-web-adaptation', topic: 'system', title: '移动网页适配', english: 'Mobile web adaptation', category: 'guideline', visual: 'semantic',
-    source: 's023', secondarySources: ['mobileReading','readingProgress','viewportAudit'], tags: ['移动端','触控','底部导航','Safari','PWA'],
+    source: 's023', secondarySources: ['mobileReading','readingProgress','viewportAudit','mobileDrawer'], tags: ['移动端','触控','底部导航','Safari','PWA'],
     summary: '用手机点按、滚动和打开弹窗，检查桌面布局缩窄后容易漏掉的交互。',
     definition: '桌面标签栏搬到手机后，拇指可能够不到；原本用鼠标触发的悬停效果，也可能在抬手后继续保留。Kubai 在移动阅读页里把常用导航放到底部，向下阅读时收起，向上滚动或点按时展开。在后续演示里，收起的底栏改用数字显示阅读进度，让读者在导航让出空间后仍知道自己读到了哪里。',
     when: '把已有网站适配到手机，尤其是有长文、固定导航或全屏弹窗的页面时。',
@@ -783,7 +785,7 @@ export const expandedEntries = [
     related: ['semantic-truncation','hover-timing','layout-shift']
   },
   {
-    id: 'app-icon-design', topic: 'visual', title: '应用启动图标', english: 'App launcher icon', category: 'technique', visual: 'optical', source: 'launcherIcon', secondarySources: ['brandIcons','soundscapesIcon'],
+    id: 'app-icon-design', topic: 'visual', title: '应用启动图标', english: 'App launcher icon', category: 'technique', visual: 'optical', source: 'launcherIcon', secondarySources: ['brandIcons','soundscapesIcon','anorha','cromma'],
     tags: ['App 图标','品牌识别','构图','深色模式','Icon Composer'],
     summary: '把图标放回手机主屏，检查用户能否从一排应用中认出它。',
     definition: '启动图标是用户打开应用时寻找的视觉标记。它可以沿用品牌符号，也可以用角色或物件表达产品特点。画面里有多个元素时，要让其中一个先被看见。',
@@ -804,14 +806,56 @@ export const expandedEntries = [
     related: ['tactile-buttons','drag-feedback','motion-easing']
   },
   {
-    id: 'visual-metaphor', topic: 'visual', title: '视觉隐喻', english: 'Visual metaphor', category: 'technique', visual: 'holo', source: 'energyMetaphor',
+    id: 'visual-metaphor', topic: 'visual', title: '视觉隐喻', english: 'Visual metaphor', category: 'technique', visual: 'holo', source: 'energyMetaphor', secondarySources: ['anorha'],
     tags: ['品牌','视觉方向','渐变','动效'],
     summary: '选一个熟悉的概念，用它决定产品的颜色、形状和动作。',
-    definition: '视觉隐喻借用人们熟悉的事物来表达抽象感受。Google Design 用「能量」表现智能，让标志中的光感、渐变和响应操作的动作传递同一种感觉。',
+    definition: '视觉隐喻借用人们熟悉的事物来表达抽象感受。Google Design 用「能量」表现智能，让标志中的光感、渐变和响应操作的动作传递同一种感觉。Anorha 则把电商包裹画成带叶片的种子，用随风传播表现商品分发到多个渠道。',
     when: '团队能说出想传达的感受，但在做图标、等待状态和页面动效时，各自选了不同的表达方式。',
     steps: ['写下产品想让人感受到什么，再选一个能让人联想到这种感受的事物。','把它拆成看得见的特征。例如光可以聚拢、扩散、变亮，分别试在选中、展开和响应输入上。','把静态图标、加载过程和完成状态并排检查，保留能帮助用户理解状态的特征。'],
     avoid: '给所有元素套上同一种发光效果，让用户分不清哪个状态发生了变化。',
     prompt: '从产品想传达的感受出发，提出两个视觉隐喻。分别说明它们会怎样影响形状、颜色和动作，用同一个输入框的空闲、处理中、完成三个状态演示。保证静止时也能区分状态。',
     related: ['brand-moodboard','parallel-design','skeuomorphism']
+  },
+  {
+    id: 'control-hover', topic: 'components', title: '控件悬停联动', english: 'Parent hover trigger', category: 'technique', visual: 'semantic', source: 'autoHover',
+    tags: ['图标动效','按钮','悬停','菜单'],
+    summary: '鼠标移到按钮的文字或留白上，旁边的图标也能播放动效。',
+    definition: '把图标的播放条件绑定到所属控件。比如一整行都能打开文件夹，光标进入这一行时，文件夹图标就可以展开。移到同一行的文字上时，动画继续播放。',
+    when: '按钮、链接或菜单项里有小图标，用户常把鼠标移到文字上操作时。',
+    steps: ['找到真正接收点击的控件，让它负责触发动效。','使用 Kubai Icons 时可设置 trigger="auto"，让图标寻找最近的按钮、链接或菜单项。','测试从图标移到文字、移出控件和禁用三种情况，检查动画是否重复触发。'],
+    avoid: '把触发范围扩大到整个工具栏，导致多个无关图标一起播放。',
+    related: ['icon-states','hover-timing','tactile-buttons']
+  },
+  {
+    id: 'bottom-sheet', topic: 'components', title: '底部抽屉', english: 'Bottom sheet', category: 'term', visual: 'stack', source: 'drawer', secondarySources: ['mobileDrawer'],
+    tags: ['移动端','弹窗','Safari','安全区'],
+    summary: '从屏幕底部展开临时面板，让用户在当前页面完成选择。',
+    definition: '底部抽屉贴近屏幕下边缘，适合放筛选、分享或少量设置。桌面上的居中弹窗可以在手机上改用这种形式。SkyWT 的案例展示了抽屉与屏幕圆角、浏览器工具栏的衔接。',
+    when: '用户需要短暂调整选项，完成后还要接着浏览原页面时。',
+    steps: ['把标题、关闭入口和主要操作放在容易找到的位置。','内容变长时让面板内部滚动，给底部操作留出安全区。','在真机上切换横竖屏、展开浏览器工具栏并唤起键盘，检查最后一项能否触达。'],
+    avoid: '只能下滑关闭，或让底部确认按钮被键盘遮住。',
+    prompt: '把现有筛选弹窗适配为手机底部抽屉，沿用筛选状态。提供明确的关闭按钮，处理长列表、屏幕安全区和软键盘遮挡。关闭后恢复触发按钮的焦点和页面滚动位置。',
+    related: ['mobile-web-adaptation','overlay-choice','overlay-positioning']
+  },
+  {
+    id: 'onboarding-flow', topic: 'components', title: '首次使用引导', english: 'User onboarding flow', category: 'technique', visual: 'wiki', source: 'onboardingFlow',
+    tags: ['新手引导','产品价值','首次体验','Onboarding'],
+    summary: '从用户想解决的问题开场，尽早让他们看到产品能做到什么。',
+    definition: '首次使用引导帮助新用户决定下一步。diff.w 的案例先提出问题，再解释解决方法、展示核心功能，最后介绍付费选项。',
+    when: '新用户打开应用后，还不清楚该从哪里开始，或注册前需要了解产品价值时。',
+    steps: ['用一句用户熟悉的话描述问题。','用一项具体操作展示结果，把不影响首次体验的问题留到以后。','让最后一步通向刚演示的任务。若涉及订阅，说明哪些能力需要付费。'],
+    avoid: '一开始就收集大量信息，却迟迟没有展示这些信息会怎样改善体验。',
+    related: ['onboarding-preview','empty-states','progressive-disclosure']
+  },
+  {
+    id: 'global-search', topic: 'components', title: '全局搜索', english: 'Global search', category: 'term', visual: 'wiki', source: 'globalSearch',
+    tags: ['站内搜索','快捷键','浮层','导航'],
+    summary: '用户在任意页面都能打开同一个搜索框，直接找到其他栏目里的内容。',
+    definition: '全局搜索的范围覆盖整个产品。枯白在教程站中使用浮动输入框，桌面端可以用快捷键唤起，手机端单独适配。',
+    when: '内容分散在多个栏目，用户知道关键词，却记不清目标在哪一层时。',
+    steps: ['让各页的搜索入口位置一致，并提供键盘快捷键。','结果显示标题和所属栏目，帮助用户区分同名内容。','在手机上检查键盘弹出后的可用高度。关闭搜索时回到原来的阅读位置。'],
+    avoid: '让当前栏目的筛选条件悄悄缩小全站搜索范围。',
+    prompt: '为现有站点增加全局搜索。所有页面共用一个入口和索引，支持快捷键、键盘选择和触屏操作。结果展示标题与栏目，关闭后恢复焦点和滚动位置。',
+    related: ['wiki-navigation','overlay-choice','empty-states']
   }
 ];

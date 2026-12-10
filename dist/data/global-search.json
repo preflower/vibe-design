@@ -1,0 +1,48 @@
+{
+  "id": "global-search",
+  "topic": "components",
+  "title": "全局搜索",
+  "english": "Global search",
+  "category": "term",
+  "visual": "wiki",
+  "source": {
+    "id": "2130491458298028211",
+    "author": "枯白 Kubai",
+    "handle": "@Kubai087",
+    "title": "Vibe Design 的浮动搜索入口",
+    "published": "2026-12-09",
+    "url": "https://x.com/Kubai087/status/2130491458298028211",
+    "retrievedAt": "2026-12-10",
+    "verification": "已通过 FxTwitter 逐条读取原帖文本",
+    "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2130491458298028211",
+    "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。"
+  },
+  "tags": [
+    "站内搜索",
+    "快捷键",
+    "浮层",
+    "导航"
+  ],
+  "summary": "用户在任意页面都能打开同一个搜索框，直接找到其他栏目里的内容。",
+  "definition": "全局搜索的范围覆盖整个产品。枯白在教程站中使用浮动输入框，桌面端可以用快捷键唤起，手机端单独适配。",
+  "when": "内容分散在多个栏目，用户知道关键词，却记不清目标在哪一层时。",
+  "steps": [
+    "让各页的搜索入口位置一致，并提供键盘快捷键。",
+    "结果显示标题和所属栏目，帮助用户区分同名内容。",
+    "在手机上检查键盘弹出后的可用高度。关闭搜索时回到原来的阅读位置。"
+  ],
+  "avoid": "让当前栏目的筛选条件悄悄缩小全站搜索范围。",
+  "prompt": "为现有站点增加全局搜索。所有页面共用一个入口和索引，支持快捷键、键盘选择和触屏操作。结果展示标题与栏目，关闭后恢复焦点和滚动位置。",
+  "related": [
+    "wiki-navigation",
+    "overlay-choice",
+    "empty-states"
+  ],
+  "number": "62",
+  "contentType": "editorial-explanation",
+  "promptAuthor": "vibe-design",
+  "promptKind": "editorial",
+  "promptSourceUrls": [],
+  "episode": null,
+  "secondarySources": []
+}

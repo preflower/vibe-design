@@ -1,6 +1,6 @@
 # Vibe Design
 
-> 给用户与 AI 的静态设计知识库。58 条笔记，选题来自 82 篇公开帖子。
+> 给用户与 AI 的静态设计知识库。62 条笔记，选题来自 91 篇公开帖子。
 
 ## 阅读约定
 - 正文是本站解释，非原帖逐字摘录。
@@ -75,3 +75,7 @@
 - [应用启动图标 / App launcher icon](https://vibe-design.carefulgardenia8.chatgpt.site/entries/app-icon-design/index.md): 把图标放回手机主屏，检查用户能否从一排应用中认出它。
 - [粒子滑块 / Particle slider](https://vibe-design.carefulgardenia8.chatgpt.site/entries/particle-slider/index.md): 拖动滑块时，让粒子跟着散开、聚拢，帮助用户感知档位变化。
 - [视觉隐喻 / Visual metaphor](https://vibe-design.carefulgardenia8.chatgpt.site/entries/visual-metaphor/index.md): 选一个熟悉的概念，用它决定产品的颜色、形状和动作。
+- [控件悬停联动 / Parent hover trigger](https://vibe-design.carefulgardenia8.chatgpt.site/entries/control-hover/index.md): 鼠标移到按钮的文字或留白上，旁边的图标也能播放动效。
+- [底部抽屉 / Bottom sheet](https://vibe-design.carefulgardenia8.chatgpt.site/entries/bottom-sheet/index.md): 从屏幕底部展开临时面板，让用户在当前页面完成选择。
+- [首次使用引导 / User onboarding flow](https://vibe-design.carefulgardenia8.chatgpt.site/entries/onboarding-flow/index.md): 从用户想解决的问题开场，尽早让他们看到产品能做到什么。
+- [全局搜索 / Global search](https://vibe-design.carefulgardenia8.chatgpt.site/entries/global-search/index.md): 用户在任意页面都能打开同一个搜索框，直接找到其他栏目里的内容。

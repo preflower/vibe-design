@@ -19,6 +19,20 @@
     "originalCreator": "Google Design",
     "originalCreatorUrl": "https://x.com/GoogleDesign/status/2130086786558992666"
   },
+  "secondarySources": [
+    {
+      "id": "2130822306545201487",
+      "author": "枯白 Kubai",
+      "handle": "@Kubai087",
+      "title": "Anorha 用包裹和叶片表现种子随风传播",
+      "published": "2026-12-10",
+      "url": "https://x.com/Kubai087/status/2130822306545201487",
+      "retrievedAt": "2026-12-10",
+      "verification": "已通过 FxTwitter 逐条读取原帖文本",
+      "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2130822306545201487",
+      "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。"
+    }
+  ],
   "tags": [
     "品牌",
     "视觉方向",
@@ -26,7 +40,7 @@
     "动效"
   ],
   "summary": "选一个熟悉的概念，用它决定产品的颜色、形状和动作。",
-  "definition": "视觉隐喻借用人们熟悉的事物来表达抽象感受。Google Design 用「能量」表现智能，让标志中的光感、渐变和响应操作的动作传递同一种感觉。",
+  "definition": "视觉隐喻借用人们熟悉的事物来表达抽象感受。Google Design 用「能量」表现智能，让标志中的光感、渐变和响应操作的动作传递同一种感觉。Anorha 则把电商包裹画成带叶片的种子，用随风传播表现商品分发到多个渠道。",
   "when": "团队能说出想传达的感受，但在做图标、等待状态和页面动效时，各自选了不同的表达方式。",
   "steps": [
     "写下产品想让人感受到什么，再选一个能让人联想到这种感受的事物。",
@@ -45,6 +59,5 @@
   "promptAuthor": "vibe-design",
   "promptKind": "editorial",
   "promptSourceUrls": [],
-  "episode": null,
-  "secondarySources": []
+  "episode": null
 }

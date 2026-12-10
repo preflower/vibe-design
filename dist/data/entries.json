@@ -3,7 +3,7 @@
   "version": 1,
   "name": "Vibe Design",
   "language": "zh-CN",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "editorialPolicy": "解释由本站编写，提示词按条保留作者与出处。",
   "entries": [
     {
@@ -1206,6 +1206,22 @@
         "discoveryUrl": "https://teapawt.org/Kubai087?cursor=DAAHCgABHXX4BJo%5F%5F18LAAIAAAATMjExNzA4NTEyNDI0MDI0ODkwOAgAAwAAAAIAAA",
         "episode": 7
       },
+      "secondarySources": [
+        {
+          "id": "2130527252203147716",
+          "author": "枯白 Kubai",
+          "handle": "@Kubai087",
+          "title": "短标题的平衡换行",
+          "published": "2026-12-09",
+          "url": "https://x.com/Kubai087/status/2130527252203147716",
+          "retrievedAt": "2026-12-10",
+          "verification": "已通过 FxTwitter 逐条读取原帖文本",
+          "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2130527252203147716",
+          "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+          "originalCreator": "Eli Rousso",
+          "originalCreatorUrl": "https://x.com/elirousso/status/2130377159176814675"
+        }
+      ],
       "tags": [
         "排版",
         "i18n",
@@ -1216,7 +1232,7 @@
       "when": "适合国际化产品、按钮标签和窄屏正文。",
       "steps": [
         "用真实的双语内容走查最短和最长场景。",
-        "对短标题评估平衡换行，正文保留自然换行。",
+        "短标题末行只剩一两个字时，试用 CSS 的 text-wrap: balance，让各行长度更接近。正文保留自然换行。",
         "指定正确的 lang，针对浏览器支持情况测试避头尾和自动字间距。"
       ],
       "avoid": "用固定高度或禁止换行隐藏断行问题。",
@@ -1232,8 +1248,7 @@
       "promptSourceUrls": [
         "https://x.com/Kubai087/status/2116555520274493582"
       ],
-      "episode": "007",
-      "secondarySources": []
+      "episode": "007"
     },
     {
       "id": "wiki-navigation",
@@ -1641,6 +1656,22 @@
         "discoveryUrl": "https://teapawt.org/Kubai087?cursor=DAAHCgABHXX4BJo%5F%5F9kLAAIAAAATMjEyMTk1OTIxMjg0MjczNDAwMAgAAwAAAAIAAA",
         "episode": 17
       },
+      "secondarySources": [
+        {
+          "id": "2130567578720629174",
+          "author": "枯白 Kubai",
+          "handle": "@Kubai087",
+          "title": "Gemini 图片生成过程中的动态反馈",
+          "published": "2026-12-09",
+          "url": "https://x.com/Kubai087/status/2130567578720629174",
+          "retrievedAt": "2026-12-10",
+          "verification": "已通过 FxTwitter 逐条读取原帖文本",
+          "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2130567578720629174",
+          "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+          "originalCreator": "Inmersion",
+          "originalCreatorUrl": "https://x.com/Inmerson/status/2130181329262150112"
+        }
+      ],
       "tags": [
         "Skeleton",
         "Spinner",
@@ -1669,8 +1700,7 @@
       "promptSourceUrls": [
         "https://x.com/Kubai087/status/2121449497171841362"
       ],
-      "episode": "017",
-      "secondarySources": []
+      "episode": "017"
     },
     {
       "id": "optimistic-ui",
@@ -2511,6 +2541,18 @@
           "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
           "originalCreator": "Jakub Krehel",
           "originalCreatorUrl": "https://x.com/jakubkrehel/status/2130348809188196370"
+        },
+        {
+          "id": "2130491696630861833",
+          "author": "枯白 Kubai",
+          "handle": "@Kubai087",
+          "title": "移动端用抽屉呈现弹窗内容",
+          "published": "2026-12-09",
+          "url": "https://x.com/Kubai087/status/2130491696630861833",
+          "retrievedAt": "2026-12-10",
+          "verification": "已通过 FxTwitter 逐条读取原帖文本",
+          "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2130491696630861833",
+          "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。"
         }
       ],
       "tags": [
@@ -3338,6 +3380,30 @@
           "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
           "originalCreator": "Andreas Storm",
           "originalCreatorUrl": "https://x.com/avstorm/status/2130016832786694178"
+        },
+        {
+          "id": "2130822306545201487",
+          "author": "枯白 Kubai",
+          "handle": "@Kubai087",
+          "title": "Anorha 用包裹和叶片表现种子随风传播",
+          "published": "2026-12-10",
+          "url": "https://x.com/Kubai087/status/2130822306545201487",
+          "retrievedAt": "2026-12-10",
+          "verification": "已通过 FxTwitter 逐条读取原帖文本",
+          "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2130822306545201487",
+          "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。"
+        },
+        {
+          "id": "2130541169348403295",
+          "author": "枯白 Kubai",
+          "handle": "@Kubai087",
+          "title": "Cromma Code 的连接符号与图标变体",
+          "published": "2026-12-09",
+          "url": "https://x.com/Kubai087/status/2130541169348403295",
+          "retrievedAt": "2026-12-10",
+          "verification": "已通过 FxTwitter 逐条读取原帖文本",
+          "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2130541169348403295",
+          "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。"
         }
       ],
       "tags": [
@@ -3444,6 +3510,20 @@
         "originalCreator": "Google Design",
         "originalCreatorUrl": "https://x.com/GoogleDesign/status/2130086786558992666"
       },
+      "secondarySources": [
+        {
+          "id": "2130822306545201487",
+          "author": "枯白 Kubai",
+          "handle": "@Kubai087",
+          "title": "Anorha 用包裹和叶片表现种子随风传播",
+          "published": "2026-12-10",
+          "url": "https://x.com/Kubai087/status/2130822306545201487",
+          "retrievedAt": "2026-12-10",
+          "verification": "已通过 FxTwitter 逐条读取原帖文本",
+          "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2130822306545201487",
+          "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。"
+        }
+      ],
       "tags": [
         "品牌",
         "视觉方向",
@@ -3451,7 +3531,7 @@
         "动效"
       ],
       "summary": "选一个熟悉的概念，用它决定产品的颜色、形状和动作。",
-      "definition": "视觉隐喻借用人们熟悉的事物来表达抽象感受。Google Design 用「能量」表现智能，让标志中的光感、渐变和响应操作的动作传递同一种感觉。",
+      "definition": "视觉隐喻借用人们熟悉的事物来表达抽象感受。Google Design 用「能量」表现智能，让标志中的光感、渐变和响应操作的动作传递同一种感觉。Anorha 则把电商包裹画成带叶片的种子，用随风传播表现商品分发到多个渠道。",
       "when": "团队能说出想传达的感受，但在做图标、等待状态和页面动效时，各自选了不同的表达方式。",
       "steps": [
         "写下产品想让人感受到什么，再选一个能让人联想到这种感受的事物。",
@@ -3466,6 +3546,221 @@
         "skeuomorphism"
       ],
       "number": "58",
+      "contentType": "editorial-explanation",
+      "promptAuthor": "vibe-design",
+      "promptKind": "editorial",
+      "promptSourceUrls": [],
+      "episode": null
+    },
+    {
+      "id": "control-hover",
+      "topic": "components",
+      "title": "控件悬停联动",
+      "english": "Parent hover trigger",
+      "category": "technique",
+      "visual": "semantic",
+      "source": {
+        "id": "2130586595229417939",
+        "author": "枯白 Kubai",
+        "handle": "@Kubai087",
+        "title": "移入按钮任意位置触发图标动效",
+        "published": "2026-12-09",
+        "url": "https://x.com/Kubai087/status/2130586595229417939",
+        "retrievedAt": "2026-12-10",
+        "verification": "已通过 FxTwitter 逐条读取原帖文本",
+        "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2130586595229417939",
+        "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。"
+      },
+      "tags": [
+        "图标动效",
+        "按钮",
+        "悬停",
+        "菜单"
+      ],
+      "summary": "鼠标移到按钮的文字或留白上，旁边的图标也能播放动效。",
+      "definition": "把图标的播放条件绑定到所属控件。比如一整行都能打开文件夹，光标进入这一行时，文件夹图标就可以展开。移到同一行的文字上时，动画继续播放。",
+      "when": "按钮、链接或菜单项里有小图标，用户常把鼠标移到文字上操作时。",
+      "steps": [
+        "找到真正接收点击的控件，让它负责触发动效。",
+        "使用 Kubai Icons 时可设置 trigger=\"auto\"，让图标寻找最近的按钮、链接或菜单项。",
+        "测试从图标移到文字、移出控件和禁用三种情况，检查动画是否重复触发。"
+      ],
+      "avoid": "把触发范围扩大到整个工具栏，导致多个无关图标一起播放。",
+      "related": [
+        "icon-states",
+        "hover-timing",
+        "tactile-buttons"
+      ],
+      "number": "59",
+      "contentType": "editorial-explanation",
+      "prompt": "现在只需设置 trigger=\"auto\"，图标就会自动识别外层最近的按钮、链接或菜单项，鼠标移到控件上任意位置都会播放动效。\n\n不该动的情况也会自动排除，比如控件外的图标、禁用的按钮。",
+      "promptAuthor": "@Kubai087",
+      "promptKind": "instructions",
+      "promptSourceUrls": [
+        "https://x.com/Kubai087/status/2130586595229417939",
+        "https://x.com/Kubai087/status/2130587605595304109",
+        "https://icons.kubai.design/docs/guides/button-hover/#auto"
+      ],
+      "episode": null,
+      "secondarySources": []
+    },
+    {
+      "id": "bottom-sheet",
+      "topic": "components",
+      "title": "底部抽屉",
+      "english": "Bottom sheet",
+      "category": "term",
+      "visual": "stack",
+      "source": {
+        "id": "2130660137551741208",
+        "author": "枯白 Kubai",
+        "handle": "@Kubai087",
+        "title": "Safari 中抽屉与屏幕圆角的衔接",
+        "published": "2026-12-09",
+        "url": "https://x.com/Kubai087/status/2130660137551741208",
+        "retrievedAt": "2026-12-10",
+        "verification": "已通过 FxTwitter 逐条读取原帖文本",
+        "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2130660137551741208",
+        "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+        "originalCreator": "SkyWT",
+        "originalCreatorUrl": "https://x.com/skywt2003/status/2130653129641500858"
+      },
+      "secondarySources": [
+        {
+          "id": "2130491696630861833",
+          "author": "枯白 Kubai",
+          "handle": "@Kubai087",
+          "title": "移动端用抽屉呈现弹窗内容",
+          "published": "2026-12-09",
+          "url": "https://x.com/Kubai087/status/2130491696630861833",
+          "retrievedAt": "2026-12-10",
+          "verification": "已通过 FxTwitter 逐条读取原帖文本",
+          "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2130491696630861833",
+          "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。"
+        }
+      ],
+      "tags": [
+        "移动端",
+        "弹窗",
+        "Safari",
+        "安全区"
+      ],
+      "summary": "从屏幕底部展开临时面板，让用户在当前页面完成选择。",
+      "definition": "底部抽屉贴近屏幕下边缘，适合放筛选、分享或少量设置。桌面上的居中弹窗可以在手机上改用这种形式。SkyWT 的案例展示了抽屉与屏幕圆角、浏览器工具栏的衔接。",
+      "when": "用户需要短暂调整选项，完成后还要接着浏览原页面时。",
+      "steps": [
+        "把标题、关闭入口和主要操作放在容易找到的位置。",
+        "内容变长时让面板内部滚动，给底部操作留出安全区。",
+        "在真机上切换横竖屏、展开浏览器工具栏并唤起键盘，检查最后一项能否触达。"
+      ],
+      "avoid": "只能下滑关闭，或让底部确认按钮被键盘遮住。",
+      "prompt": "把现有筛选弹窗适配为手机底部抽屉，沿用筛选状态。提供明确的关闭按钮，处理长列表、屏幕安全区和软键盘遮挡。关闭后恢复触发按钮的焦点和页面滚动位置。",
+      "related": [
+        "mobile-web-adaptation",
+        "overlay-choice",
+        "overlay-positioning"
+      ],
+      "number": "60",
+      "contentType": "editorial-explanation",
+      "promptAuthor": "vibe-design",
+      "promptKind": "editorial",
+      "promptSourceUrls": [],
+      "episode": null
+    },
+    {
+      "id": "onboarding-flow",
+      "topic": "components",
+      "title": "首次使用引导",
+      "english": "User onboarding flow",
+      "category": "technique",
+      "visual": "wiki",
+      "source": {
+        "id": "2130508470671864095",
+        "author": "枯白 Kubai",
+        "handle": "@Kubai087",
+        "title": "从用户问题到核心功能的上手引导",
+        "published": "2026-12-09",
+        "url": "https://x.com/Kubai087/status/2130508470671864095",
+        "retrievedAt": "2026-12-10",
+        "verification": "已通过 FxTwitter 逐条读取原帖文本",
+        "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2130508470671864095",
+        "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+        "originalCreator": "diff.w",
+        "originalCreatorUrl": "https://x.com/83dwn/status/2130489736171032843",
+        "promptAuthor": "@83dwn"
+      },
+      "tags": [
+        "新手引导",
+        "产品价值",
+        "首次体验",
+        "Onboarding"
+      ],
+      "summary": "从用户想解决的问题开场，尽早让他们看到产品能做到什么。",
+      "definition": "首次使用引导帮助新用户决定下一步。diff.w 的案例先提出问题，再解释解决方法、展示核心功能，最后介绍付费选项。",
+      "when": "新用户打开应用后，还不清楚该从哪里开始，或注册前需要了解产品价值时。",
+      "steps": [
+        "用一句用户熟悉的话描述问题。",
+        "用一项具体操作展示结果，把不影响首次体验的问题留到以后。",
+        "让最后一步通向刚演示的任务。若涉及订阅，说明哪些能力需要付费。"
+      ],
+      "avoid": "一开始就收集大量信息，却迟迟没有展示这些信息会怎样改善体验。",
+      "related": [
+        "onboarding-preview",
+        "empty-states",
+        "progressive-disclosure"
+      ],
+      "number": "61",
+      "contentType": "editorial-explanation",
+      "prompt": "现在做 onboarding 流程已经驾轻就熟了，整体上不会有什么跳失，从开始到结束完成率大概有 85% 以上，这个点可以分享一下。\n\n我的 onboarding 流程包含这么几个方面：\n\n1. 抛出一个问题或者痛点，引起用户的共鸣\n2. 告诉用户我的这个产品怎么样解决这个问题\n3. 展示核心功能，也就是对应的解决方案\n4. paywall\n\n有些 onboarding 会有各种各样的问卷，比如说年龄、性别、渠道来源等等。我个人觉得这些对用户的价值和意义不大，所以我的 onboarding 不包含这些，除非特别有必要让用户提供一些信息\n\n我觉得好的 onboarding 流程有以下特征：\n\n1. 整个过程经过设计，甚至可以说是导演，具有逻辑性和连续性。有的时候你可以去借鉴甚至抄袭别人的 onboarding，但抄袭之前你也先要理解：理解他们为什么这么做，理解你自己产品的特点是什么，哪些可以照搬，哪些不能照搬。\n\n2. 内容要简洁，特别是文字。如果能够用大标题讲清楚的，那就只要保留大标题；实在不行，给一个简短的描述就可以\n\n3. 恰当的动画效果：现在用 AI 做动画上手成本很低，但要注意的是，动画是讲故事的一种方式，不要让它反倒起到了干扰用户的负面效果。所以动画最好是低调、含蓄、丝滑，可以加一点点有趣",
+      "promptAuthor": "@83dwn",
+      "promptKind": "instructions",
+      "promptSourceUrls": [
+        "https://x.com/83dwn/status/2130489736171032843"
+      ],
+      "episode": null,
+      "secondarySources": []
+    },
+    {
+      "id": "global-search",
+      "topic": "components",
+      "title": "全局搜索",
+      "english": "Global search",
+      "category": "term",
+      "visual": "wiki",
+      "source": {
+        "id": "2130491458298028211",
+        "author": "枯白 Kubai",
+        "handle": "@Kubai087",
+        "title": "Vibe Design 的浮动搜索入口",
+        "published": "2026-12-09",
+        "url": "https://x.com/Kubai087/status/2130491458298028211",
+        "retrievedAt": "2026-12-10",
+        "verification": "已通过 FxTwitter 逐条读取原帖文本",
+        "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2130491458298028211",
+        "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。"
+      },
+      "tags": [
+        "站内搜索",
+        "快捷键",
+        "浮层",
+        "导航"
+      ],
+      "summary": "用户在任意页面都能打开同一个搜索框，直接找到其他栏目里的内容。",
+      "definition": "全局搜索的范围覆盖整个产品。枯白在教程站中使用浮动输入框，桌面端可以用快捷键唤起，手机端单独适配。",
+      "when": "内容分散在多个栏目，用户知道关键词，却记不清目标在哪一层时。",
+      "steps": [
+        "让各页的搜索入口位置一致，并提供键盘快捷键。",
+        "结果显示标题和所属栏目，帮助用户区分同名内容。",
+        "在手机上检查键盘弹出后的可用高度。关闭搜索时回到原来的阅读位置。"
+      ],
+      "avoid": "让当前栏目的筛选条件悄悄缩小全站搜索范围。",
+      "prompt": "为现有站点增加全局搜索。所有页面共用一个入口和索引，支持快捷键、键盘选择和触屏操作。结果展示标题与栏目，关闭后恢复焦点和滚动位置。",
+      "related": [
+        "wiki-navigation",
+        "overlay-choice",
+        "empty-states"
+      ],
+      "number": "62",
       "contentType": "editorial-explanation",
       "promptAuthor": "vibe-design",
       "promptKind": "editorial",
