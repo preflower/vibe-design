@@ -1,6 +1,6 @@
 # Vibe Design
 
-> 给用户与 AI 的静态设计知识库。62 条笔记，选题来自 91 篇公开帖子。
+> 给用户与 AI 的静态设计知识库。63 条笔记，选题来自 92 篇公开帖子。
 
 ## 阅读约定
 - 正文是本站解释，非原帖逐字摘录。
@@ -79,3 +79,4 @@
 - [底部抽屉 / Bottom sheet](https://vibe-design.carefulgardenia8.chatgpt.site/entries/bottom-sheet/index.md): 从屏幕底部展开临时面板，让用户在当前页面完成选择。
 - [首次使用引导 / User onboarding flow](https://vibe-design.carefulgardenia8.chatgpt.site/entries/onboarding-flow/index.md): 从用户想解决的问题开场，尽早让他们看到产品能做到什么。
 - [全局搜索 / Global search](https://vibe-design.carefulgardenia8.chatgpt.site/entries/global-search/index.md): 用户在任意页面都能打开同一个搜索框，直接找到其他栏目里的内容。
+- [演示视频配乐与交互音效 / UI demo sound design](https://vibe-design.carefulgardenia8.chatgpt.site/entries/demo-soundtrack/index.md): 让点击、展开和完成提示各有声音，观众就能听出一次操作从哪里开始、何时生效。

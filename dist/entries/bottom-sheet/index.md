@@ -38,7 +38,7 @@ ID: bottom-sheet
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2130660137551741208
 - 案例原作者: SkyWT
 - 案例原帖: https://x.com/skywt2003/status/2130653129641500858
-- 收录时间: 2026-12-10
+- 收录时间: 2026-12-11
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2130491696630861833
 

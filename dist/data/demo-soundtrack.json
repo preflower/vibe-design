@@ -1,0 +1,53 @@
+{
+  "id": "demo-soundtrack",
+  "topic": "feedback",
+  "title": "演示视频配乐与交互音效",
+  "english": "UI demo sound design",
+  "category": "technique",
+  "visual": "continuity",
+  "source": {
+    "id": "2130926447623827784",
+    "author": "枯白 Kubai",
+    "handle": "@Kubai087",
+    "title": "产品演示的配乐与交互音效",
+    "published": "2026-12-10",
+    "url": "https://x.com/Kubai087/status/2130926447623827784",
+    "retrievedAt": "2026-12-11",
+    "verification": "已通过 FxTwitter 逐条读取原帖文本",
+    "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2130926447623827784",
+    "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。"
+  },
+  "tags": [
+    "产品演示",
+    "音画同步",
+    "点击音效",
+    "背景音乐",
+    "录屏"
+  ],
+  "summary": "让点击、展开和完成提示各有声音，观众就能听出一次操作从哪里开始、何时生效。",
+  "definition": "背景音乐贯穿整段演示，短音效标记具体动作。打开视频声音，留意同一次操作里的两个时刻。按下按钮的声音对应输入，完成提示音对应结果。两者之间的间隔也能让人听出等待时间。",
+  "when": "制作产品介绍、功能演示或操作教程，画面中有连续点击、面板切换或不容易察觉的状态变化时。",
+  "steps": [
+    "先静音看一遍，记下哪些操作容易错过。有动画源码就读取时间线，只有录屏就逐帧标记。",
+    "给同类动作分配一致的短音效。例如面板展开用滑动声，复制成功用提示音。让声音对准画面发生变化的那一帧。",
+    "加入背景音乐后再听一遍，检查关键提示是否清楚。需要循环播放时，连看两遍检查首尾衔接。"
+  ],
+  "avoid": "为了迎合音乐节拍而挪动点击声，或给每次鼠标移动都加音效，盖住真正需要注意的结果。",
+  "related": [
+    "motion-easing",
+    "continuity",
+    "bento-grid"
+  ],
+  "number": "63",
+  "contentType": "editorial-explanation",
+  "prompt": "用 https://github.com/kubai087/demo-soundtrack 给 ./demo.mp4 配乐和点击音效。先找出视频里每次点击和界面变化的时间点，精确到帧：有演示的源码就从代码的时间线读出来，只有录屏就用 ffmpeg 抽帧查看。按 README 的音效表给每个时间点选音效，写成 cues.json；按视频的节奏和气质选一种曲风（python3 score.py --list 可以列出全部曲风），运行 score.py 生成配乐，最后用 ffmpeg 合进视频，响度统一到 -16 LUFS。",
+  "promptAuthor": "@Kubai087",
+  "promptKind": "original",
+  "promptSourceUrls": [
+    "https://github.com/kubai087/demo-soundtrack/blob/main/README.zh-CN.md#快速开始",
+    "https://x.com/Kubai087/status/2130926503944991111",
+    "https://github.com/kubai087/demo-soundtrack/blob/main/README.zh-CN.md#不依赖本仓库的-prompt"
+  ],
+  "episode": null,
+  "secondarySources": []
+}

@@ -65,7 +65,7 @@ ID: parallel-design
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2128828468033192320
 - 案例原作者: Ian (伊恩)
 - 案例原帖: https://x.com/ianneo_ai/status/2128824110746878115
-- 收录时间: 2026-12-10
+- 收录时间: 2026-12-11
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2129428932646879475
 

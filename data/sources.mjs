@@ -54,6 +54,7 @@ export const sources = {
   balanceLines: post("2130527252203147716", "2026-12-09", "短标题的平衡换行", {"retrievedAt": "2026-12-10", "originalCreator": "Eli Rousso", "originalCreatorUrl": "https://x.com/elirousso/status/2130377159176814675"}),
   generationMotion: post("2130567578720629174", "2026-12-09", "Gemini 图片生成过程中的动态反馈", {"retrievedAt": "2026-12-10", "originalCreator": "Inmersion", "originalCreatorUrl": "https://x.com/Inmerson/status/2130181329262150112"}),
   mobileDrawer: post("2130491696630861833", "2026-12-09", "移动端用抽屉呈现弹窗内容", {"retrievedAt": "2026-12-10"}),
+  demoSound: post("2130926447623827784", "2026-12-10", "产品演示的配乐与交互音效", {retrievedAt:"2026-12-11"}),
   s029: post("2130102559582933352", "2026-12-08", "999 个小技巧 · 029：内容溢出处理", {"retrievedAt": "2026-12-08", "episode": 29}),
   launcherIcon: post("2129825786463133802", "2026-12-07", "App 启动图标设计的九个误区", {"retrievedAt": "2026-12-08"}),
   iconFamilies: post("2129895473175724541", "2026-12-07", "同一图标的多种风格", {"retrievedAt": "2026-12-08", "originalCreator": "Hugeicons", "originalCreatorUrl": "https://x.com/huge_icons/status/2129853412221288632"}),

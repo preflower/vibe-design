@@ -261,5 +261,13 @@
     "urls": [
       "https://x.com/83dwn/status/2130489736171032843"
     ]
+  },
+  "2130926447623827784": {
+    "text": "用 https://github.com/kubai087/demo-soundtrack 给 ./demo.mp4 配乐和点击音效。先找出视频里每次点击和界面变化的时间点，精确到帧：有演示的源码就从代码的时间线读出来，只有录屏就用 ffmpeg 抽帧查看。按 README 的音效表给每个时间点选音效，写成 cues.json；按视频的节奏和气质选一种曲风（python3 score.py --list 可以列出全部曲风），运行 score.py 生成配乐，最后用 ffmpeg 合进视频，响度统一到 -16 LUFS。",
+    "urls": [
+      "https://github.com/kubai087/demo-soundtrack/blob/main/README.zh-CN.md#快速开始",
+      "https://x.com/Kubai087/status/2130926503944991111",
+      "https://github.com/kubai087/demo-soundtrack/blob/main/README.zh-CN.md#不依赖本仓库的-prompt"
+    ]
   }
 }

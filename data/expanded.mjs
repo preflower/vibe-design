@@ -857,5 +857,15 @@ export const expandedEntries = [
     avoid: '让当前栏目的筛选条件悄悄缩小全站搜索范围。',
     prompt: '为现有站点增加全局搜索。所有页面共用一个入口和索引，支持快捷键、键盘选择和触屏操作。结果展示标题与栏目，关闭后恢复焦点和滚动位置。',
     related: ['wiki-navigation','overlay-choice','empty-states']
+  },
+  {
+    id: 'demo-soundtrack', topic: 'feedback', title: '演示视频配乐与交互音效', english: 'UI demo sound design', category: 'technique', visual: 'continuity', source: 'demoSound',
+    tags: ['产品演示','音画同步','点击音效','背景音乐','录屏'],
+    summary: '让点击、展开和完成提示各有声音，观众就能听出一次操作从哪里开始、何时生效。',
+    definition: '背景音乐贯穿整段演示，短音效标记具体动作。打开视频声音，留意同一次操作里的两个时刻。按下按钮的声音对应输入，完成提示音对应结果。两者之间的间隔也能让人听出等待时间。',
+    when: '制作产品介绍、功能演示或操作教程，画面中有连续点击、面板切换或不容易察觉的状态变化时。',
+    steps: ['先静音看一遍，记下哪些操作容易错过。有动画源码就读取时间线，只有录屏就逐帧标记。','给同类动作分配一致的短音效。例如面板展开用滑动声，复制成功用提示音。让声音对准画面发生变化的那一帧。','加入背景音乐后再听一遍，检查关键提示是否清楚。需要循环播放时，连看两遍检查首尾衔接。'],
+    avoid: '为了迎合音乐节拍而挪动点击声，或给每次鼠标移动都加音效，盖住真正需要注意的结果。',
+    related: ['motion-easing','continuity','bento-grid']
   }
 ];
