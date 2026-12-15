@@ -1,6 +1,6 @@
 # Vibe Design 完整设计笔记
 
-整理时间: 2026-12-11
+整理时间: 2026-12-15
 
 解释由本站编写。提示词作者按条标注。每条保留原帖与读取方式。请结合项目语义使用，不要将本文当作作者逐字表述。
 
@@ -60,7 +60,7 @@ When done, list every radius you changed as "element: old -> new".
 - 发布: 2026-10-28
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115469767650021796
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2126693747945873881
 
@@ -122,7 +122,7 @@ Design Token 是具有名字的设计决策，例如 surface、text-muted、spac
 - 发布: 2026-11-14
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2121615225816494303
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2123266417671958600
 
@@ -168,7 +168,7 @@ ID: skeuomorphism
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2118582684008251830
 - 案例原作者: Levi Kline (@levibkline)
 - 案例原帖: https://x.com/levibkline/status/2118371924594348505
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2127944923852988685
 
@@ -236,7 +236,7 @@ When done, list every radius you changed as "element: old -> new".
 - 发布: 2026-10-28
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115469767650021796
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2124738096772288883
 
@@ -288,7 +288,7 @@ ID: spacing-scale
 - 发布: 2026-11-14
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2121615225816494303
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -397,7 +397,7 @@ Put the frequent, disorienting ones with low cost first. Then ask me which ones 
 - 发布: 2026-11-11
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2120320609255043510
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2118570408953987093, https://x.com/Kubai087/status/2123076115464098210, https://x.com/Kubai087/status/2124440619120759238, https://x.com/Kubai087/status/2124511000015859990, https://x.com/Kubai087/status/2126237506362622019, https://x.com/Kubai087/status/2126884429918503170
 
@@ -523,7 +523,7 @@ For each one I pick, show me a short before and after (values and motion), in my
 - 发布: 2026-11-12
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2120682993563922586
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -648,7 +648,7 @@ For each one I pick, show me a short before and after (values and motion), in my
 - 发布: 2026-11-12
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2120682993563922586
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -810,7 +810,7 @@ These are suggestions; check them against my stack and its versions, and choose 
 - 发布: 2026-11-15
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2121892029403922717
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -919,7 +919,7 @@ Follow the page's light or dark theme and the project's tokens.
 - 发布: 2026-10-27
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115091203465290087
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2115766256913785271, https://x.com/Kubai087/status/2128447909255680247
 
@@ -963,7 +963,7 @@ ID: alignment
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115384977227661661
 - 案例原作者: @jaydwivedi_
 - 案例原帖: https://x.com/jaydwivedi_/status/2115379248013717822
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1006,7 +1006,7 @@ ID: typography-scale
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115384977227661661
 - 案例原作者: @jaydwivedi_
 - 案例原帖: https://x.com/jaydwivedi_/status/2115379248013717822
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1057,7 +1057,7 @@ ID: progressive-disclosure
 - 发布: 2026-11-14
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2121615225816494303
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1124,7 +1124,7 @@ with reduced motion keep only the line.
 - 发布: 2026-10-29
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115823717024735708
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1359,7 +1359,7 @@ tokens, and keep the cover exactly as the card is today.
 - 发布: 2026-10-30
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2116198373040759107
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1410,7 +1410,7 @@ ID: semantic-components
 - 发布: 2026-11-14
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2121615225816494303
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1509,7 +1509,7 @@ lg (16px label, u = 16/14 px, so height 45.7px, radius 11.4px, lift shadow
 - 发布: 2026-10-25
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2114378773655326873
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2126556785117147435
 
@@ -1579,7 +1579,7 @@ Keep every timing value as a named constant in one place, and keep the safe-zone
 - 发布: 2026-10-26
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2114729985143677258
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2124467225503645764
 
@@ -1684,7 +1684,7 @@ Follow the page's light or dark theme and the project's tokens.
 - 发布: 2026-10-27
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115091203465290087
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2130118576447381899
 
@@ -1782,7 +1782,7 @@ Polish the typography in my product with a set of CSS switches. Change only how 
 - 发布: 2026-10-31
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2116555064227811412
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2130527252203147716
 
@@ -1873,7 +1873,7 @@ Polish the layout of my docs or help center pages: the header, the page list, th
 - 发布: 2026-11-01
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2116911391437443471
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1956,7 +1956,7 @@ Fill in only what is missing, with the design system's existing parts.
 - 发布: 2026-11-03
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2117314098165862612
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -2060,7 +2060,7 @@ Hover brightens the tint by about 14% instead of lifting a shadow.
 - 发布: 2026-11-04
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2117782193108082923
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2130119142300922164
 
@@ -2147,7 +2147,7 @@ Define them once, next to the other motion tokens, and use only these:
 - 发布: 2026-11-05
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2118143759984803898
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -2314,7 +2314,7 @@ The bubble rises from about 40px below its place and comes in the material's way
 - 发布: 2026-11-06
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2118508433704169726
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2124870165238354274
 
@@ -2439,7 +2439,7 @@ These are suggestions from what worked in the demo and what each platform offers
 - 发布: 2026-11-08
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2119359092334743735
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 期号说明: 原帖未标数字。根据发布时间、012/014 的顺序与公开系列整理交叉判断为 013。
 
@@ -2580,7 +2580,7 @@ These are suggestions; check them against my stack and its versions, and prefer 
 - 发布: 2026-11-10
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2119831380276523207
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -2700,7 +2700,7 @@ These are suggestions; check them against my stack and its versions, and prefer 
 - 发布: 2026-11-14
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2121449185014845794
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2130567578720629174
 
@@ -2820,7 +2820,7 @@ These are suggestions; check them against my stack and its versions, and prefer 
 - 发布: 2026-11-14
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2121449185014845794
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -2969,7 +2969,7 @@ Check these against my stack and versions.
 - 发布: 2026-11-17
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2122492414598459820
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2127947988446449877
 
@@ -3013,7 +3013,7 @@ ID: optical-alignment
 - 发布: 2026-11-17
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2122514434069537097
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2125461223072485874, https://x.com/Kubai087/status/2126626256167055736
 
@@ -3055,7 +3055,7 @@ ID: onboarding-preview
 - 发布: 2026-11-10
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2120033693012291853
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -3156,7 +3156,7 @@ Overall: quiet, neutral, precise. Hairlines instead of borders, soft shadows tin
 - 发布: 2026-10-28
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115393082472681875
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -3202,7 +3202,7 @@ ID: icon-states
 - 发布: 2026-11-02
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2117125759487934952
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2124033523195806015, https://x.com/Kubai087/status/2125258824445743576, https://x.com/Kubai087/status/2128738513214685353, https://x.com/Kubai087/status/2129895473175724541, https://x.com/Kubai087/status/2130195734901473347
 
@@ -3261,7 +3261,7 @@ ID: icon-simplification
 - 发布: 2026-10-29
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115674219602452656
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2125378936158704001
 
@@ -3303,7 +3303,7 @@ ID: glass-fallback
 - 发布: 2026-11-05
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2118292026756321720
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -3353,7 +3353,7 @@ ID: graphic-halftone
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2114946376513786234
 - 案例原作者: @simoomdesign
 - 案例原帖: https://x.com/simoomdesign/status/2114628102458663022
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2128447909255680247
 
@@ -3429,7 +3429,7 @@ Use my components, or the platform's own controls when I have none. Keep the val
 - 发布: 2026-11-19
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2123217190052827633
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -3554,7 +3554,7 @@ These are suggestions; check them against my stack and versions.
 - 发布: 2026-11-20
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2123579578098536608
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -3595,7 +3595,7 @@ ID: parallax-card
 - 发布: 2026-11-21
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2124108673089986975
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -3737,7 +3737,7 @@ These are suggestions; check them against my stack and its versions, and prefer 
 - 发布: 2026-11-21
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2124170395825873348
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -3890,7 +3890,7 @@ Group the rows by area (opening as an app, taps, bars at the foot, status bar an
 - 发布: 2026-11-24
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2125029129619644704
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2124901875090968996, https://x.com/Kubai087/status/2126103713727058041, https://x.com/Kubai087/status/2130356290421719552, https://x.com/Kubai087/status/2130491696630861833
 
@@ -4032,7 +4032,7 @@ These are suggestions; check them against my stack and versions.
 - 发布: 2026-11-24
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2125220063301271808
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2128370588335092043
 
@@ -4078,7 +4078,7 @@ ID: blurred-color-gradient
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2125089189679259724
 - 案例原作者: Hamad Tanveer
 - 案例原帖: https://x.com/uiux_hamad/status/2124824980726951962
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -4178,7 +4178,7 @@ Then list the shared changes (a hover-intent helper, the library settings) separ
 - 发布: 2026-11-26
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2125741330328391991
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2130102559582933352
 
@@ -4253,7 +4253,7 @@ Check the overlay components my product already has (menus and dropdowns, popove
 - 发布: 2026-11-29
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2127034023092605166
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -4298,7 +4298,7 @@ ID: visual-reference-rating
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2126909999192641801
 - 案例原作者: River Marchand
 - 案例原帖: https://x.com/Riyvir/status/2126768135512748128
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -4406,7 +4406,7 @@ Then list the shared changes (motion tokens, a spring helper, a stagger helper, 
 - 发布: 2026-12-01
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2127553264422129781
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2127947988446449877
 
@@ -4450,7 +4450,7 @@ ID: brand-moodboard
 - 发布: 2026-11-30
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2127269237895115024
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -4546,7 +4546,7 @@ Then list the shared changes (in which components, styles or tokens) separately 
 - 发布: 2026-12-03
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2128290620401697210
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -4596,7 +4596,7 @@ ID: semantic-truncation
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2128514979678843327
 - 案例原作者: Nil . Dev .
 - 案例原帖: https://x.com/Nil_phy_dreamer/status/2128451792451129829
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2130102559582933352
 
@@ -4671,7 +4671,7 @@ ID: parallel-design
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2128828468033192320
 - 案例原作者: Ian (伊恩)
 - 案例原帖: https://x.com/ianneo_ai/status/2128824110746878115
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2129428932646879475
 
@@ -4715,7 +4715,7 @@ ID: vector-extrusion
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2128692284137120043
 - 案例原作者: Rancho
 - 案例原帖: https://x.com/RanchoJX/status/2128688059533365505
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -4762,7 +4762,7 @@ ID: game-navigation
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2129421770612695244
 - 案例原作者: 程序员端哥
 - 案例原帖: https://x.com/duange6099/status/2129371972429865433
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -4855,7 +4855,7 @@ Then list the shared changes (in which components, styles or tokens) separately 
 - 发布: 2026-12-08
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2130102559582933352
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -4948,7 +4948,7 @@ ID: app-icon-design
 - 发布: 2026-12-07
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2129825786463133802
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2129910716257951820, https://x.com/Kubai087/status/2130119142300922164, https://x.com/Kubai087/status/2130822306545201487, https://x.com/Kubai087/status/2130541169348403295
 
@@ -4992,7 +4992,7 @@ ID: particle-slider
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2130342987075027189
 - 案例原作者: zadriel
 - 案例原帖: https://x.com/UXzadriel/status/2130272239559782532
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -5039,7 +5039,7 @@ ID: visual-metaphor
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2130219583361667456
 - 案例原作者: Google Design
 - 案例原帖: https://x.com/GoogleDesign/status/2130086786558992666
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2130822306545201487
 
@@ -5089,7 +5089,7 @@ ID: control-hover
 - 发布: 2026-12-09
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2130586595229417939
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -5136,7 +5136,7 @@ ID: bottom-sheet
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2130660137551741208
 - 案例原作者: SkyWT
 - 案例原帖: https://x.com/skywt2003/status/2130653129641500858
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2130491696630861833
 
@@ -5199,7 +5199,7 @@ ID: onboarding-flow
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2130508470671864095
 - 案例原作者: diff.w
 - 案例原帖: https://x.com/83dwn/status/2130489736171032843
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -5240,7 +5240,7 @@ ID: global-search
 - 发布: 2026-12-09
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2130491458298028211
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -5287,7 +5287,254 @@ ID: demo-soundtrack
 - 发布: 2026-12-10
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2130926447623827784
-- 收录时间: 2026-12-11
+- 收录时间: 2026-12-15
+- 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
+
+笔记解释由本站整理。
+
+---
+
+# 流式文字入场 / Streaming text reveal
+
+ID: streaming-text
+分类: 设计技巧
+标签: AI 对话, 逐词显示, 文字动效, 缓冲
+
+把分批收到的文字先存起来，再按阅读节奏逐词或逐句显示。
+
+## 来源媒体
+- [视频 · @Kubai087](https://vibedesign.tips/zh/030-streaming-text/)
+
+## 解释（本站整理）
+模型有时只返回几个字，有时一次发来一整段。把接收和显示分开，就能在网络短暂停顿时继续显示已有文字，也能避免大段内容突然挤进页面。
+
+## 适用场景
+聊天回复忽快忽慢，或者生成长文时读者很容易跟丢位置。
+
+## 怎么用
+- 将新文字放进缓冲区。积压变多时逐渐加速，生成结束后尽快显示余下内容。
+- 日常对话可以逐词显示，摘要可以等一句完整再出现。代码要保留缩进和换行。
+- 模拟网络停顿、突然收到长段落和用户中途停止，检查有没有漏字、重复或滚动跳跃。
+
+## 应避免的问题
+给每个字都加固定延时，让用户等动画播完才能读到已经生成的答案。
+
+## 作者原帖指令与提示词（@Kubai087）
+Improve how streamed AI text appears in my product, from the wait to the last word. Most products show each chunk the moment it lands: the text jerks between bursts and stalls, and new words just pop in. The fix has three dimensions: the pace (text shown from a buffer at a steady rate), the unit (a letter, a word or a phrase at a time) and the transition (one of five effects: Soft edge, Decode, Pixel trail, Blur in, Rise). Diagnose first, and change only what I approve.
+
+Work only on my product, with what it already has. This is a change to my code, not a demo or a redesign:
+- Change the shared text and Markdown rendering first, so every place that streams gets it, then the screens that render their own.
+- Use my components, colours and conventions. Do not add a dependency or an animation library unless I ask. Do not change the copy, layout or styling of settled text.
+- Every value below comes from a working demo and is a default, not a requirement.
+
+0. Start from what exists
+- Find every place streamed text is shown and how it gets there: the transport (SSE, WebSocket, a fetch stream, an SDK hook), where chunks are appended, how often the view re-renders, how Markdown and code are drawn, and what shows while waiting.
+- Find the framework, the text and Markdown components, the text colour, dark mode and reduced motion.
+- Report one row per place: where, how text arrives and is drawn now, what jerks or pops, and the effect and unit you suggest. Match the unit to what the model writes there:
+  - code, data, agent steps and tool output: by letter, with Decode or Pixel trail, so the writing shows; never by phrase, as phrases break at , and . which also sit inside numbers, code and URLs (3.14, 1,000, a.b);
+  - everyday chat: by word, close to the pace of speech, with Blur in;
+  - long writing, summaries, translations: by phrase, each shown once it is all there, with Blur in or Soft edge;
+  - titles, short replies, suggested questions: by phrase, with Rise.
+  When unsure, Blur in by letter. The faster the model writes, the larger the unit can be, so the screen does not flicker; a slow model reads as moving along better by letter.
+- Ask me which rows to change, with which effect and unit, and whether to add the tuning panel (section 7); change only those.
+
+1. The wait
+- Replace a generic spinner with a figure where the answer will start, in a square 1.5 times the label's size (about 20px beside a 13px label), with "Thinking" beside it, a brighter band crossing the label every 1.6s. It fades in over 280ms from a scale of 0.9 and out over 200ms when the first chunk arrives; the text starts in the same place. If the first chunk comes within 300ms, skip it.
+- The figure: r = cos 3θ on a canvas at 2x or 3x density, in the ink alone. In a 64-unit square: radius 26; the whole curve as a guide, ink at 18%, 2.4 units wide; a point tracing it at 2 rad/s with a trail 1.6 rad long, one line, not a ball with a tail: from tail (s = 0) to head (s = 1), opacity s^1.8 and width 0.4 + 7 x s^0.9 units, round caps.
+
+2. The pace, under every effect
+- Append chunks to a buffer as they land; on each animation frame, move text from the buffer to the screen. The rate follows the backlog: target = max(0.4 x speed, backlog / 0.4 s), and rate += (target - rate) x min(1, dt x 5), so a large chunk speeds the text up gently. The text stays about 0.4 s behind what has arrived. Speed defaults to 110 characters a second.
+- Show whole units only. Letter: one character. Word: up to the next space; Chinese, Japanese and Korean have no words, so there it is one character, with closing punctuation kept with the character before it. Phrase: units grouped up to and including the next , . ; : ! ? (and their CJK forms); a phrase shows once all of it has arrived, and appears as one.
+- When the stream ends, show what is left within about 0.3 s. Draw at most once a frame, never once per chunk.
+
+3. Drawing the units
+- Give each unit a birth time when first drawn, keyed by where it (or its phrase) starts in the answer, so a re-render never restarts it. Its style comes from its age; once settled, it is plain text.
+- No effect changes the text's size or line breaks once settled. Keep each word on one line (nowrap) while its letters are styled.
+- Lengths are for 16px text, with em in brackets; use the em values. Ease-out is cubic-bezier(0, 0, 0.2, 1).
+- Soft edge, Decode and Pixel trail are measured in letters from the front (how far the text has got) and drawn by letter; the unit only decides how much appears at once. At the end, the front moves on past the last letter until the effect clears.
+
+4. The five effects
+- Soft edge (by letter): a letter's opacity is its distance behind the front, in letters, divided by the edge (18), capped at 1. With u = distance / (2.4 x edge), capped at 1, it is mixed toward oklch(0.62 0.21 h) by 85% x (1 - u^2), where h = 300 + 140 x (0.5 - u): coral at the front through violet to blue, then the text colour. Mix in OKLab.
+- Decode (by letter): the last 7 letters behind the front show stand-ins that change every 55ms, chosen by a hash of the letter's position and the tick. Pick stand-ins by width, so none crowds its neighbours: for most letters from "acenorsuvxz0235689=+*", for narrow ones (i j l f t r I 1 ! . , ; : ' " | ( ) [ ] -) from "il1!:;|.", for CJK from a set of common characters. Keep the real letter in place, transparent, and draw the stand-in centred over it. Colour oklch(0.62 0.21 h) with h = 300 + 120 x (0.5 - t), t = distance / 7, at opacity 55% x (0.55 + 0.45t): faint, pink at the front, bluer behind.
+- Pixel trail (by letter): the newest 8 letters are coarse pixels, the next 4 (half as many, rounded up) finer, then the real letter. Render the glyph at 1/P size on a small canvas, cut its alpha to solid (above 105 of 255), and draw it back with smoothing off over the real letter, kept in place, transparent. P is 3px (0.19em), then half of it, never under 2 device pixels. Size the canvas by devicePixelRatio times any scale on the view, so blocks land on whole screen pixels (image-rendering: pixelated), and set each glyph's baseline at the font's ascent so it lines up with the letter. Show the whole layer at 45% opacity, lighter than the text. Particles: each letter sheds 2 of its own solid blocks, picked by a hash of its position, which drift back 2 to 5 blocks and up 1 to 3, eased out, over 240ms: a full block, then half, then gone. Solid ink throughout, no translucent copies.
+- Blur in (by letter by default): over 400ms the opacity goes 0 to 1, eased out, and a 1.5px (0.09em) blur clears within the first 60% of that time, so the unit is sharp while it is still fading in. Drop the filter as soon as the blur is gone.
+- Rise (by phrase by default): as an inline block, it rises 2px (0.13em) into place while its opacity goes 0 to 1 and a 1px (0.06em) blur clears, over 500ms, eased out.
+
+5. Colour, theme and accessibility
+- The wait, Pixel trail, Blur in and Rise use my text colour alone (or #141414 on white). On dark, draw the wait and the pixels in the light text colour, and raise Soft edge and Decode to oklch L 0.8, C 0.15.
+- Reduced motion: the wait shows the still rose with its label; no blur, movement, pixels or stand-ins, and each unit fades in over 150ms or appears at once.
+- Screen readers: aria-busy while streaming, then one polite announcement; the wait reads "Thinking"; canvases and stand-ins are hidden.
+
+6. The rest of a streamed answer
+- Markdown in progress: treat an unclosed **bold**, *italic* or `code` run as closed, and hide a half-written marker. Show a code block from its first complete line, a table once its header row is complete.
+- Follow new text only while the reader is at the bottom; once they scroll up, leave them there and show Jump to latest.
+- Send becomes Stop while the answer is written; copy and retry fade in once it ends.
+- One animation-frame loop for the page, stopped once everything has settled.
+
+7. A temporary tuning panel
+- If I want it, add a panel in development only, to try the values on my own text: one row per value with a slider, the default marked and the value beside it; the unit as a three-way choice (Letter, Word, Phrase); Replay and Reset. Changing a value replays the answer. Each effect keeps its own values.
+- Rows and defaults:
+  Soft edge: Edge 18 letters (2-40), Tint 85% (0-100), Colours 140 degrees of hue (0-240), Unit Letter.
+  Decode: Tail 7 letters (2-30), Flicker 55ms (20-200), Strength 55% (10-100), Unit Letter.
+  Pixel trail: Width 8 letters (1-12), Pixel 3px (1-5), Tone 45% (10-100), Particles 2 each (0-8), Unit Letter.
+  Blur in: Duration 400ms (100-1200), Blur 1.5px (0-8), Unit Letter.
+  Rise: Duration 500ms (100-1200), Distance 2px (0-10), Unit Phrase.
+  Every effect: Speed 110 characters a second (20-300).
+- Once I have chosen, write the values into my code as named constants or tokens and remove the panel.
+
+8. How to build it, by platform
+These are suggestions; check them against my stack.
+- Web (as in the demo): one span per moving unit, styled each frame; Decode's stand-ins as ::after with content: attr(); Pixel trail on one canvas over the text. In React, keep per-frame styling out of state.
+- iOS: a SwiftUI TextRenderer (iOS 18+); the wait and pixels in a Canvas in a TimelineView. Android: Compose drawWithContent with a TextLayoutResult; the wait in a Canvas driven by withFrameNanos. Flutter: a CustomPainter. React Native: Reanimated and react-native-skia.
+
+9. Check
+- Replay an uneven stream: a steady pace about 0.4 s behind, finished within 0.3 s of the end.
+- Look at every effect at the real text size, on a phone and in a scaled view: pixel blocks stay hard-edged, never grey; stand-ins never overlap their neighbours; Blur in is sharp before it is fully opaque.
+- By phrase, nothing of a phrase shows until all of it has arrived; in Chinese, Word reveals by character.
+- Once settled, no line moves or rewraps, and nothing shown earlier animates again on a re-render.
+- 60 fps on a mid-range phone with a long answer; reduced motion and a screen reader checked.
+
+提示词原文：https://vibedesign.tips/zh/030-streaming-text/
+
+## 来源
+- 原帖: https://vibedesign.tips/zh/030-streaming-text/
+- 作者: 枯白 Kubai (@Kubai087)
+- 发布: 2026-12-14
+- 读取方式: 来源为枯白的 Vibe Design Tips 第 030 期
+- 预览接口: https://vibedesign.tips/zh/030-streaming-text/index.md
+- 收录时间: 2026-12-15
+- 演示与提示词来自作者官网。词条说明由本站整理。
+
+笔记解释由本站整理。
+
+---
+
+# 智能体状态动效 / Agent state animation
+
+ID: agent-loaders
+分类: 设计技巧
+标签: AI Agent, 加载动画, 数学曲线, 等待确认
+
+让同一个图形随任务进度改变形状和速度，区分思考、执行和等待确认。
+
+## 来源媒体
+- [视频 · @Kubai087](https://x.com/Kubai087/status/2132639274600222850)
+
+## 解释（本站整理）
+枯白用玫瑰线表现智能体的状态。思考时是三瓣，调用工具时变成五瓣并加速旋转，等用户确认时变为四瓣、放慢速度。
+
+## 适用场景
+任务包含多个阶段，用户需要知道系统仍在工作，还是轮到自己操作。
+
+## 怎么用
+- 先给每种真实状态配上简短文字，等待确认时同时显示操作按钮。
+- 为每种状态指定曲线形状和速度。沿两条曲线的弧长均匀取相同数量的点，让对应点连续移动。
+- 测试快速切换和中途取消。开启减少动态效果时，保留静态图形和状态文字。
+
+## 应避免的问题
+只靠旋转速度提示用户需要确认，导致用户一直等待。
+
+## 作者原帖指令与提示词（@Kubai087）
+Give my product's AI agent one loader that shows what it is doing. Most agent screens use one spinner for everything, or a different icon for each step, so the reader cannot tell thinking from working from waiting for them. The method: a closed curve drawn whole and faint, with a head running along it; each state changes the curve's parameters, its speed and its spin; a change of state morphs one curve into the next, and Done and Error write a tick or a cross. Diagnose first, and change only what I approve.
+
+Work only on my product, with what it already has. This is a change to my code, not a demo or a redesign:
+- Build the loader once, as a shared component, then use it everywhere the agent shows progress.
+- Keep how my agent's turn is laid out and how its answer streams. Section 5 is a set of suggestions to report, not to apply.
+- Use my components, colours and conventions. Do not add a dependency or an animation library unless I ask. Do not change the copy or the flow of the agent's turn beyond what I approve.
+- Every value below comes from a working demo and is a default, not a requirement.
+
+0. Start from what exists
+- Find every place the agent shows progress: spinners, "Thinking…" labels, step and tool-call lists, approval prompts, status bars, queued or rate-limited states, and what shows when it finishes or fails.
+- Find which states the agent actually reports (stream events, tool-call start and end, approval requests, errors), the framework, the icon and colour tokens, dark mode and reduced motion.
+- Report one row per place: where, what shows now, which of the five states it is (section 1), and what is missing or unclear.
+- Suggest one family for the whole product (section 4) and say why: Rose for most products; Circle if it must stay plain; a line family for a technical tool; Moon for a solid, quiet mark; Three bodies, Precession or Lorenz for a product about science or data.
+- Compare my agent's turn with the suggestions in section 5 and list where it differs, with what each change would bring.
+- Ask me which places to change, which family, which suggestions from section 5 to take, and whether to add the tuning panel (section 7), which is only for tuning the motion; change only those.
+
+1. The five states
+- Thinking: the model is reasoning before it acts. The family's calm shape at a walking pace.
+- Working: tools are running, files are read or written, tests run. A busier shape, faster, often turning.
+- Waiting: the agent needs me (approval, an answer, a choice) or is queued. The simplest shape, slow, the guide dimmer.
+- Done: the loader fades and a tick is written in its place.
+- Error: the same with a cross, which gives one short shake.
+- Map my events to these, so the same state always looks the same. A step that fails shows Error, then the agent goes back to Thinking; it is not the end of the turn.
+
+2. Drawing a loader
+- A canvas at 2x or 3x density, in a 64-unit square; the drawing stays within radius 26 of the centre (line families reach about 28 with their stroke), so every family sits the same size and nothing is clipped.
+- The whole curve as a guide: 2.8 units wide at 16% ink. The head moves at a steady speed by arc length: resample the curve to 240 points evenly spaced along its length.
+- The trail, one line drawn as short segments with round caps, from tail (s = 0) to head (s = 1): tone 16% + 84% x s^1.6, width 2.8 + 2.4 x s^1.1 units, so it grows out of the guide into a 5.2-unit head.
+- Tones are opaque mixes of the background and the ink, not alpha, so overlapping round ends never darken into beads. Mix them for each surface the loader sits on.
+- Per state, speed in units a second, spin in radians a second, trail as a share of the curve, guide strength:
+  Thinking 60, 0, 28%, 100%. Working 96, 0.9, 22%, 100%. Waiting 26, 0, 42%, 60%.
+  Speed, spin and guide follow a change at rate min(1, dt x 7) a frame (x 16 into Error, x 4 into Done), so the head never jumps.
+
+3. Changing state
+- Morph: resample both curves to the same 240 points by arc length and blend them point by point over 520ms, ease-out cubic. Any curve turns into any other this way; never swap one picture for another.
+- Done and Error: the loader stops and fades out over 240ms; from 140ms the mark is written stroke by stroke over 420ms, 4.8 units wide, in full ink. Tick: (17, 33) to (27, 43) to (47, 22). Cross: (21, 21) to (43, 43), then (43, 21) to (21, 43). Once written, the cross shakes sideways by 1.6 x sin(2π x 7t) x e^(-7t) units.
+- Leaving Done or Error, the mark fades over 160ms and the loader returns over 240ms.
+
+4. The twelve families
+In the 64-unit square, centre (32, 32). Shapes are given as Thinking / Working / Waiting.
+- Rose, r = 26 cos kθ: k 3 / 5 / 2 (3, 5 and 4 petals).
+- Lemniscate of Bernoulli, half-width 25.5: the figure eight / the same, turning / a circle of radius 23.
+- Spirograph, a hypotrochoid scaled to radius 26: (R, r, d) = (5, 3, 5) / (7, 4, 6) / (3, 1, 1.2): 5, 7 and 3 lobes.
+- Knot, x = s(sin t + 2 sin pt), y = s(cos t - 2 cos pt): p 2, s 8.6 (a trefoil) / p 3, s 8.4 (4 lobes) / a circle.
+- Superellipse, |x|^n + |y|^n = 1: n 4 at radius 22 (a rounded square) / n 2/3 at 26 (an astroid) / n 2 at 23 (a circle).
+- Ripple, r = 22 + a sin nθ: n 6, a 4 / n 9, a 4.5 / n 3, a 3.
+- Circle, radius 23: speed only.
+- Moon: only the lit part a terminator cuts from a sphere, over the faint ring of its limb (radius 24); the fill reaches the ring's outer edge. Thinking cycles the phases at 0.5 a second; Working at 0.95 while the light's direction turns at 2.4 rad/s; Waiting breathes between a crescent and a half (phase 0.27 ± 0.1 at 1.7 rad/s). Done and Error hold it; without spin the terminator settles upright.
+- Three bodies: three heads a third of a lap apart, trails 8%, on a figure eight 25.5 x 14 (the lemniscate of Gerono) / the eight turning at 1.3 rad/s / the Lagrange ring, a circle of radius 23. Without spin the eight eases back to flat.
+- Precession: a Kepler orbit (solve Kepler's equation, so the head is fast near the sun and slow far out), semi-major axis 24.5, centred, with a sun of radius 3 on its focus; trail 12%. Eccentricity 0.45 / 0.58 / 0.25; the orbit turns 0.42 / 1.6 / 0 radians a lap.
+- Lorenz: σ 10, β 8/3, ρ 28 (the butterfly) / 99.96 (a looping knot) / 160 (a single loop), easing between them; integrate live, step 0.0045, 230 steps a second at rate 1; start on the attractor at (-6, -8, 25) with 1000 steps run first; draw x against z, fitted to the frame from the last 1000 points; the guide is the last 260, the trail the last 44.
+- Harmonograph: two damped pendulums a hair out of tune, x = 14k(sin 2u + 0.8 sin(3u + 1.6)), y = 14k(sin 3.006u + 0.8 sin(2.003u + 3.1)), k = e^(-0.022t), u = t/2; the guide is the last 9 of t, the trail the last 2.6; it winds in, fades and starts again every 110.
+- The families on their own clock (Moon, Three bodies, Precession, Lorenz, Harmonograph) run at rate 1 / 1.8 / 0.45, and 0 in Done and Error.
+
+5. Suggestions for the agent's turn
+Apply these only where I agree; otherwise put the loader into the turn as it is.
+- One live status at the foot of the turn carries the only loader: the loader on the content's left edge, then what the agent is doing now ("Searching the code for …") and the seconds of this step, in tabular figures. While Thinking or Working, a soft brighter band crosses the label every 2.2s.
+- Each step, once over, is printed above the status as a plain line in the text column, with no icon: what it did and how long it took, the same figure the status showed; a failure in red; an edit with its lines added and removed (+2 −1) in muted green and red. Show the total only at the end ("Worked for 13s").
+- The printed line opens its own height over 300ms, pushing the status down, and the status follows any change of place smoothly (y += (target - y) x (1 - e^(-18 dt))), so nothing ever overlaps or jumps.
+- Tools that run side by side share the status ("Running 2 tools"); each step's time counts from when it began.
+- Waiting for approval: the status reads "Waiting for approval", and a card rises above the composer (16px, 320ms), the composer's width, with the plan or decision in plain words, not a code snippet: what is wrong, the steps, then Reject and Approve. It leaves over 220ms once answered.
+- While the agent works, Send becomes Stop and the field's placeholder becomes "Add to the queue".
+
+6. Colour, theme and accessibility
+- The ink alone, no colour per state, except the red of an error label. On dark, the light ink on the dark surface, with the tones mixed for that surface.
+- Size: the loader's square about 1.5 times the label's size (30px beside 20px text); its marks sit a little inside the square, so align the square to the text edge and nudge it 1px down to the middle of the lowercase letters.
+- Reduced motion: hold the shape still with the head at rest; change states without morphing; show the tick and cross without writing or shaking.
+- Screen readers: the status is role="status" with aria-live="polite" and reads the state's label; canvases are hidden.
+
+7. A temporary tuning panel
+- Only if I ask for it: a panel in development only, to tune the motion on my own UI. It shows the loader large and at its real size beside a label, a five-way state switch (Thinking, Working, Waiting, Done, Error), the family as a choice, Replay and Reset. One row per value, with a slider, the default marked and the value beside it; a change applies at once.
+- Rows and defaults:
+  Per state (Thinking / Working / Waiting): Speed 60 / 96 / 26 units a second (10-200), Spin 0 / 0.9 / 0 rad/s (0-3), Trail 28 / 22 / 42% of the curve (5-80), Guide 100 / 100 / 60% (20-100).
+  Line: Guide width 2.8 units (1-5), Guide tone 16% (5-40), Head width 5.2 units (2-8), Fade curve 1.6 (0.5-4), Width curve 1.1 (0.5-3).
+  Changes: Morph 520ms (100-1500), Fade out 240ms (50-800), Write 420ms (100-1200), Mark width 4.8 units (2-8), Shake 1.6 units (0-4).
+  The family's own parameter per state, where it has one: Rose petals k, Ripple waves n, Superellipse n, Lorenz ρ.
+- Once I have chosen, write the values into my code as named constants or tokens and remove the panel.
+
+8. How to build it, by platform
+These are suggestions; check them against my stack.
+- Web (as in the demo): one canvas per loader, all drawn from one animation-frame loop, at devicePixelRatio times any scale on the view, at least 2x; stop loaders that are off screen or settled.
+- iOS: a SwiftUI Canvas in a TimelineView. Android: Compose Canvas driven by withFrameNanos. Flutter: a CustomPainter with a Ticker. React Native: react-native-skia.
+
+9. Check
+- Step through every state and every change between them: each change is one continuous morph, the head never jumps, nothing is clipped at the edge.
+- Done and Error: the loader is gone before the mark is written; the cross shakes once.
+- If section 5 was taken, in a real turn: the status's figure matches the line printed after it, printed lines never overlap the status, the approval card names a plan, not code.
+- 60 fps with several loaders on a mid-range phone; dark mode, reduced motion and a screen reader checked.
+
+提示词原文：https://x.com/Kubai087/status/2132646228353851419
+
+提示词原文：https://vibedesign.tips/zh/031-agent-loaders/
+
+## 来源
+- 原帖: https://x.com/Kubai087/status/2132639274600222850
+- 作者: 枯白 Kubai (@Kubai087)
+- 发布: 2026-12-15
+- 读取方式: 已通过 FxTwitter 逐条读取原帖文本
+- 预览接口: https://api.fxtwitter.com/Kubai087/status/2132639274600222850
+- 收录时间: 2026-12-15
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。

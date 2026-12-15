@@ -2066,5 +2066,45 @@
       "duration": 55.233,
       "localVideoBytes": 4463391
     }
+  ],
+  "tips-030": [
+    {
+      "type": "video",
+      "url": "https://vibedesign.tips/_app/030-DlULnnMS.mp4",
+      "poster": "/assets/source-media/tips-030-1.jpg?v=3abdd9433322b5b2",
+      "posterSource": "https://vibedesign.tips/_app/030-B5oAzv40.jpg",
+      "sourceUrl": "https://vibedesign.tips/zh/030-streaming-text/",
+      "author": "@Kubai087",
+      "authorName": "枯白 Kubai",
+      "alt": "流式文字的五种入场效果",
+      "localVideo": "/assets/source-media/tips-030.mp4?v=69b25ca71699f2f2",
+      "localVideoSource": "https://vibedesign.tips/_app/030-DlULnnMS.mp4",
+      "width": 720,
+      "height": 626,
+      "localVideoWidth": 720,
+      "localVideoHeight": 626,
+      "duration": 44,
+      "localVideoBytes": 277549
+    }
+  ],
+  "2132639274600222850": [
+    {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2132520674795380736/vid/avc1/480x640/5-_UIqI-AScK7IW9.mp4?tag=29",
+      "poster": "/assets/source-media/2132639274600222850-1.jpg?v=a3678a67ecceca86",
+      "posterSource": "https://pbs.twimg.com/amplify_video_thumb/2132520674795380736/img/-x387xmn9WXAnU0l.jpg",
+      "sourceUrl": "https://x.com/Kubai087/status/2132639274600222850",
+      "author": "@Kubai087",
+      "authorName": "枯白 Kubai",
+      "alt": "用连续变化的曲线展示智能体的工作状态",
+      "localVideo": "/assets/source-media/2132520674795380736.mp4?v=f2c198ec2432d924",
+      "localVideoSource": "https://video.twimg.com/amplify_video/2132520674795380736/vid/avc1/480x640/5-_UIqI-AScK7IW9.mp4?tag=29",
+      "width": 2160,
+      "height": 2880,
+      "localVideoWidth": 480,
+      "localVideoHeight": 640,
+      "duration": 33.333333,
+      "localVideoBytes": 1264698
+    }
   ]
 }

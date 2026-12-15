@@ -55,6 +55,14 @@ export const sources = {
   generationMotion: post("2130567578720629174", "2026-12-09", "Gemini 图片生成过程中的动态反馈", {"retrievedAt": "2026-12-10", "originalCreator": "Inmersion", "originalCreatorUrl": "https://x.com/Inmerson/status/2130181329262150112"}),
   mobileDrawer: post("2130491696630861833", "2026-12-09", "移动端用抽屉呈现弹窗内容", {"retrievedAt": "2026-12-10"}),
   demoSound: post("2130926447623827784", "2026-12-10", "产品演示的配乐与交互音效", {retrievedAt:"2026-12-11"}),
+  s030: post("tips-030", "2026-12-14", "999 个小技巧 · 030：流式文字入场", {
+    episode: 30, retrievedAt: "2026-12-15",
+    url: "https://vibedesign.tips/zh/030-streaming-text/",
+    retrievalUrl: "https://vibedesign.tips/zh/030-streaming-text/index.md",
+    verification: "来源为枯白的 Vibe Design Tips 第 030 期",
+    note: "演示与提示词来自作者官网。词条说明由本站整理。"
+  }),
+  s031: post("2132639274600222850", "2026-12-15", "999 个小技巧 · 031：智能体状态动效", {episode: 31, retrievedAt: "2026-12-15"}),
   s029: post("2130102559582933352", "2026-12-08", "999 个小技巧 · 029：内容溢出处理", {"retrievedAt": "2026-12-08", "episode": 29}),
   launcherIcon: post("2129825786463133802", "2026-12-07", "App 启动图标设计的九个误区", {"retrievedAt": "2026-12-08"}),
   iconFamilies: post("2129895473175724541", "2026-12-07", "同一图标的多种风格", {"retrievedAt": "2026-12-08", "originalCreator": "Hugeicons", "originalCreatorUrl": "https://x.com/huge_icons/status/2129853412221288632"}),
@@ -133,6 +141,8 @@ export const series = [
   { number: "027", title: "元素入场动效", source: sources.s027, entries: ["entrance-motion"] },
   { number: "028", title: "消除布局偏移", source: sources.s028, entries: ["layout-shift"] },
   { number: "029", title: "内容溢出处理", source: sources.s029, entries: ["content-overflow"] },
+  { number: "030", title: "流式文字入场", source: sources.s030, entries: ["streaming-text"] },
+  { number: "031", title: "智能体状态动效", source: sources.s031, entries: ["agent-loaders"] },
 ];
 
 export const coverage = {

@@ -867,5 +867,25 @@ export const expandedEntries = [
     steps: ['先静音看一遍，记下哪些操作容易错过。有动画源码就读取时间线，只有录屏就逐帧标记。','给同类动作分配一致的短音效。例如面板展开用滑动声，复制成功用提示音。让声音对准画面发生变化的那一帧。','加入背景音乐后再听一遍，检查关键提示是否清楚。需要循环播放时，连看两遍检查首尾衔接。'],
     avoid: '为了迎合音乐节拍而挪动点击声，或给每次鼠标移动都加音效，盖住真正需要注意的结果。',
     related: ['motion-easing','continuity','bento-grid']
+  },
+  {
+    id: 'streaming-text', topic: 'motion', title: '流式文字入场', english: 'Streaming text reveal', category: 'technique', visual: 'type', source: 's030',
+    tags: ['AI 对话','逐词显示','文字动效','缓冲'],
+    summary: '把分批收到的文字先存起来，再按阅读节奏逐词或逐句显示。',
+    definition: '模型有时只返回几个字，有时一次发来一整段。把接收和显示分开，就能在网络短暂停顿时继续显示已有文字，也能避免大段内容突然挤进页面。',
+    when: '聊天回复忽快忽慢，或者生成长文时读者很容易跟丢位置。',
+    steps: ['将新文字放进缓冲区。积压变多时逐渐加速，生成结束后尽快显示余下内容。','日常对话可以逐词显示，摘要可以等一句完整再出现。代码要保留缩进和换行。','模拟网络停顿、突然收到长段落和用户中途停止，检查有没有漏字、重复或滚动跳跃。'],
+    avoid: '给每个字都加固定延时，让用户等动画播完才能读到已经生成的答案。',
+    related: ['entrance-motion','layout-shift','loading-states']
+  },
+  {
+    id: 'agent-loaders', topic: 'feedback', title: '智能体状态动效', english: 'Agent state animation', category: 'technique', visual: 'loading', source: 's031',
+    tags: ['AI Agent','加载动画','数学曲线','等待确认'],
+    summary: '让同一个图形随任务进度改变形状和速度，区分思考、执行和等待确认。',
+    definition: '枯白用玫瑰线表现智能体的状态。思考时是三瓣，调用工具时变成五瓣并加速旋转，等用户确认时变为四瓣、放慢速度。',
+    when: '任务包含多个阶段，用户需要知道系统仍在工作，还是轮到自己操作。',
+    steps: ['先给每种真实状态配上简短文字，等待确认时同时显示操作按钮。','为每种状态指定曲线形状和速度。沿两条曲线的弧长均匀取相同数量的点，让对应点连续移动。','测试快速切换和中途取消。开启减少动态效果时，保留静态图形和状态文字。'],
+    avoid: '只靠旋转速度提示用户需要确认，导致用户一直等待。',
+    related: ['loading-states','dot-grid-loading','motion-easing']
   }
 ];
