@@ -1,0 +1,52 @@
+{
+  "id": "motion-tuning",
+  "topic": "motion",
+  "title": "动效参数调试",
+  "english": "Motion tuning",
+  "category": "technique",
+  "visual": "type",
+  "source": {
+    "id": "2132379320241000497",
+    "author": "枯白 Kubai",
+    "handle": "@Kubai087",
+    "title": "用滑块调试文字入场动效",
+    "published": "2026-12-14",
+    "url": "https://x.com/Kubai087/status/2132379320241000497",
+    "retrievedAt": "2026-12-16",
+    "verification": "已通过 FxTwitter 逐条读取原帖文本",
+    "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2132379320241000497",
+    "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+    "originalCreator": "槑囿脑袋",
+    "originalCreatorUrl": "https://x.com/0x0717_/status/2132378248617324617"
+  },
+  "tags": [
+    "滑块",
+    "参数化",
+    "实时预览",
+    "调试面板"
+  ],
+  "summary": "把动效里的数字做成滑块，边调边看，找出哪里让动作显得迟钝。",
+  "definition": "以流式文字为例，下一批字出现得晚，和每个字花很久才变清晰，都会让人觉得慢。分别调整出字间隔和淡入时长，就能看出是哪一项拖慢了阅读。",
+  "when": "你能感觉到动画不自然，却说不清该改速度、距离还是缓动曲线。",
+  "steps": [
+    "选一段可以重复播放的内容，记下当前参数。",
+    "在开发环境里给每个参数加一个带单位的滑块。每次只改一项，用同一段内容重播。",
+    "对比原值和新值，再用长短不同的内容复测。把选定的数值写回组件配置。"
+  ],
+  "avoid": "同时改动好几个参数，最后连自己也无法复现最满意的那次预览。",
+  "related": [
+    "streaming-text",
+    "motion-easing",
+    "entrance-motion"
+  ],
+  "number": "66",
+  "contentType": "editorial-explanation",
+  "prompt": "当你不知道怎么优化一个效果时，就让 Agent 把它参数化，转为 GUI。如此你便可手动调节，或至少知道该从什么方面去描述。",
+  "promptAuthor": "@Kubai087",
+  "promptKind": "instructions",
+  "promptSourceUrls": [
+    "https://x.com/Kubai087/status/2132379320241000497"
+  ],
+  "episode": null,
+  "secondarySources": []
+}

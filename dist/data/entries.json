@@ -3,7 +3,7 @@
   "version": 1,
   "name": "Vibe Design",
   "language": "zh-CN",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "editorialPolicy": "解释由本站编写，提示词按条保留作者与出处。",
   "entries": [
     {
@@ -859,6 +859,20 @@
         "discoveryUrl": "https://teapawt.org/Kubai087?cursor=DAAHCgABHXX4BJo%5F%5FzsLAAIAAAATMjExNjE5ODM3MzA0MDc1OTEwNwgAAwAAAAIAAA",
         "episode": 5
       },
+      "secondarySources": [
+        {
+          "id": "2132694892182962198",
+          "author": "枯白 Kubai",
+          "handle": "@Kubai087",
+          "title": "Vercel大会预告中的箱子碰撞效果",
+          "published": "2026-12-15",
+          "url": "https://x.com/Kubai087/status/2132694892182962198",
+          "retrievedAt": "2026-12-16",
+          "verification": "已通过 FxTwitter 逐条读取原帖文本",
+          "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2132694892182962198",
+          "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。"
+        }
+      ],
       "tags": [
         "拖拽",
         "动效",
@@ -885,8 +899,7 @@
       "promptSourceUrls": [
         "https://x.com/Kubai087/status/2115823717024735708"
       ],
-      "episode": "005",
-      "secondarySources": []
+      "episode": "005"
     },
     {
       "id": "book-reveal",
@@ -2076,6 +2089,20 @@
           "verification": "已通过 FxTwitter 逐条读取原帖文本",
           "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2130195734901473347",
           "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。"
+        },
+        {
+          "id": "2130853290695082329",
+          "author": "枯白 Kubai",
+          "handle": "@Kubai087",
+          "title": "侧边栏图标改版前后对比",
+          "published": "2026-12-10",
+          "url": "https://x.com/Kubai087/status/2130853290695082329",
+          "retrievedAt": "2026-12-16",
+          "verification": "已通过 FxTwitter 逐条读取原帖文本",
+          "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2130853290695082329",
+          "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+          "originalCreator": "Yasir",
+          "originalCreatorUrl": "https://x.com/yasirahmadnoori/status/2130687975319015712"
         }
       ],
       "tags": [
@@ -2739,6 +2766,20 @@
           "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2130102559582933352",
           "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
           "episode": 29
+        },
+        {
+          "id": "2131935123679613357",
+          "author": "枯白 Kubai",
+          "handle": "@Kubai087",
+          "title": "横向移动时让工具提示跟随目标",
+          "published": "2026-12-13",
+          "url": "https://x.com/Kubai087/status/2131935123679613357",
+          "retrievedAt": "2026-12-16",
+          "verification": "已通过 FxTwitter 逐条读取原帖文本",
+          "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2131935123679613357",
+          "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+          "originalCreator": "Andreas ᝰ",
+          "originalCreatorUrl": "https://x.com/andreaskruszaki/status/2131340466368983234"
         }
       ],
       "tags": [
@@ -3014,6 +3055,22 @@
         "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
         "episode": 28
       },
+      "secondarySources": [
+        {
+          "id": "2131985783229939940",
+          "author": "枯白 Kubai",
+          "handle": "@Kubai087",
+          "title": "进度变化时保持操作区稳定",
+          "published": "2026-12-13",
+          "url": "https://x.com/Kubai087/status/2131985783229939940",
+          "retrievedAt": "2026-12-16",
+          "verification": "已通过 FxTwitter 逐条读取原帖文本",
+          "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2131985783229939940",
+          "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+          "originalCreator": "stefan",
+          "originalCreatorUrl": "https://x.com/stefanmatar/status/2131847505117958478"
+        }
+      ],
       "tags": [
         "布局稳定性",
         "加载",
@@ -3043,8 +3100,7 @@
         "https://x.com/Kubai087/status/2128294096821481956",
         "https://vibedesign.tips/zh/028-layout-shift/"
       ],
-      "episode": "028",
-      "secondarySources": []
+      "episode": "028"
     },
     {
       "id": "semantic-truncation",
@@ -3404,6 +3460,18 @@
           "verification": "已通过 FxTwitter 逐条读取原帖文本",
           "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2130541169348403295",
           "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。"
+        },
+        {
+          "id": "2132474139722326490",
+          "author": "枯白 Kubai",
+          "handle": "@Kubai087",
+          "title": "Rockshot应用图标的不同构思",
+          "published": "2026-12-14",
+          "url": "https://x.com/Kubai087/status/2132474139722326490",
+          "retrievedAt": "2026-12-16",
+          "verification": "已通过 FxTwitter 逐条读取原帖文本",
+          "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2132474139722326490",
+          "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。"
         }
       ],
       "tags": [
@@ -3689,6 +3757,20 @@
         "originalCreatorUrl": "https://x.com/83dwn/status/2130489736171032843",
         "promptAuthor": "@83dwn"
       },
+      "secondarySources": [
+        {
+          "id": "2132012770208235632",
+          "author": "枯白 Kubai",
+          "handle": "@Kubai087",
+          "title": "乐高多人拼装的分步引导",
+          "published": "2026-12-13",
+          "url": "https://x.com/Kubai087/status/2132012770208235632",
+          "retrievedAt": "2026-12-16",
+          "verification": "已通过 FxTwitter 逐条读取原帖文本",
+          "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2132012770208235632",
+          "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。"
+        }
+      ],
       "tags": [
         "新手引导",
         "产品价值",
@@ -3717,8 +3799,7 @@
       "promptSourceUrls": [
         "https://x.com/83dwn/status/2130489736171032843"
       ],
-      "episode": null,
-      "secondarySources": []
+      "episode": null
     },
     {
       "id": "global-search",
@@ -3829,16 +3910,16 @@
       "category": "technique",
       "visual": "type",
       "source": {
-        "id": "tips-030",
+        "id": "2132276886772269225",
         "author": "枯白 Kubai",
         "handle": "@Kubai087",
         "title": "999 个小技巧 · 030：流式文字入场",
         "published": "2026-12-14",
-        "url": "https://vibedesign.tips/zh/030-streaming-text/",
-        "retrievedAt": "2026-12-15",
-        "verification": "来源为枯白的 Vibe Design Tips 第 030 期",
-        "retrievalUrl": "https://vibedesign.tips/zh/030-streaming-text/index.md",
-        "note": "演示与提示词来自作者官网。词条说明由本站整理。",
+        "url": "https://x.com/Kubai087/status/2132276886772269225",
+        "retrievedAt": "2026-12-16",
+        "verification": "已通过 FxTwitter 逐条读取原帖文本",
+        "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2132276886772269225",
+        "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
         "episode": 30
       },
       "tags": [
@@ -3867,6 +3948,7 @@
       "promptAuthor": "@Kubai087",
       "promptKind": "original",
       "promptSourceUrls": [
+        "https://x.com/Kubai087/status/2132282410532548915",
         "https://vibedesign.tips/zh/030-streaming-text/"
       ],
       "episode": "030",
@@ -3922,6 +4004,110 @@
         "https://vibedesign.tips/zh/031-agent-loaders/"
       ],
       "episode": "031",
+      "secondarySources": []
+    },
+    {
+      "id": "motion-tuning",
+      "topic": "motion",
+      "title": "动效参数调试",
+      "english": "Motion tuning",
+      "category": "technique",
+      "visual": "type",
+      "source": {
+        "id": "2132379320241000497",
+        "author": "枯白 Kubai",
+        "handle": "@Kubai087",
+        "title": "用滑块调试文字入场动效",
+        "published": "2026-12-14",
+        "url": "https://x.com/Kubai087/status/2132379320241000497",
+        "retrievedAt": "2026-12-16",
+        "verification": "已通过 FxTwitter 逐条读取原帖文本",
+        "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2132379320241000497",
+        "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+        "originalCreator": "槑囿脑袋",
+        "originalCreatorUrl": "https://x.com/0x0717_/status/2132378248617324617"
+      },
+      "tags": [
+        "滑块",
+        "参数化",
+        "实时预览",
+        "调试面板"
+      ],
+      "summary": "把动效里的数字做成滑块，边调边看，找出哪里让动作显得迟钝。",
+      "definition": "以流式文字为例，下一批字出现得晚，和每个字花很久才变清晰，都会让人觉得慢。分别调整出字间隔和淡入时长，就能看出是哪一项拖慢了阅读。",
+      "when": "你能感觉到动画不自然，却说不清该改速度、距离还是缓动曲线。",
+      "steps": [
+        "选一段可以重复播放的内容，记下当前参数。",
+        "在开发环境里给每个参数加一个带单位的滑块。每次只改一项，用同一段内容重播。",
+        "对比原值和新值，再用长短不同的内容复测。把选定的数值写回组件配置。"
+      ],
+      "avoid": "同时改动好几个参数，最后连自己也无法复现最满意的那次预览。",
+      "related": [
+        "streaming-text",
+        "motion-easing",
+        "entrance-motion"
+      ],
+      "number": "66",
+      "contentType": "editorial-explanation",
+      "prompt": "当你不知道怎么优化一个效果时，就让 Agent 把它参数化，转为 GUI。如此你便可手动调节，或至少知道该从什么方面去描述。",
+      "promptAuthor": "@Kubai087",
+      "promptKind": "instructions",
+      "promptSourceUrls": [
+        "https://x.com/Kubai087/status/2132379320241000497"
+      ],
+      "episode": null,
+      "secondarySources": []
+    },
+    {
+      "id": "touch-gestures",
+      "topic": "components",
+      "title": "触控手势与反馈",
+      "english": "Touch gestures and feedback",
+      "category": "term",
+      "visual": "drag",
+      "source": {
+        "id": "2132722309480038857",
+        "author": "枯白 Kubai",
+        "handle": "@Kubai087",
+        "title": "六种交互手势演示",
+        "published": "2026-12-15",
+        "url": "https://x.com/Kubai087/status/2132722309480038857",
+        "retrievedAt": "2026-12-16",
+        "verification": "已通过 FxTwitter 逐条读取原帖文本",
+        "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2132722309480038857",
+        "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+        "originalCreator": "@gabriell_lab",
+        "originalCreatorUrl": "https://x.com/gabriell_lab"
+      },
+      "tags": [
+        "侧滑操作",
+        "下拉刷新",
+        "长按",
+        "双指缩放",
+        "边界回弹",
+        "滑动关闭"
+      ],
+      "summary": "同样是滑动手指，在列表行上可以露出操作，在照片预览里可以关闭大图。",
+      "definition": "演示里的六种交互可以按目标区分。侧滑操作（Swipe Actions）和长按（Long Press）用来调出选项。下拉刷新（Pull to Refresh）请求新内容。双指缩放（Pinch to Zoom）改变查看比例，滑动关闭（Swipe to Dismiss）退出预览。边界回弹（Rubber Banding）则是滚动到尽头后继续拖动时的阻力反馈。",
+      "when": "给移动端列表或图片预览加手势，需要说清楚手指移动时和松手后各发生什么。",
+      "steps": [
+        "先指定手势在哪个区域生效。例如只有列表到顶后继续下拉，才进入刷新准备状态。",
+        "说明拖动时的反馈和松手条件。拉过阈值再松手才刷新，否则让列表回到原位。",
+        "测试斜向滑动和中途取消。给隐藏操作保留可点击的菜单入口。"
+      ],
+      "avoid": "把回弹当成刷新成功的信号，或让轻微的横向偏移打断上下滚动。",
+      "prompt": "检查移动端列表的侧滑操作与下拉刷新。说明触发区域、方向判断、松手阈值和取消方式，并为无法使用手势的人保留按钮入口。",
+      "related": [
+        "drag-feedback",
+        "bottom-sheet",
+        "onboarding-flow"
+      ],
+      "number": "67",
+      "contentType": "editorial-explanation",
+      "promptAuthor": "vibe-design",
+      "promptKind": "editorial",
+      "promptSourceUrls": [],
+      "episode": null,
       "secondarySources": []
     }
   ]

@@ -20,6 +20,20 @@
     "originalCreatorUrl": "https://x.com/83dwn/status/2130489736171032843",
     "promptAuthor": "@83dwn"
   },
+  "secondarySources": [
+    {
+      "id": "2132012770208235632",
+      "author": "枯白 Kubai",
+      "handle": "@Kubai087",
+      "title": "乐高多人拼装的分步引导",
+      "published": "2026-12-13",
+      "url": "https://x.com/Kubai087/status/2132012770208235632",
+      "retrievedAt": "2026-12-16",
+      "verification": "已通过 FxTwitter 逐条读取原帖文本",
+      "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2132012770208235632",
+      "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。"
+    }
+  ],
   "tags": [
     "新手引导",
     "产品价值",
@@ -48,6 +62,5 @@
   "promptSourceUrls": [
     "https://x.com/83dwn/status/2130489736171032843"
   ],
-  "episode": null,
-  "secondarySources": []
+  "episode": null
 }

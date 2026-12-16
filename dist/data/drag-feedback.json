@@ -20,6 +20,20 @@
     "discoveryUrl": "https://teapawt.org/Kubai087?cursor=DAAHCgABHXX4BJo%5F%5FzsLAAIAAAATMjExNjE5ODM3MzA0MDc1OTEwNwgAAwAAAAIAAA",
     "episode": 5
   },
+  "secondarySources": [
+    {
+      "id": "2132694892182962198",
+      "author": "枯白 Kubai",
+      "handle": "@Kubai087",
+      "title": "Vercel大会预告中的箱子碰撞效果",
+      "published": "2026-12-15",
+      "url": "https://x.com/Kubai087/status/2132694892182962198",
+      "retrievedAt": "2026-12-16",
+      "verification": "已通过 FxTwitter 逐条读取原帖文本",
+      "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2132694892182962198",
+      "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。"
+    }
+  ],
   "tags": [
     "拖拽",
     "动效",
@@ -46,6 +60,5 @@
   "promptSourceUrls": [
     "https://x.com/Kubai087/status/2115823717024735708"
   ],
-  "episode": "005",
-  "secondarySources": []
+  "episode": "005"
 }

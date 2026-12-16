@@ -1,6 +1,6 @@
 # Vibe Design
 
-> 给用户与 AI 的静态设计知识库。65 条笔记，选题来自 94 篇公开帖子。
+> 给用户与 AI 的静态设计知识库。67 条笔记，选题来自 102 篇公开帖子。
 
 ## 阅读约定
 - 正文是本站解释，非原帖逐字摘录。
@@ -82,3 +82,5 @@
 - [演示视频配乐与交互音效 / UI demo sound design](https://vibe-design.carefulgardenia8.chatgpt.site/entries/demo-soundtrack/index.md): 让点击、展开和完成提示各有声音，观众就能听出一次操作从哪里开始、何时生效。
 - [流式文字入场 / Streaming text reveal](https://vibe-design.carefulgardenia8.chatgpt.site/entries/streaming-text/index.md): 把分批收到的文字先存起来，再按阅读节奏逐词或逐句显示。
 - [智能体状态动效 / Agent state animation](https://vibe-design.carefulgardenia8.chatgpt.site/entries/agent-loaders/index.md): 让同一个图形随任务进度改变形状和速度，区分思考、执行和等待确认。
+- [动效参数调试 / Motion tuning](https://vibe-design.carefulgardenia8.chatgpt.site/entries/motion-tuning/index.md): 把动效里的数字做成滑块，边调边看，找出哪里让动作显得迟钝。
+- [触控手势与反馈 / Touch gestures and feedback](https://vibe-design.carefulgardenia8.chatgpt.site/entries/touch-gestures/index.md): 同样是滑动手指，在列表行上可以露出操作，在照片预览里可以关闭大图。

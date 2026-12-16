@@ -2067,26 +2067,6 @@
       "localVideoBytes": 4463391
     }
   ],
-  "tips-030": [
-    {
-      "type": "video",
-      "url": "https://vibedesign.tips/_app/030-DlULnnMS.mp4",
-      "poster": "/assets/source-media/tips-030-1.jpg?v=3abdd9433322b5b2",
-      "posterSource": "https://vibedesign.tips/_app/030-B5oAzv40.jpg",
-      "sourceUrl": "https://vibedesign.tips/zh/030-streaming-text/",
-      "author": "@Kubai087",
-      "authorName": "枯白 Kubai",
-      "alt": "流式文字的五种入场效果",
-      "localVideo": "/assets/source-media/tips-030.mp4?v=69b25ca71699f2f2",
-      "localVideoSource": "https://vibedesign.tips/_app/030-DlULnnMS.mp4",
-      "width": 720,
-      "height": 626,
-      "localVideoWidth": 720,
-      "localVideoHeight": 626,
-      "duration": 44,
-      "localVideoBytes": 277549
-    }
-  ],
   "2132639274600222850": [
     {
       "type": "video",
@@ -2105,6 +2085,214 @@
       "localVideoHeight": 640,
       "duration": 33.333333,
       "localVideoBytes": 1264698
+    }
+  ],
+  "2131935123679613357": [
+    {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2129513366653669376/vid/avc1/640x360/o7Fbf1F0pG-YyLYw.mp4?tag=29",
+      "poster": "/assets/source-media/2131340466368983234-1.jpg?v=d28ef855f03707fe",
+      "posterSource": "https://pbs.twimg.com/amplify_video_thumb/2129513366653669376/img/6Wy9hVJZLEHZZ9fM.jpg",
+      "sourceUrl": "https://x.com/andreaskruszaki/status/2131340466368983234",
+      "author": "@andreaskruszaki",
+      "authorName": "Andreas ᝰ",
+      "width": 3840,
+      "height": 2160,
+      "alt": "横向移动时让工具提示跟随目标",
+      "localVideo": "/assets/source-media/2129513366653669376.mp4?v=0e47142c9c980f1a",
+      "localVideoSource": "https://video.twimg.com/amplify_video/2129513366653669376/vid/avc1/640x360/o7Fbf1F0pG-YyLYw.mp4?tag=29",
+      "localVideoWidth": 640,
+      "localVideoHeight": 360,
+      "duration": 8,
+      "localVideoBytes": 70879
+    }
+  ],
+  "2132379320241000497": [
+    {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2132377155934027776/vid/avc1/514x360/LdBGZObnJg2Sooe2.mp4?tag=14",
+      "poster": "/assets/source-media/2132378248617324617-1.jpg?v=68e37f191160c29a",
+      "posterSource": "https://pbs.twimg.com/amplify_video_thumb/2132377155934027776/img/tdYraHRs295POr0x.jpg",
+      "sourceUrl": "https://x.com/0x0717_/status/2132378248617324617",
+      "author": "@0x0717_",
+      "authorName": "槑囿脑袋",
+      "width": 1280,
+      "height": 896,
+      "alt": "用滑块调试文字入场动效",
+      "localVideo": "/assets/source-media/2132377155934027776.mp4?v=851e834c9fd88f9b",
+      "localVideoSource": "https://video.twimg.com/amplify_video/2132377155934027776/vid/avc1/514x360/LdBGZObnJg2Sooe2.mp4?tag=14",
+      "localVideoWidth": 514,
+      "localVideoHeight": 360,
+      "duration": 11,
+      "localVideoBytes": 82830
+    }
+  ],
+  "2132722309480038857": [
+    {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2132466914014203904/vid/avc1/480x360/ChWNqO01-7dVxZTR.mp4?tag=29",
+      "poster": "/assets/source-media/2132722309480038857-1.jpg?v=6660a5c2bfba98c9",
+      "posterSource": "https://pbs.twimg.com/amplify_video_thumb/2132466914014203904/img/pqsI2ptJLDjgzyOT.jpg",
+      "sourceUrl": "https://x.com/Kubai087/status/2132722309480038857",
+      "author": "@gabriell_lab",
+      "authorName": "@gabriell_lab",
+      "width": 2400,
+      "height": 1800,
+      "alt": "六种交互手势演示",
+      "localVideo": "/assets/source-media/2132466914014203904.mp4?v=e016c3fdd837b0c3",
+      "localVideoSource": "https://video.twimg.com/amplify_video/2132466914014203904/vid/avc1/480x360/ChWNqO01-7dVxZTR.mp4?tag=29",
+      "localVideoWidth": 480,
+      "localVideoHeight": 360,
+      "duration": 6,
+      "localVideoBytes": 110728
+    }
+  ],
+  "2132012770208235632": [
+    {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2132012713912233984/vid/avc1/640x360/Li9W11zoqlcrug9L.mp4?tag=29",
+      "poster": "/assets/source-media/2132012770208235632-1.jpg?v=b725680d6dcb06ab",
+      "posterSource": "https://pbs.twimg.com/amplify_video_thumb/2132012713912233984/img/KDFWObhWWJO8Y7vV.jpg",
+      "sourceUrl": "https://x.com/Kubai087/status/2132012770208235632",
+      "author": "@Kubai087",
+      "authorName": "枯白 Kubai",
+      "width": 1920,
+      "height": 1080,
+      "alt": "乐高多人拼装的分步引导",
+      "localVideo": "/assets/source-media/2132012713912233984.mp4?v=476ed86c6554dc2f",
+      "localVideoSource": "https://video.twimg.com/amplify_video/2132012713912233984/vid/avc1/640x360/Li9W11zoqlcrug9L.mp4?tag=29",
+      "localVideoWidth": 640,
+      "localVideoHeight": 360,
+      "duration": 26.345,
+      "localVideoBytes": 985839
+    },
+    {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZZtu_SaAAAHmvs.jpg?name=orig",
+      "poster": "/assets/source-media/2132012770208235632-2.jpg?v=189e0e6814d42d0c",
+      "posterSource": "https://pbs.twimg.com/media/HZZtu_SaAAAHmvs.jpg?name=orig",
+      "sourceUrl": "https://x.com/Kubai087/status/2132012770208235632",
+      "author": "@Kubai087",
+      "authorName": "枯白 Kubai",
+      "width": 3024,
+      "height": 4032,
+      "alt": "乐高多人拼装的分步引导"
+    }
+  ],
+  "2132474139722326490": [
+    {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZgRMzrbMAAjXgX.jpg?name=orig",
+      "poster": "/assets/source-media/2132474139722326490-1.jpg?v=060c733353a745c9",
+      "posterSource": "https://pbs.twimg.com/media/HZgRMzrbMAAjXgX.jpg?name=orig",
+      "sourceUrl": "https://x.com/Kubai087/status/2132474139722326490",
+      "author": "@Kubai087",
+      "authorName": "枯白 Kubai",
+      "width": 3640,
+      "height": 4096,
+      "alt": "Rockshot应用图标的不同构思"
+    },
+    {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZgRNrqbwAAE31M.jpg?name=orig",
+      "poster": "/assets/source-media/2132474139722326490-2.jpg?v=dc3cad75a46d42c9",
+      "posterSource": "https://pbs.twimg.com/media/HZgRNrqbwAAE31M.jpg?name=orig",
+      "sourceUrl": "https://x.com/Kubai087/status/2132474139722326490",
+      "author": "@Kubai087",
+      "authorName": "枯白 Kubai",
+      "width": 3640,
+      "height": 4096,
+      "alt": "Rockshot应用图标的不同构思"
+    },
+    {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZgROqEaAAEEfoE.jpg?name=orig",
+      "poster": "/assets/source-media/2132474139722326490-3.jpg?v=c5a0051612b20094",
+      "posterSource": "https://pbs.twimg.com/media/HZgROqEaAAEEfoE.jpg?name=orig",
+      "sourceUrl": "https://x.com/Kubai087/status/2132474139722326490",
+      "author": "@Kubai087",
+      "authorName": "枯白 Kubai",
+      "width": 3640,
+      "height": 4096,
+      "alt": "Rockshot应用图标的不同构思"
+    },
+    {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZgRPa1bcAEc9c5.jpg?name=orig",
+      "poster": "/assets/source-media/2132474139722326490-4.jpg?v=e32f8c5ae434b403",
+      "posterSource": "https://pbs.twimg.com/media/HZgRPa1bcAEc9c5.jpg?name=orig",
+      "sourceUrl": "https://x.com/Kubai087/status/2132474139722326490",
+      "author": "@Kubai087",
+      "authorName": "枯白 Kubai",
+      "width": 3640,
+      "height": 4096,
+      "alt": "Rockshot应用图标的不同构思"
+    }
+  ],
+  "2130853290695082329": [
+    {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZG5acYWkAAljUT.jpg?name=orig",
+      "poster": "/assets/source-media/2130687975319015712-1.jpg?v=4c0bcec0aff07f3b",
+      "posterSource": "https://pbs.twimg.com/media/HZG5acYWkAAljUT.jpg?name=orig",
+      "sourceUrl": "https://x.com/yasirahmadnoori/status/2130687975319015712",
+      "author": "@yasirahmadnoori",
+      "authorName": "Yasir",
+      "width": 2241,
+      "height": 4096,
+      "alt": "侧边栏图标改版前后对比"
+    },
+    {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZG5aZbW0AAMUOC.jpg?name=orig",
+      "poster": "/assets/source-media/2130687975319015712-2.jpg?v=b0dff5d6fc8d551d",
+      "posterSource": "https://pbs.twimg.com/media/HZG5aZbW0AAMUOC.jpg?name=orig",
+      "sourceUrl": "https://x.com/yasirahmadnoori/status/2130687975319015712",
+      "author": "@yasirahmadnoori",
+      "authorName": "Yasir",
+      "width": 2241,
+      "height": 4096,
+      "alt": "侧边栏图标改版前后对比"
+    }
+  ],
+  "2132694892182962198": [
+    {
+      "type": "video",
+      "url": "https://video.twimg.com/ext_tw_video/2132600076316925952/pu/vid/avc1/540x540/YjcZKsE75qyLCBic.mp4?tag=12",
+      "poster": "/assets/source-media/2132694892182962198-1.jpg?v=e9aa342a72ca176c",
+      "posterSource": "https://pbs.twimg.com/ext_tw_video_thumb/2132600076316925952/pu/img/JCGazwa2RB8wVbaW.jpg",
+      "sourceUrl": "https://x.com/Kubai087/status/2132694892182962198",
+      "author": "@Kubai087",
+      "authorName": "枯白 Kubai",
+      "width": 1200,
+      "height": 1200,
+      "alt": "Vercel大会预告中的箱子碰撞效果",
+      "localVideo": "/assets/source-media/2132600076316925952.mp4?v=63442215f694f710",
+      "localVideoSource": "https://video.twimg.com/ext_tw_video/2132600076316925952/pu/vid/avc1/540x540/YjcZKsE75qyLCBic.mp4?tag=12",
+      "localVideoWidth": 540,
+      "localVideoHeight": 540,
+      "duration": 5.983,
+      "localVideoBytes": 206241
+    }
+  ],
+  "2132276886772269225": [
+    {
+      "type": "video",
+      "url": "https://vibedesign.tips/_app/030-DlULnnMS.mp4",
+      "poster": "/assets/source-media/tips-030-1.jpg?v=3abdd9433322b5b2",
+      "posterSource": "https://vibedesign.tips/_app/030-B5oAzv40.jpg",
+      "sourceUrl": "https://vibedesign.tips/zh/030-streaming-text/",
+      "author": "@Kubai087",
+      "authorName": "枯白 Kubai",
+      "alt": "流式文字的五种入场效果",
+      "localVideo": "/assets/source-media/tips-030.mp4?v=69b25ca71699f2f2",
+      "localVideoSource": "https://vibedesign.tips/_app/030-DlULnnMS.mp4",
+      "width": 720,
+      "height": 626,
+      "localVideoWidth": 720,
+      "localVideoHeight": 626,
+      "duration": 44,
+      "localVideoBytes": 277549
     }
   ]
 }

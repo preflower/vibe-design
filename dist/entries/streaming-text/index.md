@@ -98,15 +98,17 @@ These are suggestions; check them against my stack.
 - Once settled, no line moves or rewraps, and nothing shown earlier animates again on a re-render.
 - 60 fps on a mid-range phone with a long answer; reduced motion and a screen reader checked.
 
+提示词原文：https://x.com/Kubai087/status/2132282410532548915
+
 提示词原文：https://vibedesign.tips/zh/030-streaming-text/
 
 ## 来源
-- 原帖: https://vibedesign.tips/zh/030-streaming-text/
+- 原帖: https://x.com/Kubai087/status/2132276886772269225
 - 作者: 枯白 Kubai (@Kubai087)
 - 发布: 2026-12-14
-- 读取方式: 来源为枯白的 Vibe Design Tips 第 030 期
-- 预览接口: https://vibedesign.tips/zh/030-streaming-text/index.md
-- 收录时间: 2026-12-15
-- 演示与提示词来自作者官网。词条说明由本站整理。
+- 读取方式: 已通过 FxTwitter 逐条读取原帖文本
+- 预览接口: https://api.fxtwitter.com/Kubai087/status/2132276886772269225
+- 收录时间: 2026-12-16
+- 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。

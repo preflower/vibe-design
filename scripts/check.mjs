@@ -34,12 +34,7 @@ assert.deepEqual(dataset.entries,entries,'Machine data differs from source');
 for(const entry of entries){
  assert.ok(entry.category !== 'all' && Object.hasOwn(categories,entry.category), `Invalid category: ${entry.id}`);
  assert.ok(entry.topic !== 'all' && Object.hasOwn(topics,entry.topic), `Missing or invalid topic: ${entry.id}`);
- if(entry.source.id === 'tips-030'){
-  assert.equal(entry.episode, '030');
-  assert.equal(entry.source.url, 'https://vibedesign.tips/zh/030-streaming-text/');
- } else {
-  assert.match(entry.source.url,/^https:\/\/x\.com\/Kubai087\/status\/\d+$/);
- }
+ assert.match(entry.source.url,/^https:\/\/x\.com\/Kubai087\/status\/\d+$/);
  assert.ok(entry.prompt.trim());
  if(entry.promptKind==='editorial')assert.equal(entry.promptAuthor,'vibe-design');
  else {

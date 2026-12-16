@@ -495,7 +495,7 @@ export const expandedEntries = [
     "category": "guideline",
     "visual": "semantic",
     "source": "icons",
-    "secondarySources": ["duotoneIcons", "folderMorph", "motionIcons", "iconFamilies", "salonIcons"],
+    "secondarySources": ["duotoneIcons", "folderMorph", "motionIcons", "iconFamilies", "salonIcons", "sidebarDemo"],
     "tags": [
       "图标",
       "开关",
@@ -674,7 +674,7 @@ export const expandedEntries = [
     related: ['holographic','message-bubbles']
   },
   {
-    id: 'hover-timing', topic: 'components', title: '悬停延时', english: 'Hover timing', category: 'technique', visual: 'cascade', source: 's025', secondarySources: ['s029'],
+    id: 'hover-timing', topic: 'components', title: '悬停延时', english: 'Hover timing', category: 'technique', visual: 'cascade', source: 's025', secondarySources: ['s029','tooltipDemo'],
     tags: ['工具提示','悬停','延迟','浮层','工具栏'],
     summary: '光标路过时稍等，用户开始逐个查看时立即切换，移向浮层时给手留一点余地。',
     definition: '一排工具按钮若碰到就弹出提示，光标横穿时会闪过一串标签。但用户已经停下来读了第一个提示，移向相邻按钮时，再等一次就显得迟钝。可以让同组提示共享这个浏览状态。',
@@ -724,7 +724,7 @@ export const expandedEntries = [
     related: ['visual-reference-rating','blurred-color-gradient']
   },
   {
-    id: 'layout-shift', topic: 'layout', title: '布局偏移', english: 'Layout shift', category: 'guideline', visual: 'alignment', source: 's028',
+    id: 'layout-shift', topic: 'layout', title: '布局偏移', english: 'Layout shift', category: 'guideline', visual: 'alignment', source: 's028', secondarySources: ['fixedActions'],
     tags: ['布局稳定性','加载','数字','表单'],
     summary: '图片加载、按钮提交或表单报错时，让用户正在读的内容和准备点击的控件留在原位。',
     definition: '布局偏移指已经显示的元素意外换了位置。例如商品图载入时撑高卡片，原本在指尖下的购买按钮就会向下跳。',
@@ -785,7 +785,7 @@ export const expandedEntries = [
     related: ['semantic-truncation','hover-timing','layout-shift']
   },
   {
-    id: 'app-icon-design', topic: 'visual', title: '应用启动图标', english: 'App launcher icon', category: 'technique', visual: 'optical', source: 'launcherIcon', secondarySources: ['brandIcons','soundscapesIcon','anorha','cromma'],
+    id: 'app-icon-design', topic: 'visual', title: '应用启动图标', english: 'App launcher icon', category: 'technique', visual: 'optical', source: 'launcherIcon', secondarySources: ['brandIcons','soundscapesIcon','anorha','cromma','rockshot'],
     tags: ['App 图标','品牌识别','构图','深色模式','Icon Composer'],
     summary: '把图标放回手机主屏，检查用户能否从一排应用中认出它。',
     definition: '启动图标是用户打开应用时寻找的视觉标记。它可以沿用品牌符号，也可以用角色或物件表达产品特点。画面里有多个元素时，要让其中一个先被看见。',
@@ -838,7 +838,7 @@ export const expandedEntries = [
     related: ['mobile-web-adaptation','overlay-choice','overlay-positioning']
   },
   {
-    id: 'onboarding-flow', topic: 'components', title: '首次使用引导', english: 'User onboarding flow', category: 'technique', visual: 'wiki', source: 'onboardingFlow',
+    id: 'onboarding-flow', topic: 'components', title: '首次使用引导', english: 'User onboarding flow', category: 'technique', visual: 'wiki', source: 'onboardingFlow', secondarySources: ['legoFlow'],
     tags: ['新手引导','产品价值','首次体验','Onboarding'],
     summary: '从用户想解决的问题开场，尽早让他们看到产品能做到什么。',
     definition: '首次使用引导帮助新用户决定下一步。diff.w 的案例先提出问题，再解释解决方法、展示核心功能，最后介绍付费选项。',
@@ -887,5 +887,26 @@ export const expandedEntries = [
     steps: ['先给每种真实状态配上简短文字，等待确认时同时显示操作按钮。','为每种状态指定曲线形状和速度。沿两条曲线的弧长均匀取相同数量的点，让对应点连续移动。','测试快速切换和中途取消。开启减少动态效果时，保留静态图形和状态文字。'],
     avoid: '只靠旋转速度提示用户需要确认，导致用户一直等待。',
     related: ['loading-states','dot-grid-loading','motion-easing']
+  },
+  {
+    id: 'motion-tuning', topic: 'motion', title: '动效参数调试', english: 'Motion tuning', category: 'technique', visual: 'type', source: 'motionTuning',
+    tags: ['滑块','参数化','实时预览','调试面板'],
+    summary: '把动效里的数字做成滑块，边调边看，找出哪里让动作显得迟钝。',
+    definition: '以流式文字为例，下一批字出现得晚，和每个字花很久才变清晰，都会让人觉得慢。分别调整出字间隔和淡入时长，就能看出是哪一项拖慢了阅读。',
+    when: '你能感觉到动画不自然，却说不清该改速度、距离还是缓动曲线。',
+    steps: ['选一段可以重复播放的内容，记下当前参数。','在开发环境里给每个参数加一个带单位的滑块。每次只改一项，用同一段内容重播。','对比原值和新值，再用长短不同的内容复测。把选定的数值写回组件配置。'],
+    avoid: '同时改动好几个参数，最后连自己也无法复现最满意的那次预览。',
+    related: ['streaming-text','motion-easing','entrance-motion']
+  },
+  {
+    id: 'touch-gestures', topic: 'components', title: '触控手势与反馈', english: 'Touch gestures and feedback', category: 'term', visual: 'drag', source: 'gestureNames',
+    tags: ['侧滑操作','下拉刷新','长按','双指缩放','边界回弹','滑动关闭'],
+    summary: '同样是滑动手指，在列表行上可以露出操作，在照片预览里可以关闭大图。',
+    definition: '演示里的六种交互可以按目标区分。侧滑操作（Swipe Actions）和长按（Long Press）用来调出选项。下拉刷新（Pull to Refresh）请求新内容。双指缩放（Pinch to Zoom）改变查看比例，滑动关闭（Swipe to Dismiss）退出预览。边界回弹（Rubber Banding）则是滚动到尽头后继续拖动时的阻力反馈。',
+    when: '给移动端列表或图片预览加手势，需要说清楚手指移动时和松手后各发生什么。',
+    steps: ['先指定手势在哪个区域生效。例如只有列表到顶后继续下拉，才进入刷新准备状态。','说明拖动时的反馈和松手条件。拉过阈值再松手才刷新，否则让列表回到原位。','测试斜向滑动和中途取消。给隐藏操作保留可点击的菜单入口。'],
+    avoid: '把回弹当成刷新成功的信号，或让轻微的横向偏移打断上下滚动。',
+    prompt: '检查移动端列表的侧滑操作与下拉刷新。说明触发区域、方向判断、松手阈值和取消方式，并为无法使用手势的人保留按钮入口。',
+    related: ['drag-feedback','bottom-sheet','onboarding-flow']
   }
 ];

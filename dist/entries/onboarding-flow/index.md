@@ -8,6 +8,8 @@ ID: onboarding-flow
 
 ## 来源媒体
 - [视频 · @83dwn](https://x.com/83dwn/status/2130489736171032843)
+- [视频 · @Kubai087](https://x.com/Kubai087/status/2132012770208235632)
+- [图片 · @Kubai087](https://x.com/Kubai087/status/2132012770208235632)
 
 ## 解释（本站整理）
 首次使用引导帮助新用户决定下一步。diff.w 的案例先提出问题，再解释解决方法、展示核心功能，最后介绍付费选项。
@@ -53,7 +55,8 @@ ID: onboarding-flow
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2130508470671864095
 - 案例原作者: diff.w
 - 案例原帖: https://x.com/83dwn/status/2130489736171032843
-- 收录时间: 2026-12-15
+- 收录时间: 2026-12-16
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
+- 相关来源: https://x.com/Kubai087/status/2132012770208235632
 
 笔记解释由本站整理。

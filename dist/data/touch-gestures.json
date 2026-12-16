@@ -1,0 +1,52 @@
+{
+  "id": "touch-gestures",
+  "topic": "components",
+  "title": "触控手势与反馈",
+  "english": "Touch gestures and feedback",
+  "category": "term",
+  "visual": "drag",
+  "source": {
+    "id": "2132722309480038857",
+    "author": "枯白 Kubai",
+    "handle": "@Kubai087",
+    "title": "六种交互手势演示",
+    "published": "2026-12-15",
+    "url": "https://x.com/Kubai087/status/2132722309480038857",
+    "retrievedAt": "2026-12-16",
+    "verification": "已通过 FxTwitter 逐条读取原帖文本",
+    "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2132722309480038857",
+    "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+    "originalCreator": "@gabriell_lab",
+    "originalCreatorUrl": "https://x.com/gabriell_lab"
+  },
+  "tags": [
+    "侧滑操作",
+    "下拉刷新",
+    "长按",
+    "双指缩放",
+    "边界回弹",
+    "滑动关闭"
+  ],
+  "summary": "同样是滑动手指，在列表行上可以露出操作，在照片预览里可以关闭大图。",
+  "definition": "演示里的六种交互可以按目标区分。侧滑操作（Swipe Actions）和长按（Long Press）用来调出选项。下拉刷新（Pull to Refresh）请求新内容。双指缩放（Pinch to Zoom）改变查看比例，滑动关闭（Swipe to Dismiss）退出预览。边界回弹（Rubber Banding）则是滚动到尽头后继续拖动时的阻力反馈。",
+  "when": "给移动端列表或图片预览加手势，需要说清楚手指移动时和松手后各发生什么。",
+  "steps": [
+    "先指定手势在哪个区域生效。例如只有列表到顶后继续下拉，才进入刷新准备状态。",
+    "说明拖动时的反馈和松手条件。拉过阈值再松手才刷新，否则让列表回到原位。",
+    "测试斜向滑动和中途取消。给隐藏操作保留可点击的菜单入口。"
+  ],
+  "avoid": "把回弹当成刷新成功的信号，或让轻微的横向偏移打断上下滚动。",
+  "prompt": "检查移动端列表的侧滑操作与下拉刷新。说明触发区域、方向判断、松手阈值和取消方式，并为无法使用手势的人保留按钮入口。",
+  "related": [
+    "drag-feedback",
+    "bottom-sheet",
+    "onboarding-flow"
+  ],
+  "number": "67",
+  "contentType": "editorial-explanation",
+  "promptAuthor": "vibe-design",
+  "promptKind": "editorial",
+  "promptSourceUrls": [],
+  "episode": null,
+  "secondarySources": []
+}

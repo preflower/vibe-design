@@ -6,16 +6,16 @@
   "category": "technique",
   "visual": "type",
   "source": {
-    "id": "tips-030",
+    "id": "2132276886772269225",
     "author": "枯白 Kubai",
     "handle": "@Kubai087",
     "title": "999 个小技巧 · 030：流式文字入场",
     "published": "2026-12-14",
-    "url": "https://vibedesign.tips/zh/030-streaming-text/",
-    "retrievedAt": "2026-12-15",
-    "verification": "来源为枯白的 Vibe Design Tips 第 030 期",
-    "retrievalUrl": "https://vibedesign.tips/zh/030-streaming-text/index.md",
-    "note": "演示与提示词来自作者官网。词条说明由本站整理。",
+    "url": "https://x.com/Kubai087/status/2132276886772269225",
+    "retrievedAt": "2026-12-16",
+    "verification": "已通过 FxTwitter 逐条读取原帖文本",
+    "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2132276886772269225",
+    "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
     "episode": 30
   },
   "tags": [
@@ -44,6 +44,7 @@
   "promptAuthor": "@Kubai087",
   "promptKind": "original",
   "promptSourceUrls": [
+    "https://x.com/Kubai087/status/2132282410532548915",
     "https://vibedesign.tips/zh/030-streaming-text/"
   ],
   "episode": "030",

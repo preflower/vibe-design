@@ -3,7 +3,7 @@ import { expandedEntries } from './expanded.mjs';
 import { sources, series } from './sources.mjs';
 export { sources, series, coverage } from './sources.mjs';
 
-export const updated = '2026-12-15';
+export const updated = '2026-12-16';
 export const origin = 'https://vibe-design.carefulgardenia8.chatgpt.site';
 export const topics = { all:'全部内容', layout:'布局与排版', visual:'视觉表现', components:'交互模式', feedback:'交互反馈', motion:'动效设计', system:'设计系统与规范' };
 export const topicHints = {
@@ -147,7 +147,7 @@ export const entries = [
     related: ['notification','semantic-components']
   },
   {
-    id: 'drag-feedback', topic: 'feedback', title: '拖拽的反馈', english: 'Drag feedback', category: 'technique', visual: 'drag', source: 's005', tags: ['拖拽','动效','反馈'],
+    id: 'drag-feedback', topic: 'feedback', title: '拖拽的反馈', english: 'Drag feedback', category: 'technique', visual: 'drag', source: 's005', secondarySources: ['shipDemo'], tags: ['拖拽','动效','反馈'],
     summary: '拿起、经过、落下，每一步都告诉用户下一步会发生什么。',
     definition: '可用的拖拽排序需要区分被拿起的对象、当前落点和附近对象的避让。动效表达空间关系，而排序结果仍然由明确的数据顺序控制。',
     when: '任务排序、图标排列、播放队列和可自定义的列表。',
