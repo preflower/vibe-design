@@ -6,19 +6,35 @@
   "category": "guideline",
   "visual": "spacing",
   "source": {
-    "id": "2121615225816494303",
+    "id": "2133017453211070658",
     "author": "枯白 Kubai",
     "handle": "@Kubai087",
-    "title": "改善 AI 界面的设计建议",
-    "published": "2026-11-14",
-    "url": "https://x.com/Kubai087/status/2121615225816494303",
-    "retrievedAt": "2026-11-18",
+    "title": "用间距变量表达信息分组",
+    "published": "2026-12-16",
+    "url": "https://x.com/Kubai087/status/2133017453211070658",
+    "retrievedAt": "2026-12-17",
     "verification": "已通过 FxTwitter 逐条读取原帖文本",
-    "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2121615225816494303",
+    "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2133017453211070658",
     "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
-    "indexUrl": "https://tech.sinsc.com/items/h4hn7vc8vlxaeqvsa5w9jq8f4",
-    "discoveryUrl": "https://teapawt.org/Kubai087?cursor=DAAHCgABHXX4BJo%5F%5F9kLAAIAAAATMjEyMTk1OTIxMjg0MjczNDAwMAgAAwAAAAIAAA"
+    "originalCreator": "Michael Filipiuk",
+    "originalCreatorUrl": "https://x.com/MichaelFilipiuk/status/2111383736243859714"
   },
+  "secondarySources": [
+    {
+      "id": "2121615225816494303",
+      "author": "枯白 Kubai",
+      "handle": "@Kubai087",
+      "title": "改善 AI 界面的设计建议",
+      "published": "2026-11-14",
+      "url": "https://x.com/Kubai087/status/2121615225816494303",
+      "retrievedAt": "2026-11-18",
+      "verification": "已通过 FxTwitter 逐条读取原帖文本",
+      "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2121615225816494303",
+      "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+      "indexUrl": "https://tech.sinsc.com/items/h4hn7vc8vlxaeqvsa5w9jq8f4",
+      "discoveryUrl": "https://teapawt.org/Kubai087?cursor=DAAHCgABHXX4BJo%5F%5F9kLAAIAAAATMjEyMTk1OTIxMjg0MjczNDAwMAgAAwAAAAIAAA"
+    }
+  ],
   "tags": [
     "间距",
     "布局",
@@ -33,7 +49,7 @@
     "结合文字行高检查视觉留白，而不是只看盒模型。"
   ],
   "avoid": "把所有 gap 都统一成同一个值，导致标题、段落和不同分组失去层次。",
-  "prompt": "1. 使用组件化管理的思路处理 UI 组件，建立样式与色彩的变量体系，形成 Design Token，保证风格连续。\n\n2. 参考业界成熟的组件库构建组件库的语义体系，建立 Do /Don't 范例，根据正确的语义和场景选择组件，修正当前产品中不合适的组件。\n\n3. 使用全局变量统一管理圆角，使用等距内缩体系。如条件可行且性能无忧，使用连续圆角。\n\n4. 建立全局间距体系，使用 4 的倍数。根据语义的逻辑嵌套关系分配元素间的间距。元素嵌套时，保证必要场景下上下左右间距一致。\n\n5. 移除不必要的 UX 文案。先明确当前页面定位，保留核心标题，关键键值对文案。说明文字符合书面表达规范，避免营销或口语化。根据用户可能的使用频率，在形式上采用 tooltip、alert 等方式作折叠，不必常驻显示。",
+  "prompt": "建议以 4 为倍数的全局间距体系，token 化，根据产品内各元素的逻辑关系（含嵌套），使用格式塔原则进行赋值。",
   "related": [
     "design-tokens",
     "nested-radius",
@@ -42,10 +58,9 @@
   "number": "05",
   "contentType": "editorial-explanation",
   "promptAuthor": "@Kubai087",
-  "promptKind": "instructions",
+  "promptKind": "original",
   "promptSourceUrls": [
-    "https://x.com/Kubai087/status/2121615225816494303"
+    "https://x.com/Kubai087/status/2133017453211070658"
   ],
-  "episode": null,
-  "secondarySources": []
+  "episode": null
 }

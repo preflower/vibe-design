@@ -1,6 +1,6 @@
 # Vibe Design 完整设计笔记
 
-整理时间: 2026-12-16
+整理时间: 2026-12-17
 
 解释由本站编写。提示词作者按条标注。每条保留原帖与读取方式。请结合项目语义使用，不要将本文当作作者逐字表述。
 
@@ -60,7 +60,7 @@ When done, list every radius you changed as "element: old -> new".
 - 发布: 2026-10-28
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115469767650021796
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2126693747945873881
 
@@ -122,7 +122,7 @@ Design Token 是具有名字的设计决策，例如 surface、text-muted、spac
 - 发布: 2026-11-14
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2121615225816494303
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2123266417671958600
 
@@ -168,7 +168,7 @@ ID: skeuomorphism
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2118582684008251830
 - 案例原作者: Levi Kline (@levibkline)
 - 案例原帖: https://x.com/levibkline/status/2118371924594348505
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2127944923852988685
 
@@ -236,7 +236,7 @@ When done, list every radius you changed as "element: old -> new".
 - 发布: 2026-10-28
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115469767650021796
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2124738096772288883
 
@@ -253,6 +253,7 @@ ID: spacing-scale
 距离表达关系。相关的靠近，不相关的留出呼吸。
 
 ## 来源媒体
+- [视频 · @MichaelFilipiuk](https://x.com/MichaelFilipiuk/status/2111383736243859714)
 - [图片 · @Kubai087](https://x.com/Kubai087/status/2121615225816494303)
 
 ## 解释（本站整理）
@@ -270,26 +271,21 @@ ID: spacing-scale
 把所有 gap 都统一成同一个值，导致标题、段落和不同分组失去层次。
 
 ## 作者原帖指令与提示词（@Kubai087）
-1. 使用组件化管理的思路处理 UI 组件，建立样式与色彩的变量体系，形成 Design Token，保证风格连续。
+建议以 4 为倍数的全局间距体系，token 化，根据产品内各元素的逻辑关系（含嵌套），使用格式塔原则进行赋值。
 
-2. 参考业界成熟的组件库构建组件库的语义体系，建立 Do /Don't 范例，根据正确的语义和场景选择组件，修正当前产品中不合适的组件。
-
-3. 使用全局变量统一管理圆角，使用等距内缩体系。如条件可行且性能无忧，使用连续圆角。
-
-4. 建立全局间距体系，使用 4 的倍数。根据语义的逻辑嵌套关系分配元素间的间距。元素嵌套时，保证必要场景下上下左右间距一致。
-
-5. 移除不必要的 UX 文案。先明确当前页面定位，保留核心标题，关键键值对文案。说明文字符合书面表达规范，避免营销或口语化。根据用户可能的使用频率，在形式上采用 tooltip、alert 等方式作折叠，不必常驻显示。
-
-提示词原文：https://x.com/Kubai087/status/2121615225816494303
+提示词原文：https://x.com/Kubai087/status/2133017453211070658
 
 ## 来源
-- 原帖: https://x.com/Kubai087/status/2121615225816494303
+- 原帖: https://x.com/Kubai087/status/2133017453211070658
 - 作者: 枯白 Kubai (@Kubai087)
-- 发布: 2026-11-14
+- 发布: 2026-12-16
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
-- 预览接口: https://api.fxtwitter.com/Kubai087/status/2121615225816494303
-- 收录时间: 2026-12-16
+- 预览接口: https://api.fxtwitter.com/Kubai087/status/2133017453211070658
+- 案例原作者: Michael Filipiuk
+- 案例原帖: https://x.com/MichaelFilipiuk/status/2111383736243859714
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
+- 相关来源: https://x.com/Kubai087/status/2121615225816494303
 
 笔记解释由本站整理。
 
@@ -397,7 +393,7 @@ Put the frequent, disorienting ones with low cost first. Then ask me which ones 
 - 发布: 2026-11-11
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2120320609255043510
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2118570408953987093, https://x.com/Kubai087/status/2123076115464098210, https://x.com/Kubai087/status/2124440619120759238, https://x.com/Kubai087/status/2124511000015859990, https://x.com/Kubai087/status/2126237506362622019, https://x.com/Kubai087/status/2126884429918503170
 
@@ -523,7 +519,7 @@ For each one I pick, show me a short before and after (values and motion), in my
 - 发布: 2026-11-12
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2120682993563922586
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -648,7 +644,7 @@ For each one I pick, show me a short before and after (values and motion), in my
 - 发布: 2026-11-12
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2120682993563922586
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -810,7 +806,7 @@ These are suggestions; check them against my stack and its versions, and choose 
 - 发布: 2026-11-15
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2121892029403922717
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -919,7 +915,7 @@ Follow the page's light or dark theme and the project's tokens.
 - 发布: 2026-10-27
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115091203465290087
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2115766256913785271, https://x.com/Kubai087/status/2128447909255680247
 
@@ -963,7 +959,7 @@ ID: alignment
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115384977227661661
 - 案例原作者: @jaydwivedi_
 - 案例原帖: https://x.com/jaydwivedi_/status/2115379248013717822
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1006,7 +1002,7 @@ ID: typography-scale
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115384977227661661
 - 案例原作者: @jaydwivedi_
 - 案例原帖: https://x.com/jaydwivedi_/status/2115379248013717822
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1057,7 +1053,7 @@ ID: progressive-disclosure
 - 发布: 2026-11-14
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2121615225816494303
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1125,7 +1121,7 @@ with reduced motion keep only the line.
 - 发布: 2026-10-29
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115823717024735708
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2132694892182962198
 
@@ -1361,7 +1357,7 @@ tokens, and keep the cover exactly as the card is today.
 - 发布: 2026-10-30
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2116198373040759107
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1412,7 +1408,7 @@ ID: semantic-components
 - 发布: 2026-11-14
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2121615225816494303
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1511,7 +1507,7 @@ lg (16px label, u = 16/14 px, so height 45.7px, radius 11.4px, lift shadow
 - 发布: 2026-10-25
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2114378773655326873
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2126556785117147435
 
@@ -1581,7 +1577,7 @@ Keep every timing value as a named constant in one place, and keep the safe-zone
 - 发布: 2026-10-26
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2114729985143677258
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2124467225503645764
 
@@ -1686,7 +1682,7 @@ Follow the page's light or dark theme and the project's tokens.
 - 发布: 2026-10-27
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115091203465290087
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2130118576447381899
 
@@ -1784,7 +1780,7 @@ Polish the typography in my product with a set of CSS switches. Change only how 
 - 发布: 2026-10-31
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2116555064227811412
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2130527252203147716
 
@@ -1875,7 +1871,7 @@ Polish the layout of my docs or help center pages: the header, the page list, th
 - 发布: 2026-11-01
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2116911391437443471
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1958,7 +1954,7 @@ Fill in only what is missing, with the design system's existing parts.
 - 发布: 2026-11-03
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2117314098165862612
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -2062,7 +2058,7 @@ Hover brightens the tint by about 14% instead of lifting a shadow.
 - 发布: 2026-11-04
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2117782193108082923
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2130119142300922164
 
@@ -2149,7 +2145,7 @@ Define them once, next to the other motion tokens, and use only these:
 - 发布: 2026-11-05
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2118143759984803898
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -2316,7 +2312,7 @@ The bubble rises from about 40px below its place and comes in the material's way
 - 发布: 2026-11-06
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2118508433704169726
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2124870165238354274
 
@@ -2441,7 +2437,7 @@ These are suggestions from what worked in the demo and what each platform offers
 - 发布: 2026-11-08
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2119359092334743735
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 期号说明: 原帖未标数字。根据发布时间、012/014 的顺序与公开系列整理交叉判断为 013。
 
@@ -2582,7 +2578,7 @@ These are suggestions; check them against my stack and its versions, and prefer 
 - 发布: 2026-11-10
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2119831380276523207
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -2702,7 +2698,7 @@ These are suggestions; check them against my stack and its versions, and prefer 
 - 发布: 2026-11-14
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2121449185014845794
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2130567578720629174
 
@@ -2822,7 +2818,7 @@ These are suggestions; check them against my stack and its versions, and prefer 
 - 发布: 2026-11-14
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2121449185014845794
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -2971,7 +2967,7 @@ Check these against my stack and versions.
 - 发布: 2026-11-17
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2122492414598459820
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2127947988446449877
 
@@ -3015,7 +3011,7 @@ ID: optical-alignment
 - 发布: 2026-11-17
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2122514434069537097
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2125461223072485874, https://x.com/Kubai087/status/2126626256167055736
 
@@ -3057,7 +3053,7 @@ ID: onboarding-preview
 - 发布: 2026-11-10
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2120033693012291853
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -3158,7 +3154,7 @@ Overall: quiet, neutral, precise. Hairlines instead of borders, soft shadows tin
 - 发布: 2026-10-28
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115393082472681875
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -3182,6 +3178,8 @@ ID: icon-states
 - [视频 · @Kubai087](https://x.com/Kubai087/status/2130195734901473347)
 - [图片 · @yasirahmadnoori](https://x.com/yasirahmadnoori/status/2130687975319015712)
 - [图片 · @yasirahmadnoori](https://x.com/yasirahmadnoori/status/2130687975319015712)
+- [视频 · @Kubai087](https://x.com/Kubai087/status/2133067206376513865)
+- [图片 · @Kubai087](https://x.com/Kubai087/status/2133034533486567518)
 
 ## 解释（本站整理）
 功能图标延续控件语义。原帖提出用线性、实心和带斜线等变体表达状态，文字或辅助技术也应能读到状态。Kubai Icons 2.0 的原片展示了同组图标如何用双色区分图层，再让局部图形运动。在文件夹图标的演示里，作者先在 Figma 画好首帧和尾帧，再用形变连接两个轮廓。
@@ -3206,9 +3204,9 @@ ID: icon-states
 - 发布: 2026-11-02
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2117125759487934952
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
-- 相关来源: https://x.com/Kubai087/status/2124033523195806015, https://x.com/Kubai087/status/2125258824445743576, https://x.com/Kubai087/status/2128738513214685353, https://x.com/Kubai087/status/2129895473175724541, https://x.com/Kubai087/status/2130195734901473347, https://x.com/Kubai087/status/2130853290695082329
+- 相关来源: https://x.com/Kubai087/status/2124033523195806015, https://x.com/Kubai087/status/2125258824445743576, https://x.com/Kubai087/status/2128738513214685353, https://x.com/Kubai087/status/2129895473175724541, https://x.com/Kubai087/status/2130195734901473347, https://x.com/Kubai087/status/2130853290695082329, https://x.com/Kubai087/status/2133067206376513865
 
 笔记解释由本站整理。
 
@@ -3229,6 +3227,7 @@ ID: icon-simplification
 - [图片 · @Kubai087](https://x.com/Kubai087/status/2125378936158704001)
 - [图片 · @Kubai087](https://x.com/Kubai087/status/2125378936158704001)
 - [图片 · @Kubai087](https://x.com/Kubai087/status/2125378936158704001)
+- [视频 · @alexmarin](https://x.com/alexmarin/status/2133166434423545879)
 
 ## 解释（本站整理）
 原帖从 AI 生成图标出发，建议减少不必要的高光、阴影和纹理，用更简单的色阶建立主体。
@@ -3265,9 +3264,9 @@ ID: icon-simplification
 - 发布: 2026-10-29
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115674219602452656
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
-- 相关来源: https://x.com/Kubai087/status/2125378936158704001
+- 相关来源: https://x.com/Kubai087/status/2125378936158704001, https://x.com/Kubai087/status/2133174622275441067
 
 笔记解释由本站整理。
 
@@ -3307,7 +3306,7 @@ ID: glass-fallback
 - 发布: 2026-11-05
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2118292026756321720
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -3357,7 +3356,7 @@ ID: graphic-halftone
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2114946376513786234
 - 案例原作者: @simoomdesign
 - 案例原帖: https://x.com/simoomdesign/status/2114628102458663022
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2128447909255680247
 
@@ -3433,7 +3432,7 @@ Use my components, or the platform's own controls when I have none. Keep the val
 - 发布: 2026-11-19
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2123217190052827633
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -3558,7 +3557,7 @@ These are suggestions; check them against my stack and versions.
 - 发布: 2026-11-20
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2123579578098536608
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -3599,7 +3598,7 @@ ID: parallax-card
 - 发布: 2026-11-21
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2124108673089986975
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -3741,7 +3740,7 @@ These are suggestions; check them against my stack and its versions, and prefer 
 - 发布: 2026-11-21
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2124170395825873348
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -3894,7 +3893,7 @@ Group the rows by area (opening as an app, taps, bars at the foot, status bar an
 - 发布: 2026-11-24
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2125029129619644704
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2124901875090968996, https://x.com/Kubai087/status/2126103713727058041, https://x.com/Kubai087/status/2130356290421719552, https://x.com/Kubai087/status/2130491696630861833
 
@@ -4036,7 +4035,7 @@ These are suggestions; check them against my stack and versions.
 - 发布: 2026-11-24
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2125220063301271808
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2128370588335092043
 
@@ -4082,7 +4081,7 @@ ID: blurred-color-gradient
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2125089189679259724
 - 案例原作者: Hamad Tanveer
 - 案例原帖: https://x.com/uiux_hamad/status/2124824980726951962
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -4183,7 +4182,7 @@ Then list the shared changes (a hover-intent helper, the library settings) separ
 - 发布: 2026-11-26
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2125741330328391991
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2130102559582933352, https://x.com/Kubai087/status/2131935123679613357
 
@@ -4258,7 +4257,7 @@ Check the overlay components my product already has (menus and dropdowns, popove
 - 发布: 2026-11-29
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2127034023092605166
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -4303,7 +4302,7 @@ ID: visual-reference-rating
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2126909999192641801
 - 案例原作者: River Marchand
 - 案例原帖: https://x.com/Riyvir/status/2126768135512748128
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -4411,7 +4410,7 @@ Then list the shared changes (motion tokens, a spring helper, a stagger helper, 
 - 发布: 2026-12-01
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2127553264422129781
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2127947988446449877
 
@@ -4455,7 +4454,7 @@ ID: brand-moodboard
 - 发布: 2026-11-30
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2127269237895115024
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -4551,7 +4550,7 @@ Then list the shared changes (in which components, styles or tokens) separately 
 - 发布: 2026-12-03
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2128290620401697210
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2131985783229939940
 
@@ -4602,7 +4601,7 @@ ID: semantic-truncation
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2128514979678843327
 - 案例原作者: Nil . Dev .
 - 案例原帖: https://x.com/Nil_phy_dreamer/status/2128451792451129829
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2130102559582933352
 
@@ -4677,7 +4676,7 @@ ID: parallel-design
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2128828468033192320
 - 案例原作者: Ian (伊恩)
 - 案例原帖: https://x.com/ianneo_ai/status/2128824110746878115
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2129428932646879475
 
@@ -4721,7 +4720,7 @@ ID: vector-extrusion
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2128692284137120043
 - 案例原作者: Rancho
 - 案例原帖: https://x.com/RanchoJX/status/2128688059533365505
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -4768,7 +4767,7 @@ ID: game-navigation
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2129421770612695244
 - 案例原作者: 程序员端哥
 - 案例原帖: https://x.com/duange6099/status/2129371972429865433
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -4861,7 +4860,7 @@ Then list the shared changes (in which components, styles or tokens) separately 
 - 发布: 2026-12-08
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2130102559582933352
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -4893,6 +4892,8 @@ ID: app-icon-design
 - [图片 · @Kubai087](https://x.com/Kubai087/status/2132474139722326490)
 - [图片 · @Kubai087](https://x.com/Kubai087/status/2132474139722326490)
 - [图片 · @Kubai087](https://x.com/Kubai087/status/2132474139722326490)
+- [视频 · @Kubai087](https://x.com/Kubai087/status/2133218681773764916)
+- [视频 · @jhao941](https://x.com/jhao941/status/2123470251967000776)
 
 ## 解释（本站整理）
 启动图标是用户打开应用时寻找的视觉标记。它可以沿用品牌符号，也可以用角色或物件表达产品特点。画面里有多个元素时，要让其中一个先被看见。
@@ -4958,9 +4959,9 @@ ID: app-icon-design
 - 发布: 2026-12-07
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2129825786463133802
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
-- 相关来源: https://x.com/Kubai087/status/2129910716257951820, https://x.com/Kubai087/status/2130119142300922164, https://x.com/Kubai087/status/2130822306545201487, https://x.com/Kubai087/status/2130541169348403295, https://x.com/Kubai087/status/2132474139722326490
+- 相关来源: https://x.com/Kubai087/status/2129910716257951820, https://x.com/Kubai087/status/2130119142300922164, https://x.com/Kubai087/status/2130822306545201487, https://x.com/Kubai087/status/2130541169348403295, https://x.com/Kubai087/status/2132474139722326490, https://x.com/Kubai087/status/2133218681773764916
 
 笔记解释由本站整理。
 
@@ -5002,7 +5003,7 @@ ID: particle-slider
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2130342987075027189
 - 案例原作者: zadriel
 - 案例原帖: https://x.com/UXzadriel/status/2130272239559782532
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -5049,7 +5050,7 @@ ID: visual-metaphor
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2130219583361667456
 - 案例原作者: Google Design
 - 案例原帖: https://x.com/GoogleDesign/status/2130086786558992666
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2130822306545201487
 
@@ -5099,7 +5100,7 @@ ID: control-hover
 - 发布: 2026-12-09
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2130586595229417939
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -5146,7 +5147,7 @@ ID: bottom-sheet
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2130660137551741208
 - 案例原作者: SkyWT
 - 案例原帖: https://x.com/skywt2003/status/2130653129641500858
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2130491696630861833
 
@@ -5211,7 +5212,7 @@ ID: onboarding-flow
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2130508470671864095
 - 案例原作者: diff.w
 - 案例原帖: https://x.com/83dwn/status/2130489736171032843
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2132012770208235632
 
@@ -5253,7 +5254,7 @@ ID: global-search
 - 发布: 2026-12-09
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2130491458298028211
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -5300,7 +5301,7 @@ ID: demo-soundtrack
 - 发布: 2026-12-10
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2130926447623827784
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -5417,7 +5418,7 @@ These are suggestions; check them against my stack.
 - 发布: 2026-12-14
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2132276886772269225
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -5549,7 +5550,7 @@ These are suggestions; check them against my stack.
 - 发布: 2026-12-15
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2132639274600222850
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -5594,7 +5595,7 @@ ID: motion-tuning
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2132379320241000497
 - 案例原作者: 槑囿脑袋
 - 案例原帖: https://x.com/0x0717_/status/2132378248617324617
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -5637,7 +5638,119 @@ ID: touch-gestures
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2132722309480038857
 - 案例原作者: @gabriell_lab
 - 案例原帖: https://x.com/gabriell_lab
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
+- 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
+
+笔记解释由本站整理。
+
+---
+
+# 滚动条设计 / Scrollbar design
+
+ID: scrollbars
+分类: 设计技巧
+标签: 侧栏, 横向滚动, 滑块, 搜索标记, 对话导航
+
+让用户一眼看出滚到了哪里，也能从滚动条直接跳到某条搜索结果。
+
+## 来源媒体
+- [视频 · @Kubai087](https://x.com/Kubai087/status/2133364050474016893)
+
+## 解释（本站整理）
+轨道代表整段内容，滑块表示当前能看到的范围。长对话还可以在轨道上标出每轮提问或搜索命中的位置。用户把指针停在标记上就能预览上下文，点击后跳到原文。
+
+## 适用场景
+侧栏菜单很长、宽表格必须滚到底才能横向拖动，或用户经常要在对话里找回前面的内容。
+
+## 怎么用
+- 先保留系统的滚动行为和显示偏好。自定义滚动条出现时，检查旁边的文字是否被挤到下一行。
+- 指针靠近时加宽滑块并显示轨道，拖动时加深滑块颜色。给短菜单的滑块设置长度上下限，既方便抓取，也留出移动空间。
+- 把宽表格的横向滚动条放在可见区域底部。长对话按内容位置添加标记，检查窗口缩放和图片加载后点击还能否跳到正确段落。
+
+## 应避免的问题
+为了让界面更干净而隐藏所有滚动提示，或让只有鼠标悬停才能发现的标记成为唯一的导航入口。
+
+## 作者原帖指令与提示词（@Kubai087）
+Make the scroll bars in my product thin, quiet and useful. The system's own bars, when the system shows them always (macOS set to "Always", or a mouse plugged in, and most Windows setups), take about 15px from every scroll area and draw a grey track on every panel; styling them with ::-webkit-scrollbar gives a bar that takes width on macOS too, whatever the setting. The method: keep the browser's own scrolling, hide only its bar, draw a thin bar of my own on top, and follow the system's setting for when bars show. Then let the bar carry information where it helps: a capped thumb length, a sticky bar for wide tables, search matches, landmarks and the current group. Diagnose first, and change only what I approve.
+
+Work only on my product, with what it already has. This is a change to my code, not a demo or a redesign:
+- Build the bar once, as a shared scroll area component, then use it in the places I approve.
+- Scrolling itself stays native: wheel, trackpad momentum, keyboard, touch, scroll anchoring and find-in-page keep working. Never reimplement scrolling with transforms, and do not confuse this with list virtualisation.
+- Use my components, colours and conventions. Do not add a dependency or a scroll library unless I ask.
+- Every value below comes from a working demo and is a default, not a requirement.
+
+0. Start from what exists
+- Find every scroll area: the page, sidebars and navigation, lists, chat or document views, tables and other wide content, menus, selects and popovers, dialogs, code blocks, text areas.
+- For each, note how it scrolls, whether it is long, grouped, searchable or wide, and what its bar looks like today, with the system set to show bars always and when scrolling.
+- Find any scroll bar styling already there (::-webkit-scrollbar, scrollbar-width, scrollbar-color, a library), the framework, the colour tokens, dark mode, reduced motion and high contrast support.
+- Report one row per area: where, what shows now, what is wrong, and which parts of sections 1 to 7 would apply. Ask me which areas and which parts to change; change only those.
+
+1. The bar
+- On the scrolling element: scrollbar-width: none (and ::-webkit-scrollbar { display: none } for older WebKit). Do not style ::-webkit-scrollbar itself.
+- Over its edge, outside the scrolling content, a hit zone 16px deep along the edge, holding a track and a thumb. The bar does not take layout width.
+- Thumb: 4px wide, 3px from the edge, 3px from each end of the track, fully rounded, ink at 40%. While the pointer is over the hit zone: 8px wide at 50%, over an 8px track at 6%; while dragged, 60%. Width and colour change over 150ms.
+- The thumb's length is the share in view times the track, at least 32px. Its position follows the scroll position on every frame. When the length changes because content or rules changed, ease it: len += (target - len) x (1 - e^(-14 dt)); scrolling only moves it.
+- Interaction: dragging the thumb scrolls in proportion; clicking the track pages by 90% of the view, eased over about 260ms. The bar is aria-hidden and not focusable: the scrolling element itself stays the focusable, scrollable element.
+- Keep content clear of the hit zone: give the content right padding of at least 16px, or nothing at that edge can be clicked or selected.
+- Inside a menu or popover, give the list a 10px lane on the bar's side (padding-right: 10px) and put the thumb in its middle, 6px from the highlight of the rows and 6px from the menu's edge, so the thumb never sits on a row's highlight.
+
+2. Follow the system setting
+- Measure, do not guess by platform: a hidden probe element with overflow: scroll; if offsetWidth - clientWidth > 0 the system draws classic bars ("Always"), if 0 it draws overlay bars ("When scrolling"). Measure again on resize and when the window regains focus.
+- "Always": the bar stays shown.
+- "When scrolling": the bar is hidden at rest (opacity 0, still taking pointer events); it shows while the position changes, whoever changed it, while the pointer is over the hit zone and while dragging, and fades out 800ms after the last of these, over 200ms. Thumb at 30% here.
+- macOS "Automatically based on mouse or trackpad" reports one or the other depending on the device, so the measurement covers it. Most Windows browsers report classic bars, so the thin bar stays shown there. On Linux it depends on the desktop and the browser (GNOME's overlay bars, for one, are followed by Firefox but usually not by Chrome). Phones and tablets report overlay bars; see Touch in section 8.
+- The web cannot read the system setting itself, only what the browser does with it. Following that measurement keeps my bars in step with every other page in the same browser, even where the browser ignores the system's switch.
+
+3. Cap the thumb's length
+- When the content is only a little taller than the view, the thumb fills most of the track and reads as a heavy block. Cap its length at 40% of the track; the floor stays 32px.
+
+4. A sticky bar for wide content
+- A table or other wide block with its own horizontal scroll keeps its bar at its own bottom, out of view while the block is taller than the view. Make that bar position: sticky; bottom: 2px inside the vertical scroll area, so it stays at the bottom of the view while any of the block is in view.
+- While stuck over content, draw its thumb solid and light (an opaque light grey, #d6d6d6 on white, with a 2px ring of the surface colour) so text does not show through; back to the normal thumb when pointed at, dragged, or no longer stuck.
+
+5. Search matches on the track
+- With in-page search open, mark every match on the vertical track at its position: 12 x 4px, fully rounded, in the highlight colour, 1px from the edge; the current match in the stronger highlight colour; 16px wide on hover; a hit area of 5px around it.
+- Hover shows a card beside the track: the words around the match (about 30 characters before and 44 after, cut at word boundaries, with ... where cut), the match highlighted, and a small tag for where it is when that helps ("Table header"). No counters or "Match 3 of 6" line.
+- Click goes to that match: scroll it to 35% of the view over about 420ms and make it current in the search bar.
+
+6. Landmarks on the track
+For long views with a structure (a chat's turns, a document's headings, a feed's days):
+- One tick per landmark on the track: 8 x 3px, 14px from the edge, ink at 22%; the one being read (the last landmark above 30% of the view) at 55%.
+- Hidden at rest. They show when the pointer is over the hit zone or the thumb is dragged, fading in over 180ms, 30ms apart from the top.
+- Ticks near the pointer grow, like a dock: width 6 + 20 x k^1.6 px, k = max(0, 1 - |pointer y - tick y| / 100).
+- Hover shows a card beside the track: for a chat turn, the question and the start of the answer (whole sentences, at least 40 characters, two lines at most), plus a tag for what the answer holds ("Table with 17 rows"); for a heading, its title and first line. No numbering.
+- Click scrolls the landmark to 24px from the top.
+
+7. A position bubble for long grouped lists
+- While the thumb of a long list grouped by date, letter or category is dragged, show the group of the row beside the thumb's centre in a small dark pill beside the thumb (15px semibold, 9 x 14px padding), vertically centred on it. It follows the thumb and fades over 140ms when the drag ends.
+
+8. Cards, colour, platforms and accessibility
+- Hover cards: 330px wide, 16px padding, 18px radius, white with a 1px hairline and a soft shadow, placed 44px from the edge, centred on their mark and kept inside the view. They show at once; moving from one mark to the next replaces the content.
+- Colours: ink at the opacities above on light surfaces; on dark surfaces, the light ink at the same opacities. Match and landmark colours come from my tokens.
+- Windows high contrast (forced-colors: active): give the scrolling element its native bar back (scrollbar-width: auto) and hide the custom one.
+- Touch: there is no hover, so the pointer rules do not apply. Show the thumb only while scrolling, make it draggable with a larger hit area, or keep the native bar; drop hover cards.
+- Reduced motion: no fades or easing on the thumb, marks and ticks; show and hide at once.
+- Screen readers: the custom bar, marks, ticks and bubble are hidden; search results and landmarks stay reachable through my own search and navigation.
+
+9. Build
+- Web: one requestAnimationFrame loop for all visible scroll areas, reading scrollTop and sizes and writing transforms; ResizeObserver for size changes; stop when nothing is shown or moving.
+- Native apps: use the platform's own scroll indicators and the system setting (NSScroller's preferred style on macOS, UIScrollView indicators on iOS, Android's fading scrollbars); adapt sections 3 to 7 as overlays on them.
+
+10. Check
+- With the system set to Always and to When scrolling (and on Windows): no area loses width, bars show and hide as the setting says, and nothing under the hit zone is lost.
+- A view barely taller than its content: the thumb is at most 40% of the track.
+- A wide table taller than the view: its bar is reachable without scrolling to its bottom, and stuck it never makes text hard to read.
+- Search, landmarks and the bubble land where they point; dark mode, reduced motion, high contrast, touch and keyboard scrolling checked.
+
+提示词原文：https://x.com/Kubai087/status/2133379998174388678
+
+## 来源
+- 原帖: https://x.com/Kubai087/status/2133364050474016893
+- 作者: 枯白 Kubai (@Kubai087)
+- 发布: 2026-12-17
+- 读取方式: 已通过 FxTwitter 逐条读取原帖文本
+- 预览接口: https://api.fxtwitter.com/Kubai087/status/2133364050474016893
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。

@@ -3,7 +3,7 @@ import { expandedEntries } from './expanded.mjs';
 import { sources, series } from './sources.mjs';
 export { sources, series, coverage } from './sources.mjs';
 
-export const updated = '2026-12-16';
+export const updated = '2026-12-17';
 export const origin = 'https://vibe-design.carefulgardenia8.chatgpt.site';
 export const topics = { all:'全部内容', layout:'布局与排版', visual:'视觉表现', components:'交互模式', feedback:'交互反馈', motion:'动效设计', system:'设计系统与规范' };
 export const topicHints = {
@@ -57,7 +57,7 @@ export const entries = [
     code: '.shape { border-radius: 32px; }\n@supports (corner-shape: superellipse(1.25)) {\n  .shape { corner-shape: superellipse(1.25); }\n}', related: ['nested-radius']
   },
   {
-    id: 'spacing-scale', topic: 'system', title: '间距体系', english: 'Spacing scale', category: 'guideline', visual: 'spacing', source: 'system', tags: ['间距','布局','亲密性'],
+    id: 'spacing-scale', topic: 'system', title: '间距体系', english: 'Spacing scale', category: 'guideline', visual: 'spacing', source: 'spacingPrompt', secondarySources: ['system'], tags: ['间距','布局','亲密性'],
     summary: '距离表达关系。相关的靠近，不相关的留出呼吸。',
     definition: '间距体系是一组有限、重复使用的距离。4px 可以作为基础单位，但真正决定距离的是信息之间的关系：标签和输入框更近，两组表单更远，页面章节之间最远。',
     when: '页面间距零碎、分组模糊，或多个组件看起来来自不同系统时。',

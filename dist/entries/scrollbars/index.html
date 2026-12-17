@@ -1,0 +1,84 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><meta name="theme-color" content="#20211f"><title>滚动条设计 · Vibe Design</title><meta name="description" content="让用户一眼看出滚到了哪里，也能从滚动条直接跳到某条搜索结果。"><link rel="canonical" href="https://vibe-design.carefulgardenia8.chatgpt.site/entries/scrollbars/"><meta property="og:title" content="滚动条设计 · Vibe Design"><meta property="og:description" content="让用户一眼看出滚到了哪里，也能从滚动条直接跳到某条搜索结果。"><meta property="og:type" content="website"><meta property="og:locale" content="zh_CN"><link rel="icon" href="/vibe-design-icon.13c1b70dfd0ea346.png" type="image/png"><link rel="icon" media="(prefers-color-scheme: dark)" href="/vibe-design-icon-light.7a3f810820fac401.png" type="image/png"><link rel="stylesheet" href="/styles.192f65d80e7f3384.css"><link rel="stylesheet" href="/contact.8a435e7cb0c4a18d.css"><link rel="alternate" type="application/json" href="/data/entries.json" title="结构化知识库"><link rel="alternate" type="text/markdown" href="/llms-full.txt" title="完整 Markdown"><script type="module" src="/app.cc3f3b0737c2e4be.js"></script></head><body><a class="skip-link" href="#main">跳到正文</a><header class="site-header"><a class="brand" href="/" aria-label="Vibe Design 首页"><img class="brand-icon" src="/vibe-design-icon-light.7a3f810820fac401.png" width="28" height="28" alt=""><span>Vibe Design</span></a><nav aria-label="主导航"><a href="/" aria-current="page">首页</a><a href="/series/" >书籍</a><a href="/about/" >关于</a></nav><button class="global-search" type="button" aria-haspopup="dialog" aria-label="全站搜索"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="1.6"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button></header><dialog class="search-palette" aria-label="搜索设计笔记">
+      <div class="palette-bar"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="1.6"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><input id="search" type="text" role="combobox" aria-label="搜索设计笔记" aria-expanded="true" aria-controls="palette-results" aria-autocomplete="list" autocomplete="off" placeholder="搜索笔记、术语或关键词"><button type="button" class="palette-close" aria-label="关闭搜索">Esc</button></div>
+      <div id="palette-results" role="listbox" aria-label="匹配的笔记"></div><p class="palette-empty" hidden>没有找到匹配的笔记</p>
+      <div class="palette-help"><span role="status"></span><span>↑ ↓ 选择　↵ 打开</span></div>
+    </dialog><main class="film-note" id="main"><nav class="film-trail" aria-label="面包屑"><a href="/">设计笔记</a> / <a href="/?topic=components">交互模式</a></nav>
+  <section class="film-lead"><header class="film-title"><p class="film-id"><b>68</b> / 68 · 类型：设计技巧</p><h1>滚动条设计</h1><i lang="en">Scrollbar design</i><p class="abstract">让用户一眼看出滚到了哪里，也能从滚动条直接跳到某条搜索结果。</p>
+  <div class="film-tags"><a href="/?q=%E4%BE%A7%E6%A0%8F"># 侧栏</a><a href="/?q=%E6%A8%AA%E5%90%91%E6%BB%9A%E5%8A%A8"># 横向滚动</a><a href="/?q=%E6%BB%91%E5%9D%97"># 滑块</a><a href="/?q=%E6%90%9C%E7%B4%A2%E6%A0%87%E8%AE%B0"># 搜索标记</a><a href="/?q=%E5%AF%B9%E8%AF%9D%E5%AF%BC%E8%88%AA"># 对话导航</a></div><a class="film-issue" href="/series/#issue-032">《999 个小技巧》第 032 期 ↗</a></header>
+  <div class="film-strip"><figure class="source-frame"><div class="media-window"><video controls playsinline preload="none" aria-label="999 个小技巧 · 032：滚动条的六个设计细节" poster="/assets/source-media/2133364050474016893-1.jpg?v=325ff90c4c29f29e"><source src="/assets/source-media/2133246218616942592.mp4?v=71bac15efea1d694" type="video/mp4"></video></div><figcaption><span>原帖视频</span><span class="media-credit">@Kubai087 · <a href="https://x.com/Kubai087/status/2133364050474016893">查看来源帖 ↗</a></span></figcaption></figure></div></section>
+  <div class="film-reading"><aside><nav aria-label="本篇目录"><a href="#definition">概念与场景</a><a href="#practice">实践步骤</a><a href="#prompt">提示词</a><a href="#source">来源</a></nav><div class="film-formats"><a href="/entries/scrollbars/index.md">Markdown ↗</a><a href="/data/scrollbars.json">JSON ↗</a></div></aside>
+  <article><section id="definition"><h2>概念与场景</h2><p>轨道代表整段内容，滑块表示当前能看到的范围。长对话还可以在轨道上标出每轮提问或搜索命中的位置。用户把指针停在标记上就能预览上下文，点击后跳到原文。</p><h3>适用场景</h3><p>侧栏菜单很长、宽表格必须滚到底才能横向拖动，或用户经常要在对话里找回前面的内容。</p></section>
+  <section id="practice"><h2>实践步骤</h2><ol><li>先保留系统的滚动行为和显示偏好。自定义滚动条出现时，检查旁边的文字是否被挤到下一行。</li><li>指针靠近时加宽滑块并显示轨道，拖动时加深滑块颜色。给短菜单的滑块设置长度上下限，既方便抓取，也留出移动空间。</li><li>把宽表格的横向滚动条放在可见区域底部。长对话按内容位置添加标记，检查窗口缩放和图片加载后点击还能否跳到正确段落。</li></ol><h3>常见误区</h3><p>为了让界面更干净而隐藏所有滚动提示，或让只有鼠标悬停才能发现的标记成为唯一的导航入口。</p></section>
+  <section id="prompt"><div class="film-actions"><h2>作者原版提示词</h2><button type="button" data-copy="prompt-text">复制提示词</button></div><pre class="copy-prompt" id="prompt-text" tabindex="0">Make the scroll bars in my product thin, quiet and useful. The system's own bars, when the system shows them always (macOS set to &quot;Always&quot;, or a mouse plugged in, and most Windows setups), take about 15px from every scroll area and draw a grey track on every panel; styling them with ::-webkit-scrollbar gives a bar that takes width on macOS too, whatever the setting. The method: keep the browser's own scrolling, hide only its bar, draw a thin bar of my own on top, and follow the system's setting for when bars show. Then let the bar carry information where it helps: a capped thumb length, a sticky bar for wide tables, search matches, landmarks and the current group. Diagnose first, and change only what I approve.
+
+Work only on my product, with what it already has. This is a change to my code, not a demo or a redesign:
+- Build the bar once, as a shared scroll area component, then use it in the places I approve.
+- Scrolling itself stays native: wheel, trackpad momentum, keyboard, touch, scroll anchoring and find-in-page keep working. Never reimplement scrolling with transforms, and do not confuse this with list virtualisation.
+- Use my components, colours and conventions. Do not add a dependency or a scroll library unless I ask.
+- Every value below comes from a working demo and is a default, not a requirement.
+
+0. Start from what exists
+- Find every scroll area: the page, sidebars and navigation, lists, chat or document views, tables and other wide content, menus, selects and popovers, dialogs, code blocks, text areas.
+- For each, note how it scrolls, whether it is long, grouped, searchable or wide, and what its bar looks like today, with the system set to show bars always and when scrolling.
+- Find any scroll bar styling already there (::-webkit-scrollbar, scrollbar-width, scrollbar-color, a library), the framework, the colour tokens, dark mode, reduced motion and high contrast support.
+- Report one row per area: where, what shows now, what is wrong, and which parts of sections 1 to 7 would apply. Ask me which areas and which parts to change; change only those.
+
+1. The bar
+- On the scrolling element: scrollbar-width: none (and ::-webkit-scrollbar { display: none } for older WebKit). Do not style ::-webkit-scrollbar itself.
+- Over its edge, outside the scrolling content, a hit zone 16px deep along the edge, holding a track and a thumb. The bar does not take layout width.
+- Thumb: 4px wide, 3px from the edge, 3px from each end of the track, fully rounded, ink at 40%. While the pointer is over the hit zone: 8px wide at 50%, over an 8px track at 6%; while dragged, 60%. Width and colour change over 150ms.
+- The thumb's length is the share in view times the track, at least 32px. Its position follows the scroll position on every frame. When the length changes because content or rules changed, ease it: len += (target - len) x (1 - e^(-14 dt)); scrolling only moves it.
+- Interaction: dragging the thumb scrolls in proportion; clicking the track pages by 90% of the view, eased over about 260ms. The bar is aria-hidden and not focusable: the scrolling element itself stays the focusable, scrollable element.
+- Keep content clear of the hit zone: give the content right padding of at least 16px, or nothing at that edge can be clicked or selected.
+- Inside a menu or popover, give the list a 10px lane on the bar's side (padding-right: 10px) and put the thumb in its middle, 6px from the highlight of the rows and 6px from the menu's edge, so the thumb never sits on a row's highlight.
+
+2. Follow the system setting
+- Measure, do not guess by platform: a hidden probe element with overflow: scroll; if offsetWidth - clientWidth &gt; 0 the system draws classic bars (&quot;Always&quot;), if 0 it draws overlay bars (&quot;When scrolling&quot;). Measure again on resize and when the window regains focus.
+- &quot;Always&quot;: the bar stays shown.
+- &quot;When scrolling&quot;: the bar is hidden at rest (opacity 0, still taking pointer events); it shows while the position changes, whoever changed it, while the pointer is over the hit zone and while dragging, and fades out 800ms after the last of these, over 200ms. Thumb at 30% here.
+- macOS &quot;Automatically based on mouse or trackpad&quot; reports one or the other depending on the device, so the measurement covers it. Most Windows browsers report classic bars, so the thin bar stays shown there. On Linux it depends on the desktop and the browser (GNOME's overlay bars, for one, are followed by Firefox but usually not by Chrome). Phones and tablets report overlay bars; see Touch in section 8.
+- The web cannot read the system setting itself, only what the browser does with it. Following that measurement keeps my bars in step with every other page in the same browser, even where the browser ignores the system's switch.
+
+3. Cap the thumb's length
+- When the content is only a little taller than the view, the thumb fills most of the track and reads as a heavy block. Cap its length at 40% of the track; the floor stays 32px.
+
+4. A sticky bar for wide content
+- A table or other wide block with its own horizontal scroll keeps its bar at its own bottom, out of view while the block is taller than the view. Make that bar position: sticky; bottom: 2px inside the vertical scroll area, so it stays at the bottom of the view while any of the block is in view.
+- While stuck over content, draw its thumb solid and light (an opaque light grey, #d6d6d6 on white, with a 2px ring of the surface colour) so text does not show through; back to the normal thumb when pointed at, dragged, or no longer stuck.
+
+5. Search matches on the track
+- With in-page search open, mark every match on the vertical track at its position: 12 x 4px, fully rounded, in the highlight colour, 1px from the edge; the current match in the stronger highlight colour; 16px wide on hover; a hit area of 5px around it.
+- Hover shows a card beside the track: the words around the match (about 30 characters before and 44 after, cut at word boundaries, with ... where cut), the match highlighted, and a small tag for where it is when that helps (&quot;Table header&quot;). No counters or &quot;Match 3 of 6&quot; line.
+- Click goes to that match: scroll it to 35% of the view over about 420ms and make it current in the search bar.
+
+6. Landmarks on the track
+For long views with a structure (a chat's turns, a document's headings, a feed's days):
+- One tick per landmark on the track: 8 x 3px, 14px from the edge, ink at 22%; the one being read (the last landmark above 30% of the view) at 55%.
+- Hidden at rest. They show when the pointer is over the hit zone or the thumb is dragged, fading in over 180ms, 30ms apart from the top.
+- Ticks near the pointer grow, like a dock: width 6 + 20 x k^1.6 px, k = max(0, 1 - |pointer y - tick y| / 100).
+- Hover shows a card beside the track: for a chat turn, the question and the start of the answer (whole sentences, at least 40 characters, two lines at most), plus a tag for what the answer holds (&quot;Table with 17 rows&quot;); for a heading, its title and first line. No numbering.
+- Click scrolls the landmark to 24px from the top.
+
+7. A position bubble for long grouped lists
+- While the thumb of a long list grouped by date, letter or category is dragged, show the group of the row beside the thumb's centre in a small dark pill beside the thumb (15px semibold, 9 x 14px padding), vertically centred on it. It follows the thumb and fades over 140ms when the drag ends.
+
+8. Cards, colour, platforms and accessibility
+- Hover cards: 330px wide, 16px padding, 18px radius, white with a 1px hairline and a soft shadow, placed 44px from the edge, centred on their mark and kept inside the view. They show at once; moving from one mark to the next replaces the content.
+- Colours: ink at the opacities above on light surfaces; on dark surfaces, the light ink at the same opacities. Match and landmark colours come from my tokens.
+- Windows high contrast (forced-colors: active): give the scrolling element its native bar back (scrollbar-width: auto) and hide the custom one.
+- Touch: there is no hover, so the pointer rules do not apply. Show the thumb only while scrolling, make it draggable with a larger hit area, or keep the native bar; drop hover cards.
+- Reduced motion: no fades or easing on the thumb, marks and ticks; show and hide at once.
+- Screen readers: the custom bar, marks, ticks and bubble are hidden; search results and landmarks stay reachable through my own search and navigation.
+
+9. Build
+- Web: one requestAnimationFrame loop for all visible scroll areas, reading scrollTop and sizes and writing transforms; ResizeObserver for size changes; stop when nothing is shown or moving.
+- Native apps: use the platform's own scroll indicators and the system setting (NSScroller's preferred style on macOS, UIScrollView indicators on iOS, Android's fading scrollbars); adapt sections 3 to 7 as overlays on them.
+
+10. Check
+- With the system set to Always and to When scrolling (and on Windows): no area loses width, bars show and hide as the setting says, and nothing under the hit zone is lost.
+- A view barely taller than its content: the thumb is at most 40% of the track.
+- A wide table taller than the view: its bar is reachable without scrolling to its bottom, and stuck it never makes text hard to read.
+- Search, landmarks and the bubble land where they point; dark mode, reduced motion, high contrast, touch and keyboard scrolling checked.</pre><small>@Kubai087 <a href="https://x.com/Kubai087/status/2133379998174388678">查看原文 ↗</a></small></section>
+  <section id="source"><h2>来源</h2><a class="film-origin" href="https://x.com/Kubai087/status/2133364050474016893">999 个小技巧 · 032：滚动条的六个设计细节 ↗</a><p>枯白 Kubai · @Kubai087 · 2026-12-17</p>
+  <small>已通过 FxTwitter 逐条读取原帖文本 · 整理于 2026-12-17</small></section></article></div>
+  <section class="film-related"><h2>相关笔记</h2><div><a href="/entries/content-overflow/"><span>内容溢出处理</span><small lang="en">Content overflow</small></a><a href="/entries/global-search/"><span>全局搜索</span><small lang="en">Global search</small></a><a href="/entries/drag-feedback/"><span>拖拽的反馈</span><small lang="en">Drag feedback</small></a></div></section><a class="film-next" href="/entries/nested-radius/">下一篇 · 嵌套圆角 →</a></main><div class="toast-message" role="status" aria-live="polite"></div></body></html>

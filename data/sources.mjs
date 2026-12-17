@@ -64,6 +64,11 @@ export const sources = {
   fixedActions: post("2131985783229939940", "2026-12-13", "进度变化时保持操作区稳定", {"retrievedAt": "2026-12-16", "originalCreator": "stefan", "originalCreatorUrl": "https://x.com/stefanmatar/status/2131847505117958478"}),
   shipDemo: post("2132694892182962198", "2026-12-15", "Vercel大会预告中的箱子碰撞效果", {"retrievedAt": "2026-12-16"}),
   s030: post("2132276886772269225", "2026-12-14", "999 个小技巧 · 030：流式文字入场", {episode: 30, retrievedAt: "2026-12-16"}),
+  s032: post("2133364050474016893", "2026-12-17", "999 个小技巧 · 032：滚动条的六个设计细节", {"retrievedAt": "2026-12-17", "episode": 32}),
+  spacingPrompt: post("2133017453211070658", "2026-12-16", "用间距变量表达信息分组", {"retrievedAt": "2026-12-17", "originalCreator": "Michael Filipiuk", "originalCreatorUrl": "https://x.com/MichaelFilipiuk/status/2111383736243859714"}),
+  typoraIcons: post("2133067206376513865", "2026-12-16", "Typora 中的蓝灰分层图标", {"retrievedAt": "2026-12-17", "originalCreator": "枯白 Kubai", "originalCreatorUrl": "https://x.com/Kubai087/status/2133034533486567518"}),
+  vitro: post("2133218681773764916", "2026-12-16", "用 Vitro 检查应用图标的图层和尺寸", {"retrievedAt": "2026-12-17", "originalCreator": "Hao", "originalCreatorUrl": "https://x.com/jhao941/status/2123470251967000776"}),
+  logoGrid: post("2133174622275441067", "2026-12-16", "用 Logo Grid 绘制标志", {"retrievedAt": "2026-12-17", "originalCreator": "Alex", "originalCreatorUrl": "https://x.com/alexmarin/status/2133166434423545879"}),
   s031: post("2132639274600222850", "2026-12-15", "999 个小技巧 · 031：智能体状态动效", {episode: 31, retrievedAt: "2026-12-15"}),
   s029: post("2130102559582933352", "2026-12-08", "999 个小技巧 · 029：内容溢出处理", {"retrievedAt": "2026-12-08", "episode": 29}),
   launcherIcon: post("2129825786463133802", "2026-12-07", "App 启动图标设计的九个误区", {"retrievedAt": "2026-12-08"}),
@@ -145,6 +150,7 @@ export const series = [
   { number: "029", title: "内容溢出处理", source: sources.s029, entries: ["content-overflow"] },
   { number: "030", title: "流式文字入场", source: sources.s030, entries: ["streaming-text"] },
   { number: "031", title: "智能体状态动效", source: sources.s031, entries: ["agent-loaders"] },
+  { number: "032", title: "滚动条设计", source: sources.s032, entries: ["scrollbars"] },
 ];
 
 export const coverage = {

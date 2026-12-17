@@ -13,6 +13,7 @@ ID: icon-simplification
 - [图片 · @Kubai087](https://x.com/Kubai087/status/2125378936158704001)
 - [图片 · @Kubai087](https://x.com/Kubai087/status/2125378936158704001)
 - [图片 · @Kubai087](https://x.com/Kubai087/status/2125378936158704001)
+- [视频 · @alexmarin](https://x.com/alexmarin/status/2133166434423545879)
 
 ## 解释（本站整理）
 原帖从 AI 生成图标出发，建议减少不必要的高光、阴影和纹理，用更简单的色阶建立主体。
@@ -49,8 +50,8 @@ ID: icon-simplification
 - 发布: 2026-10-29
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115674219602452656
-- 收录时间: 2026-12-16
+- 收录时间: 2026-12-17
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
-- 相关来源: https://x.com/Kubai087/status/2125378936158704001
+- 相关来源: https://x.com/Kubai087/status/2125378936158704001, https://x.com/Kubai087/status/2133174622275441067
 
 笔记解释由本站整理。

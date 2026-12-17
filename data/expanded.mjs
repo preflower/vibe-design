@@ -495,7 +495,7 @@ export const expandedEntries = [
     "category": "guideline",
     "visual": "semantic",
     "source": "icons",
-    "secondarySources": ["duotoneIcons", "folderMorph", "motionIcons", "iconFamilies", "salonIcons", "sidebarDemo"],
+    "secondarySources": ["duotoneIcons", "folderMorph", "motionIcons", "iconFamilies", "salonIcons", "sidebarDemo", "typoraIcons"],
     "tags": [
       "图标",
       "开关",
@@ -524,7 +524,7 @@ export const expandedEntries = [
     "category": "technique",
     "visual": "optical",
     "source": "iconsimple",
-    "secondarySources": ["musify"],
+    "secondarySources": ["musify", "logoGrid"],
     "tags": [
       "图标",
       "渐变",
@@ -785,7 +785,7 @@ export const expandedEntries = [
     related: ['semantic-truncation','hover-timing','layout-shift']
   },
   {
-    id: 'app-icon-design', topic: 'visual', title: '应用启动图标', english: 'App launcher icon', category: 'technique', visual: 'optical', source: 'launcherIcon', secondarySources: ['brandIcons','soundscapesIcon','anorha','cromma','rockshot'],
+    id: 'app-icon-design', topic: 'visual', title: '应用启动图标', english: 'App launcher icon', category: 'technique', visual: 'optical', source: 'launcherIcon', secondarySources: ['brandIcons','soundscapesIcon','anorha','cromma','rockshot','vitro'],
     tags: ['App 图标','品牌识别','构图','深色模式','Icon Composer'],
     summary: '把图标放回手机主屏，检查用户能否从一排应用中认出它。',
     definition: '启动图标是用户打开应用时寻找的视觉标记。它可以沿用品牌符号，也可以用角色或物件表达产品特点。画面里有多个元素时，要让其中一个先被看见。',
@@ -908,5 +908,15 @@ export const expandedEntries = [
     avoid: '把回弹当成刷新成功的信号，或让轻微的横向偏移打断上下滚动。',
     prompt: '检查移动端列表的侧滑操作与下拉刷新。说明触发区域、方向判断、松手阈值和取消方式，并为无法使用手势的人保留按钮入口。',
     related: ['drag-feedback','bottom-sheet','onboarding-flow']
+  },
+  {
+    id: 'scrollbars', topic: 'components', title: '滚动条设计', english: 'Scrollbar design', category: 'technique', visual: 'drag', source: 's032',
+    tags: ['侧栏','横向滚动','滑块','搜索标记','对话导航'],
+    summary: '让用户一眼看出滚到了哪里，也能从滚动条直接跳到某条搜索结果。',
+    definition: '轨道代表整段内容，滑块表示当前能看到的范围。长对话还可以在轨道上标出每轮提问或搜索命中的位置。用户把指针停在标记上就能预览上下文，点击后跳到原文。',
+    when: '侧栏菜单很长、宽表格必须滚到底才能横向拖动，或用户经常要在对话里找回前面的内容。',
+    steps: ['先保留系统的滚动行为和显示偏好。自定义滚动条出现时，检查旁边的文字是否被挤到下一行。','指针靠近时加宽滑块并显示轨道，拖动时加深滑块颜色。给短菜单的滑块设置长度上下限，既方便抓取，也留出移动空间。','把宽表格的横向滚动条放在可见区域底部。长对话按内容位置添加标记，检查窗口缩放和图片加载后点击还能否跳到正确段落。'],
+    avoid: '为了让界面更干净而隐藏所有滚动提示，或让只有鼠标悬停才能发现的标记成为唯一的导航入口。',
+    related: ['content-overflow','global-search','drag-feedback']
   }
 ];

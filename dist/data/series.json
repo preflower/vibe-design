@@ -659,6 +659,26 @@
       "entries": [
         "agent-loaders"
       ]
+    },
+    {
+      "number": "032",
+      "title": "滚动条设计",
+      "source": {
+        "id": "2133364050474016893",
+        "author": "枯白 Kubai",
+        "handle": "@Kubai087",
+        "title": "999 个小技巧 · 032：滚动条的六个设计细节",
+        "published": "2026-12-17",
+        "url": "https://x.com/Kubai087/status/2133364050474016893",
+        "retrievedAt": "2026-12-17",
+        "verification": "已通过 FxTwitter 逐条读取原帖文本",
+        "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2133364050474016893",
+        "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+        "episode": 32
+      },
+      "entries": [
+        "scrollbars"
+      ]
     }
   ]
 }
