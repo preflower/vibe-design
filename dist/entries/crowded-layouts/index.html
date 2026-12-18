@@ -1,0 +1,79 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><meta name="theme-color" content="#20211f"><title>复杂信息布局 · Vibe Design</title><meta name="description" content="让用户扫一眼任务卡片，就知道谁负责、进展如何、下一步能做什么。"><link rel="canonical" href="https://vibe-design.carefulgardenia8.chatgpt.site/entries/crowded-layouts/"><meta property="og:title" content="复杂信息布局 · Vibe Design"><meta property="og:description" content="让用户扫一眼任务卡片，就知道谁负责、进展如何、下一步能做什么。"><meta property="og:type" content="website"><meta property="og:locale" content="zh_CN"><link rel="icon" href="/vibe-design-icon.13c1b70dfd0ea346.png" type="image/png"><link rel="icon" media="(prefers-color-scheme: dark)" href="/vibe-design-icon-light.7a3f810820fac401.png" type="image/png"><link rel="stylesheet" href="/styles.192f65d80e7f3384.css"><link rel="stylesheet" href="/contact.8a435e7cb0c4a18d.css"><link rel="alternate" type="application/json" href="/data/entries.json" title="结构化知识库"><link rel="alternate" type="text/markdown" href="/llms-full.txt" title="完整 Markdown"><script type="module" src="/app.b03e80aac057ebe3.js"></script></head><body><a class="skip-link" href="#main">跳到正文</a><header class="site-header"><a class="brand" href="/" aria-label="Vibe Design 首页"><img class="brand-icon" src="/vibe-design-icon-light.7a3f810820fac401.png" width="28" height="28" alt=""><span>Vibe Design</span></a><nav aria-label="主导航"><a href="/" aria-current="page">首页</a><a href="/series/" >书籍</a><a href="/about/" >关于</a></nav><button class="global-search" type="button" aria-haspopup="dialog" aria-label="全站搜索"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="1.6"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button></header><dialog class="search-palette" aria-label="搜索设计笔记">
+      <div class="palette-bar"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="1.6"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><input id="search" type="text" role="combobox" aria-label="搜索设计笔记" aria-expanded="true" aria-controls="palette-results" aria-autocomplete="list" autocomplete="off" placeholder="搜索笔记、术语或关键词"><button type="button" class="palette-close" aria-label="关闭搜索">Esc</button></div>
+      <div id="palette-results" role="listbox" aria-label="匹配的笔记"></div><p class="palette-empty" hidden>没有找到匹配的笔记</p>
+      <div class="palette-help"><span role="status"></span><span>↑ ↓ 选择　↵ 打开</span></div>
+    </dialog><main class="film-note" id="main"><nav class="film-trail" aria-label="面包屑"><a href="/">设计笔记</a> / <a href="/?topic=layout">布局与排版</a></nav>
+  <section class="film-lead"><header class="film-title"><p class="film-id"><b>70</b> / 70 · 类型：设计技巧</p><h1>复杂信息布局</h1><i lang="en">Information grouping and hierarchy</i><p class="abstract">让用户扫一眼任务卡片，就知道谁负责、进展如何、下一步能做什么。</p>
+  <div class="film-tags"><a href="/?q=%E4%BF%A1%E6%81%AF%E5%B1%82%E7%BA%A7"># 信息层级</a><a href="/?q=%E5%88%86%E7%BB%84"># 分组</a><a href="/?q=%E4%BB%BB%E5%8A%A1%E5%8D%A1%E7%89%87"># 任务卡片</a><a href="/?q=%E4%BF%A1%E6%81%AF%E5%AF%86%E5%BA%A6"># 信息密度</a></div><a class="film-issue" href="/series/#issue-033">《999 个小技巧》第 033 期 ↗</a></header>
+  <div class="film-strip"><figure class="source-frame"><div class="media-window"><video controls playsinline preload="none" aria-label="999 个小技巧 · 033：复杂内容的四个布局技巧" poster="/assets/source-media/2133726438163374159-1.jpg?v=237cca9b28357d10"><source src="/assets/source-media/2133634409136066560.mp4?v=229c5587796f065e" type="video/mp4"></video></div><figcaption><span>原帖视频</span><span class="media-credit">@Kubai087 · <a href="https://x.com/Kubai087/status/2133726438163374159">查看来源帖 ↗</a></span></figcaption></figure></div></section>
+  <div class="film-reading"><aside><nav aria-label="本篇目录"><a href="#definition">概念与场景</a><a href="#practice">实践步骤</a><a href="#prompt">提示词</a><a href="#source">来源</a></nav><div class="film-formats"><a href="/entries/crowded-layouts/index.md">Markdown ↗</a><a href="/data/crowded-layouts.json">JSON ↗</a></div></aside>
+  <article><section id="definition"><h2>概念与场景</h2><p>一张任务卡可以把标题放在左上、状态放在右上，负责人和截止日期并排放在下方。每张卡都沿用这套位置，读者就能沿着同一列比较状态，无需逐行找标签。</p><h3>适用场景</h3><p>详情面板、看板或设置页里，字段和操作都齐全，用户却很难迅速找到目标。</p></section>
+  <section id="practice"><h2>实践步骤</h2><ol><li>先用留白分组。边界仍不清楚时，再依次尝试分割线、底色和外框。把外框留给可以单独操作的对象。</li><li>固定同类信息的位置。拿三张不同内容的卡片并排检查，确保标题换行后状态仍然好找。</li><li>把经常一起看的短字段排成一组，长描述独占一行。</li><li>成员用头像组，完成比例用进度条，可修改的状态用选择器。把高频操作放在显眼处，低频操作收进菜单。</li></ol><h3>常见误区</h3><p>给每个字段都套一层边框，或让所有操作按钮同样醒目，逼着用户从头读到尾。</p></section>
+  <section id="prompt"><div class="film-actions"><h2>作者原版提示词</h2><button type="button" data-copy="prompt-text">复制提示词</button></div><pre class="copy-prompt" id="prompt-text" tabindex="0">Arrange the crowded screens in my product: detail panels, list and board cards, settings pages, forms, toolbars and dialogs, wherever a dozen or more elements share a small area. The usual build writes every fact as a &quot;Label: value&quot; line, puts a box with a heading round every part and lines up every action as a button of the same weight: every element is there, but the reader cannot see the structure. Four principles fix it: groups are separated with the weakest means that works; things people look for by position keep a fixed place; short facts of one kind form blocks; and each piece of information takes the component that suits its kind. Nothing is removed: whatever is folded away stays one hover, click or menu away. Diagnose first, and change only what I approve.
+
+Work only on my product, with what it already has. This is a change to my code, not a demo, a redesign or a new system:
+- Fix things where they are built: in my shared components, layout primitives and tokens first (panel, card, list row, property list, toolbar, section, divider), so every use gets the fix, then in the screens that build their own.
+- Use my own components, icons, menus, avatars, tooltips and design tokens. Use the platform (CSS grid, subgrid, container queries) before adding code.
+- Do not add a dependency or a new component library unless I ask. Do not change copy, data or features; change where things sit, how they are grouped and how groups are separated.
+
+0. Read the product first
+Find the densest screens: detail panels and drawers, list and board cards, table rows with many fields, settings and profile pages, dashboard cards, forms, headers and toolbars, dialogs. For each, list every element (title, IDs, status, owner, members, dates, tags, counts, progress, description, files, actions, meta) and note:
+- where it sits now;
+- which facts are written as &quot;Label: value&quot; lines, one to a row;
+- how many buttons share one weight, and where the main action is;
+- how the parts are separated: boxes, boxes in boxes, lines, fills, headings that only label a box.
+Tell me in a few lines what you found.
+
+1. Separate groups, lightest first
+Space, a line, a fill and a border separate with rising strength and rising noise. Separation carries no information of its own, so use the smallest difference that is still seen.
+- Space: the gap between groups is clearly larger than the gap inside a group, about twice. This is the default.
+- Line: a 1px hairline between items of one group; where items have icons, it starts at the text. No heavier line between groups.
+- Fill: a pale fill for one group that must stand apart (a properties block, a sidebar section, a settings group). Lines may sit inside it; no border round it. The text inside keeps the panel's left edge: pull the fill out by its own padding.
+- Border: only round things that are objects on their own: inputs, selectable or draggable cards, files, popovers.
+- One kind of separation per area, never a box in a box. Drop headings whose only job is to name a box when the content says what it is; keep quiet headings where the content needs one.
+- Lists: rows divided by lines, with a fill for the chosen row, rather than a bordered card for every row, unless the cards are dragged or picked as objects.
+Nested containers keep their corners concentric: the inner radius is the outer radius minus the gap between them (a round control sits in a corner as a circle of that radius). A piece set at least a corner radius in from the edge is free of this.
+
+2. Give fixed things fixed places
+People find what they use often by where it is, not by reading. Once a place carries a meaning, the label that said it becomes noise. Corners are the easiest places to remember.
+- In a card or list row: what it is top left (the title), how it stands top right (status, priority), its owner or next action bottom right, its date and ID bottom left.
+- In a panel, drawer or dialog: the ID or breadcrumb top left, the tools and close top right, the one main action bottom right in a footer that stays put.
+- The same thing goes in the same place on every screen. Then drop &quot;Status:&quot;-style prefixes wherever the value says what it is; keep a label only where the value alone is ambiguous.
+
+3. Group short facts into blocks
+People scan in groups, not single elements: items close together read as one group, so fourteen lines become three units once grouped.
+- Short facts of one kind that are read together (status, priority, owner, members, dates, progress, amounts) join one block: two or three columns, label above value, columns aligned, no box inside the block. Facts scattered over a row of tags, a list of lines and the footer move into it.
+- Long text (descriptions, notes) always gets a full row. Files, images and linked items sit side by side as tiles.
+- The block drops to two columns, then one, as its container narrows (container queries), instead of cutting text.
+
+4. Match each component to the kind of information
+The same fact can be text, a graphic or a control. Pick by its kind: a set of people, a ratio, a state that can change, a long collection. Rank actions by how often they are used.
+- a list of people: an avatar stack with +N, the names on hover;
+- progress written out: a short bar with &quot;6 of 10&quot;;
+- a status as text plus an Edit button: a select or menu that shows the status and changes it;
+- many coloured tags: the first few, in a neutral colour, then +N;
+- a row of equal buttons: one main button, two or three icon buttons for frequent actions (each with a tooltip and an accessible name), and a More menu for the rest; destructive actions in the menu keep their confirmation;
+- a &quot;View details&quot; button on a card: the whole card is the link;
+- Edit buttons for single fields: fields that edit in place, where my product supports it.
+Every piece of information stays reachable: by hover, click, menu or detail page, and for keyboard and screen readers.
+
+5. Smaller alignment rules on the same screens
+- Text of different sizes in one row (a price and its unit, a figure and its change, a title and a &quot;View all&quot; link) aligns on the baseline (align-items: baseline), not the top or the centre.
+- Tables: text columns align left; number columns align right with tabular figures and the same number of decimals; each header follows its column; never centre a whole table.
+- Cards side by side are the same height with their buttons pinned to the bottom; use subgrid where their rows must line up.
+- Centre only one or two short lines (empty states, button labels); body text and lists align left. A play triangle moves right by about a sixth of its width to look centred.
+
+6. The report
+Before changing anything, give me one table, one row per screen:
+| Screen | Elements | Separation now -&gt; proposed | Fixed places | Blocks | Components | Shared or local |
+Then list the shared changes (in which components, layout primitives or tokens) separately from the per-screen ones, and say what each shared change also fixes elsewhere. Ask me which rows to change, and change only those.
+
+7. Check the result
+- Every element is still there, or one hover, click or menu away; keyboard and screen readers reach all of it.
+- The same things sit in the same corners on every screen; each panel has one main action.
+- At the narrowest width, blocks drop columns and nothing is cut.
+- No box sits in a box; count the borders before and after.
+- Dark mode keeps the fills and lines visible; right-to-left languages mirror the corners.</pre><small>@Kubai087 <a href="https://vibedesign.tips/zh/033-crowded-layouts/index.md">查看原文 ↗</a></small></section>
+  <section id="source"><h2>来源</h2><a class="film-origin" href="https://x.com/Kubai087/status/2133726438163374159">999 个小技巧 · 033：复杂内容的四个布局技巧 ↗</a><p>枯白 Kubai · @Kubai087 · 2026-12-18</p>
+  <small>已通过 FxTwitter 逐条读取原帖文本 · 整理于 2026-12-18</small></section></article></div>
+  <section class="film-related"><h2>相关笔记</h2><div><a href="/entries/spacing-scale/"><span>间距体系</span><small lang="en">Spacing scale</small></a><a href="/entries/alignment/"><span>对齐的秩序</span><small lang="en">Alignment</small></a><a href="/entries/semantic-components/"><span>按语义选组件</span><small lang="en">Semantic components</small></a></div></section><a class="film-next" href="/entries/nested-radius/">下一篇 · 嵌套圆角 →</a></main><div class="toast-message" role="status" aria-live="polite"></div></body></html>

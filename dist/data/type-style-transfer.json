@@ -1,0 +1,48 @@
+{
+  "id": "type-style-transfer",
+  "topic": "visual",
+  "title": "字形风格迁移",
+  "english": "Font style transfer",
+  "category": "technique",
+  "visual": "type",
+  "source": {
+    "id": "2133414305576177875",
+    "author": "枯白 Kubai",
+    "handle": "@Kubai087",
+    "title": "从单张参考图生成一组字形",
+    "published": "2026-12-17",
+    "url": "https://x.com/Kubai087/status/2133414305576177875",
+    "retrievedAt": "2026-12-18",
+    "verification": "已通过 FxTwitter 逐条读取原帖文本",
+    "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2133414305576177875",
+    "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。"
+  },
+  "tags": [
+    "字体设计",
+    "标题字",
+    "参考图",
+    "Mixfont"
+  ],
+  "summary": "从参考图提取笔画特征，用在另一组文字上，让新标题保留原来的视觉风格。",
+  "definition": "演示里，英文样字的空心轮廓和立体侧面出现在了「春风拂面」这组汉字上。换成手写体参考图后，同一组字又呈现出倾斜、连笔的效果。",
+  "when": "做活动页标题或海报时，已有喜欢的字样，需要换成自己的文案。",
+  "steps": [
+    "选一张笔画清楚、背景简单且有权使用的参考图，先找出最有辨识度的特征。",
+    "用实际标题做小样，同时放入笔画疏密不同的字，检查描边和投影有没有堵住字内空隙。",
+    "放回手机页面看最终尺寸。逐字校对，留意缺笔、错字和标点位置。"
+  ],
+  "avoid": "只看几个大字的效果就把生成结果当作完整字库，直接用于小字号正文。",
+  "prompt": "参考我提供的字样，为活动标题生成一组字形。保留笔画粗细、转角和投影方向，优先保证每个汉字的结构正确。分别展示原尺寸和手机端实际大小的效果。",
+  "related": [
+    "typography-scale",
+    "mixed-typesetting",
+    "brand-moodboard"
+  ],
+  "number": "69",
+  "contentType": "editorial-explanation",
+  "promptAuthor": "vibe-design",
+  "promptKind": "editorial",
+  "promptSourceUrls": [],
+  "episode": null,
+  "secondarySources": []
+}

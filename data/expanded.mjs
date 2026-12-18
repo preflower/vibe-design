@@ -604,7 +604,7 @@ export const expandedEntries = [
   },
   {
     id: 'choice-controls', topic: 'system', title: '选择控件的取舍', english: 'Choice controls', category: 'guideline', visual: 'semantic',
-    source: 's020', tags: ['表单','开关','复选框','单选','下拉菜单','分段选择'],
+    source: 's020', secondarySources: ['switchTiming'], tags: ['表单','开关','复选框','单选','下拉菜单','分段选择'],
     summary: '先看选择何时生效，再看它是设置一个值，还是执行一个动作。',
     definition: '在设置里拨动「允许通知」，用户预期它立即生效。表单里的订阅选项则可能要等保存后才生效。两者都只有选与不选两种状态，提交时机决定了控件给人的承诺。',
     when: '审查设置页、填写后统一提交的表单，以及工具栏里的下拉入口时。',
@@ -785,7 +785,7 @@ export const expandedEntries = [
     related: ['semantic-truncation','hover-timing','layout-shift']
   },
   {
-    id: 'app-icon-design', topic: 'visual', title: '应用启动图标', english: 'App launcher icon', category: 'technique', visual: 'optical', source: 'launcherIcon', secondarySources: ['brandIcons','soundscapesIcon','anorha','cromma','rockshot','vitro'],
+    id: 'app-icon-design', topic: 'visual', title: '应用启动图标', english: 'App launcher icon', category: 'technique', visual: 'optical', source: 'launcherIcon', secondarySources: ['brandIcons','soundscapesIcon','anorha','cromma','rockshot','vitro','moleIcon'],
     tags: ['App 图标','品牌识别','构图','深色模式','Icon Composer'],
     summary: '把图标放回手机主屏，检查用户能否从一排应用中认出它。',
     definition: '启动图标是用户打开应用时寻找的视觉标记。它可以沿用品牌符号，也可以用角色或物件表达产品特点。画面里有多个元素时，要让其中一个先被看见。',
@@ -918,5 +918,26 @@ export const expandedEntries = [
     steps: ['先保留系统的滚动行为和显示偏好。自定义滚动条出现时，检查旁边的文字是否被挤到下一行。','指针靠近时加宽滑块并显示轨道，拖动时加深滑块颜色。给短菜单的滑块设置长度上下限，既方便抓取，也留出移动空间。','把宽表格的横向滚动条放在可见区域底部。长对话按内容位置添加标记，检查窗口缩放和图片加载后点击还能否跳到正确段落。'],
     avoid: '为了让界面更干净而隐藏所有滚动提示，或让只有鼠标悬停才能发现的标记成为唯一的导航入口。',
     related: ['content-overflow','global-search','drag-feedback']
+  },
+  {
+    id: 'type-style-transfer', topic: 'visual', title: '字形风格迁移', english: 'Font style transfer', category: 'technique', visual: 'type', source: 'mixfont',
+    tags: ['字体设计','标题字','参考图','Mixfont'],
+    summary: '从参考图提取笔画特征，用在另一组文字上，让新标题保留原来的视觉风格。',
+    definition: '演示里，英文样字的空心轮廓和立体侧面出现在了「春风拂面」这组汉字上。换成手写体参考图后，同一组字又呈现出倾斜、连笔的效果。',
+    when: '做活动页标题或海报时，已有喜欢的字样，需要换成自己的文案。',
+    steps: ['选一张笔画清楚、背景简单且有权使用的参考图，先找出最有辨识度的特征。','用实际标题做小样，同时放入笔画疏密不同的字，检查描边和投影有没有堵住字内空隙。','放回手机页面看最终尺寸。逐字校对，留意缺笔、错字和标点位置。'],
+    avoid: '只看几个大字的效果就把生成结果当作完整字库，直接用于小字号正文。',
+    prompt: '参考我提供的字样，为活动标题生成一组字形。保留笔画粗细、转角和投影方向，优先保证每个汉字的结构正确。分别展示原尺寸和手机端实际大小的效果。',
+    related: ['typography-scale','mixed-typesetting','brand-moodboard']
+  },
+  {
+    id: 'crowded-layouts', topic: 'layout', title: '复杂信息布局', english: 'Information grouping and hierarchy', category: 'technique', visual: 'alignment', source: 's033',
+    tags: ['信息层级','分组','任务卡片','信息密度'],
+    summary: '让用户扫一眼任务卡片，就知道谁负责、进展如何、下一步能做什么。',
+    definition: '一张任务卡可以把标题放在左上、状态放在右上，负责人和截止日期并排放在下方。每张卡都沿用这套位置，读者就能沿着同一列比较状态，无需逐行找标签。',
+    when: '详情面板、看板或设置页里，字段和操作都齐全，用户却很难迅速找到目标。',
+    steps: ['先用留白分组。边界仍不清楚时，再依次尝试分割线、底色和外框。把外框留给可以单独操作的对象。','固定同类信息的位置。拿三张不同内容的卡片并排检查，确保标题换行后状态仍然好找。','把经常一起看的短字段排成一组，长描述独占一行。','成员用头像组，完成比例用进度条，可修改的状态用选择器。把高频操作放在显眼处，低频操作收进菜单。'],
+    avoid: '给每个字段都套一层边框，或让所有操作按钮同样醒目，逼着用户从头读到尾。',
+    related: ['spacing-scale','alignment','semantic-components']
   }
 ];

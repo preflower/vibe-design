@@ -37,7 +37,7 @@ ID: spacing-scale
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2133017453211070658
 - 案例原作者: Michael Filipiuk
 - 案例原帖: https://x.com/MichaelFilipiuk/status/2111383736243859714
-- 收录时间: 2026-12-17
+- 收录时间: 2026-12-18
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2121615225816494303
 

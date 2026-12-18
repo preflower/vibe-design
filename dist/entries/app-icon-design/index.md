@@ -25,6 +25,7 @@ ID: app-icon-design
 - [图片 · @Kubai087](https://x.com/Kubai087/status/2132474139722326490)
 - [视频 · @Kubai087](https://x.com/Kubai087/status/2133218681773764916)
 - [视频 · @jhao941](https://x.com/jhao941/status/2123470251967000776)
+- [图片 · @HiTw93](https://x.com/HiTw93/status/2133509703821099179)
 
 ## 解释（本站整理）
 启动图标是用户打开应用时寻找的视觉标记。它可以沿用品牌符号，也可以用角色或物件表达产品特点。画面里有多个元素时，要让其中一个先被看见。
@@ -90,8 +91,8 @@ ID: app-icon-design
 - 发布: 2026-12-07
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2129825786463133802
-- 收录时间: 2026-12-17
+- 收录时间: 2026-12-18
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
-- 相关来源: https://x.com/Kubai087/status/2129910716257951820, https://x.com/Kubai087/status/2130119142300922164, https://x.com/Kubai087/status/2130822306545201487, https://x.com/Kubai087/status/2130541169348403295, https://x.com/Kubai087/status/2132474139722326490, https://x.com/Kubai087/status/2133218681773764916
+- 相关来源: https://x.com/Kubai087/status/2129910716257951820, https://x.com/Kubai087/status/2130119142300922164, https://x.com/Kubai087/status/2130822306545201487, https://x.com/Kubai087/status/2130541169348403295, https://x.com/Kubai087/status/2132474139722326490, https://x.com/Kubai087/status/2133218681773764916, https://x.com/Kubai087/status/2133517152472973714
 
 笔记解释由本站整理。

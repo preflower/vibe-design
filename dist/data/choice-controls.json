@@ -18,6 +18,22 @@
     "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
     "episode": 20
   },
+  "secondarySources": [
+    {
+      "id": "2133522657467564444",
+      "author": "枯白 Kubai",
+      "handle": "@Kubai087",
+      "title": "开关与复选框的生效时机",
+      "published": "2026-12-17",
+      "url": "https://x.com/Kubai087/status/2133522657467564444",
+      "retrievedAt": "2026-12-18",
+      "verification": "已通过 FxTwitter 逐条读取原帖文本",
+      "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2133522657467564444",
+      "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+      "originalCreator": "Faizal",
+      "originalCreatorUrl": "https://x.com/FaizalSukaimi/status/2132814817530683433"
+    }
+  ],
   "tags": [
     "表单",
     "开关",
@@ -49,6 +65,5 @@
   "promptSourceUrls": [
     "https://x.com/Kubai087/status/2123219668165140511"
   ],
-  "episode": "020",
-  "secondarySources": []
+  "episode": "020"
 }

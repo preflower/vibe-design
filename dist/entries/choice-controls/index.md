@@ -8,6 +8,7 @@ ID: choice-controls
 
 ## 来源媒体
 - [视频 · @Kubai087](https://x.com/Kubai087/status/2123217190052827633)
+- [视频 · @FaizalSukaimi](https://x.com/FaizalSukaimi/status/2132814817530683433)
 
 ## 解释（本站整理）
 在设置里拨动「允许通知」，用户预期它立即生效。表单里的订阅选项则可能要等保存后才生效。两者都只有选与不选两种状态，提交时机决定了控件给人的承诺。
@@ -66,7 +67,8 @@ Use my components, or the platform's own controls when I have none. Keep the val
 - 发布: 2026-11-19
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2123217190052827633
-- 收录时间: 2026-12-17
+- 收录时间: 2026-12-18
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
+- 相关来源: https://x.com/Kubai087/status/2133522657467564444
 
 笔记解释由本站整理。
