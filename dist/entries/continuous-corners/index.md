@@ -12,6 +12,7 @@ ID: continuous-corners
 - [图片 · @MarkFonts](https://x.com/MarkFonts/status/2124304805006897439)
 - [图片 · @MarkFonts](https://x.com/MarkFonts/status/2124304805006897439)
 - [图片 · @MarkFonts](https://x.com/MarkFonts/status/2124304805006897439)
+- [图片 · @rsms](https://x.com/rsms/status/2133739294540144934)
 
 ## 解释（本站整理）
 普通圆角由直线接圆弧，连接处的曲率会发生跳变。连续圆角通过不同的曲线形状缓和这个变化。超椭圆是构建这类柔和轮廓的一种方法，并不代表任意参数都具备相同效果。
@@ -58,8 +59,8 @@ When done, list every radius you changed as "element: old -> new".
 - 发布: 2026-10-28
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115469767650021796
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
-- 相关来源: https://x.com/Kubai087/status/2124738096772288883
+- 相关来源: https://x.com/Kubai087/status/2124738096772288883, https://x.com/Kubai087/status/2133751410458333551
 
 笔记解释由本站整理。

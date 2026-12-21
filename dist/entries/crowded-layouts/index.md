@@ -91,6 +91,8 @@ Then list the shared changes (in which components, layout primitives or tokens) 
 - No box sits in a box; count the borders before and after.
 - Dark mode keeps the fills and lines visible; right-to-left languages mirror the corners.
 
+提示词原文：https://x.com/Kubai087/status/2133730931458629696
+
 提示词原文：https://vibedesign.tips/zh/033-crowded-layouts/index.md
 
 ## 来源
@@ -99,7 +101,7 @@ Then list the shared changes (in which components, layout primitives or tokens) 
 - 发布: 2026-12-18
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2133726438163374159
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。

@@ -817,10 +817,10 @@ export const expandedEntries = [
     related: ['brand-moodboard','parallel-design','skeuomorphism']
   },
   {
-    id: 'control-hover', topic: 'components', title: '控件悬停联动', english: 'Parent hover trigger', category: 'technique', visual: 'semantic', source: 'autoHover',
+    id: 'control-hover', topic: 'components', title: '控件悬停联动', english: 'Parent hover trigger', category: 'technique', visual: 'semantic', source: 'autoHover', secondarySources: ['projectWall'],
     tags: ['图标动效','按钮','悬停','菜单'],
     summary: '鼠标移到按钮的文字或留白上，旁边的图标也能播放动效。',
-    definition: '把图标的播放条件绑定到所属控件。比如一整行都能打开文件夹，光标进入这一行时，文件夹图标就可以展开。移到同一行的文字上时，动画继续播放。',
+    definition: '把图标的播放条件绑定到所属控件。比如一整行都能打开文件夹，光标进入这一行时，文件夹图标就可以展开。移到同一行的文字上时，动画继续播放。Kubai Icons 的项目墙把联动范围扩展到了整组图标。悬停项目标志时，该项目使用的图标会亮起，并切换到对应风格。',
     when: '按钮、链接或菜单项里有小图标，用户常把鼠标移到文字上操作时。',
     steps: ['找到真正接收点击的控件，让它负责触发动效。','使用 Kubai Icons 时可设置 trigger="auto"，让图标寻找最近的按钮、链接或菜单项。','测试从图标移到文字、移出控件和禁用三种情况，检查动画是否重复触发。'],
     avoid: '把触发范围扩大到整个工具栏，导致多个无关图标一起播放。',
@@ -939,5 +939,36 @@ export const expandedEntries = [
     steps: ['先用留白分组。边界仍不清楚时，再依次尝试分割线、底色和外框。把外框留给可以单独操作的对象。','固定同类信息的位置。拿三张不同内容的卡片并排检查，确保标题换行后状态仍然好找。','把经常一起看的短字段排成一组，长描述独占一行。','成员用头像组，完成比例用进度条，可修改的状态用选择器。把高频操作放在显眼处，低频操作收进菜单。'],
     avoid: '给每个字段都套一层边框，或让所有操作按钮同样醒目，逼着用户从头读到尾。',
     related: ['spacing-scale','alignment','semantic-components']
+  },
+  {
+    id: 'proximity', topic: 'layout', title: '亲密性原则', english: 'Proximity', category: 'guideline', visual: 'spacing', source: 'proximity', secondarySources: ['spacingPrompt'],
+    tags: ['格式塔','分组','间距','表单'],
+    summary: '把相关元素放得更近，让用户看出一句说明属于哪个输入框。',
+    definition: '人会自然地把距离近的元素看成一组。比如密码框下的格式说明，如果离下一个字段的标题更近，就容易被误读为下一项的要求。',
+    when: '表单、设置页或卡片里，每一行都对齐了，读起来却分不清哪些内容属于同一组。',
+    steps: ['按任务圈出需要一起看的内容，例如标签、输入框和校验提示。','先试着让组内相隔 8px、相邻字段相隔 16px，再按现有间距规范调整。','隐藏分隔线，换成长文案并触发错误提示，检查换行后还能否一眼看出归属。'],
+    avoid: '把所有间隔都设成同一个值，让标签和上下两个输入框一样近。',
+    related: ['spacing-scale','crowded-layouts','alignment']
+  },
+  {
+    id: 'oil-pastel-icons', topic: 'visual', title: '油画棒风格图标', english: 'Oil pastel icons', category: 'style', visual: 'optical', source: 'pastel',
+    tags: ['手绘','颗粒','笔触','图标风格'],
+    summary: '用略有起伏的轮廓和断续的颗粒，保留油画棒划过纸面的笔触。',
+    definition: '看示例里的咖啡杯。杯身只用几笔勾出，笔画边缘粗糙，颜色里透出细小的纸白。辨认杯子靠的是杯口、杯身和把手的比例。',
+    when: '给食谱、手账或活动页画一组轻松的分类图标，希望它们看起来出自同一支笔。',
+    steps: ['先用单色画出最容易识别的轮廓，在实际尺寸下检查。','给整套图标约定相近的笔宽、颗粒密度和色板，再让笔画转角和收尾略有变化。','把图标和标签并排预览。缩小后若把手或留白消失，先减少内部纹理。'],
+    avoid: '给细小图形叠太多噪点，缩小后只剩一团色块。',
+    prompt: '为我的分类画一套油画棒风格图标。使用同一套色板和相近的笔宽，让边缘带少量纸张颗粒，保留物体最容易辨认的轮廓。按实际展示尺寸排成一行检查。',
+    related: ['icon-simplification','icon-states','app-icon-design']
+  },
+  {
+    id: 'layered-wave-light', topic: 'motion', title: '分层波形光', english: 'Layered wave lighting', category: 'technique', visual: 'halo', source: 's034',
+    tags: ['卡片','悬停','边缘光','像素抖动','高光'],
+    summary: '指针移入卡片后，宽色带在底层缓慢移动，细亮点沿边缘掠过。',
+    definition: '把光拆成几层，就能分别控制它们的宽度、速度和亮度。深色底光铺出范围，两种色相沿边缘交替出现，窄高光和白色亮边勾出轮廓。像素格的疏密随光强变化。',
+    when: '想突出指针所在的功能卡片，同时让用户能读清卡片里的文字。',
+    steps: ['先在卡片内部沿边缘铺一层宽而暗的底光，给文字留出低亮度区域。','分别调整色带和高光的移动速度。暂时关闭其他层，确认每层单独播放时没有跳变。','最后加白色边光和少量像素颗粒。测试快速移入移出、键盘聚焦和减少动态效果模式，保留静态焦点轮廓。'],
+    avoid: '所有光层一起变亮，盖住文字，或让整排卡片同时闪动。',
+    related: ['bento-grid','ordered-dither','control-hover']
   }
 ];

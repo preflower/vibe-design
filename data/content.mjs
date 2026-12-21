@@ -3,7 +3,7 @@ import { expandedEntries } from './expanded.mjs';
 import { sources, series } from './sources.mjs';
 export { sources, series, coverage } from './sources.mjs';
 
-export const updated = '2026-12-18';
+export const updated = '2026-12-21';
 export const origin = 'https://vibe-design.carefulgardenia8.chatgpt.site';
 export const topics = { all:'全部内容', layout:'布局与排版', visual:'视觉表现', components:'交互模式', feedback:'交互反馈', motion:'动效设计', system:'设计系统与规范' };
 export const topicHints = {
@@ -47,7 +47,7 @@ export const entries = [
     related: ['holographic','design-tokens']
   },
   {
-    id: 'continuous-corners', topic: 'system', title: '连续圆角', english: 'Continuous corners', category: 'guideline', visual: 'corners', source: 's004', secondarySources: ['cornerCurve'], tags: ['超椭圆','CSS','形状'],
+    id: 'continuous-corners', topic: 'system', title: '连续圆角', english: 'Continuous corners', category: 'guideline', visual: 'corners', source: 's004', secondarySources: ['cornerCurve','nativeCorners'], tags: ['超椭圆','CSS','形状'],
     summary: '在设计规范里约定哪些组件使用连续圆角，让同类组件在各页面保持相同的轮廓。',
     definition: '普通圆角由直线接圆弧，连接处的曲率会发生跳变。连续圆角通过不同的曲线形状缓和这个变化。超椭圆是构建这类柔和轮廓的一种方法，并不代表任意参数都具备相同效果。',
     when: '应用图标、大型面板和需要柔和轮廓的容器。',

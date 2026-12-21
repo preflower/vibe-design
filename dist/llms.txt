@@ -1,6 +1,6 @@
 # Vibe Design
 
-> 给用户与 AI 的静态设计知识库。70 条笔记，选题来自 111 篇公开帖子。
+> 给用户与 AI 的静态设计知识库。73 条笔记，选题来自 116 篇公开帖子。
 
 ## 阅读约定
 - 正文是本站解释，非原帖逐字摘录。
@@ -87,3 +87,6 @@
 - [滚动条设计 / Scrollbar design](https://vibe-design.carefulgardenia8.chatgpt.site/entries/scrollbars/index.md): 让用户一眼看出滚到了哪里，也能从滚动条直接跳到某条搜索结果。
 - [字形风格迁移 / Font style transfer](https://vibe-design.carefulgardenia8.chatgpt.site/entries/type-style-transfer/index.md): 从参考图提取笔画特征，用在另一组文字上，让新标题保留原来的视觉风格。
 - [复杂信息布局 / Information grouping and hierarchy](https://vibe-design.carefulgardenia8.chatgpt.site/entries/crowded-layouts/index.md): 让用户扫一眼任务卡片，就知道谁负责、进展如何、下一步能做什么。
+- [亲密性原则 / Proximity](https://vibe-design.carefulgardenia8.chatgpt.site/entries/proximity/index.md): 把相关元素放得更近，让用户看出一句说明属于哪个输入框。
+- [油画棒风格图标 / Oil pastel icons](https://vibe-design.carefulgardenia8.chatgpt.site/entries/oil-pastel-icons/index.md): 用略有起伏的轮廓和断续的颗粒，保留油画棒划过纸面的笔触。
+- [分层波形光 / Layered wave lighting](https://vibe-design.carefulgardenia8.chatgpt.site/entries/layered-wave-light/index.md): 指针移入卡片后，宽色带在底层缓慢移动，细亮点沿边缘掠过。

@@ -64,6 +64,11 @@ export const sources = {
   fixedActions: post("2131985783229939940", "2026-12-13", "进度变化时保持操作区稳定", {"retrievedAt": "2026-12-16", "originalCreator": "stefan", "originalCreatorUrl": "https://x.com/stefanmatar/status/2131847505117958478"}),
   shipDemo: post("2132694892182962198", "2026-12-15", "Vercel大会预告中的箱子碰撞效果", {"retrievedAt": "2026-12-16"}),
   s030: post("2132276886772269225", "2026-12-14", "999 个小技巧 · 030：流式文字入场", {episode: 30, retrievedAt: "2026-12-16"}),
+  s034: post("2134813601856647361", "2026-12-21", "999 个小技巧 · 034：分层波形光", {"retrievedAt": "2026-12-21", "episode": 34}),
+  proximity: post("2134630944426561579", "2026-12-20", "用亲密性原则组织页面元素", {"retrievedAt": "2026-12-21", "originalCreator": "LerSent", "originalCreatorUrl": "https://x.com/LerSentAI/status/2134523634383302806", "promptAuthor": "@LerSentAI"}),
+  pastel: post("2134251202607300642", "2026-12-19", "油画棒风格图标", {"retrievedAt": "2026-12-21", "originalCreator": "敦本 Dunben", "originalCreatorUrl": "https://x.com/DunbenVisual/status/2133790613036474598"}),
+  projectWall: post("2134158017566503390", "2026-12-19", "悬停项目标志时高亮对应图标", {"retrievedAt": "2026-12-21"}),
+  nativeCorners: post("2133751410458333551", "2026-12-18", "连续圆角的原生实现示例", {"retrievedAt": "2026-12-21", "originalCreator": "Rasmus Andersson", "originalCreatorUrl": "https://x.com/rsms/status/2133739294540144934"}),
   s033: post("2133726438163374159", "2026-12-18", "999 个小技巧 · 033：复杂内容的四个布局技巧", {"retrievedAt": "2026-12-18", "episode": 33}),
   switchTiming: post("2133522657467564444", "2026-12-17", "开关与复选框的生效时机", {"retrievedAt": "2026-12-18", "originalCreator": "Faizal", "originalCreatorUrl": "https://x.com/FaizalSukaimi/status/2132814817530683433"}),
   moleIcon: post("2133517152472973714", "2026-12-17", "浅色应用图标的造型与配色", {"retrievedAt": "2026-12-18", "originalCreator": "Tw93", "originalCreatorUrl": "https://x.com/HiTw93/status/2133509703821099179"}),
@@ -156,6 +161,7 @@ export const series = [
   { number: "031", title: "智能体状态动效", source: sources.s031, entries: ["agent-loaders"] },
   { number: "032", title: "滚动条设计", source: sources.s032, entries: ["scrollbars"] },
   { number: "033", title: "复杂信息布局", source: sources.s033, entries: ["crowded-layouts"] },
+  { number: "034", title: "分层波形光", source: sources.s034, entries: ["layered-wave-light"] },
 ];
 
 export const coverage = {

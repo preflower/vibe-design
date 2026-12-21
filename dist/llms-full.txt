@@ -1,6 +1,6 @@
 # Vibe Design 完整设计笔记
 
-整理时间: 2026-12-18
+整理时间: 2026-12-21
 
 解释由本站编写。提示词作者按条标注。每条保留原帖与读取方式。请结合项目语义使用，不要将本文当作作者逐字表述。
 
@@ -60,7 +60,7 @@ When done, list every radius you changed as "element: old -> new".
 - 发布: 2026-10-28
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115469767650021796
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2126693747945873881
 
@@ -122,7 +122,7 @@ Design Token 是具有名字的设计决策，例如 surface、text-muted、spac
 - 发布: 2026-11-14
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2121615225816494303
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2123266417671958600
 
@@ -168,7 +168,7 @@ ID: skeuomorphism
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2118582684008251830
 - 案例原作者: Levi Kline (@levibkline)
 - 案例原帖: https://x.com/levibkline/status/2118371924594348505
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2127944923852988685
 
@@ -190,6 +190,7 @@ ID: continuous-corners
 - [图片 · @MarkFonts](https://x.com/MarkFonts/status/2124304805006897439)
 - [图片 · @MarkFonts](https://x.com/MarkFonts/status/2124304805006897439)
 - [图片 · @MarkFonts](https://x.com/MarkFonts/status/2124304805006897439)
+- [图片 · @rsms](https://x.com/rsms/status/2133739294540144934)
 
 ## 解释（本站整理）
 普通圆角由直线接圆弧，连接处的曲率会发生跳变。连续圆角通过不同的曲线形状缓和这个变化。超椭圆是构建这类柔和轮廓的一种方法，并不代表任意参数都具备相同效果。
@@ -236,9 +237,9 @@ When done, list every radius you changed as "element: old -> new".
 - 发布: 2026-10-28
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115469767650021796
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
-- 相关来源: https://x.com/Kubai087/status/2124738096772288883
+- 相关来源: https://x.com/Kubai087/status/2124738096772288883, https://x.com/Kubai087/status/2133751410458333551
 
 笔记解释由本站整理。
 
@@ -283,7 +284,7 @@ ID: spacing-scale
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2133017453211070658
 - 案例原作者: Michael Filipiuk
 - 案例原帖: https://x.com/MichaelFilipiuk/status/2111383736243859714
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2121615225816494303
 
@@ -393,7 +394,7 @@ Put the frequent, disorienting ones with low cost first. Then ask me which ones 
 - 发布: 2026-11-11
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2120320609255043510
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2118570408953987093, https://x.com/Kubai087/status/2123076115464098210, https://x.com/Kubai087/status/2124440619120759238, https://x.com/Kubai087/status/2124511000015859990, https://x.com/Kubai087/status/2126237506362622019, https://x.com/Kubai087/status/2126884429918503170
 
@@ -519,7 +520,7 @@ For each one I pick, show me a short before and after (values and motion), in my
 - 发布: 2026-11-12
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2120682993563922586
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -644,7 +645,7 @@ For each one I pick, show me a short before and after (values and motion), in my
 - 发布: 2026-11-12
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2120682993563922586
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -806,7 +807,7 @@ These are suggestions; check them against my stack and its versions, and choose 
 - 发布: 2026-11-15
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2121892029403922717
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -915,7 +916,7 @@ Follow the page's light or dark theme and the project's tokens.
 - 发布: 2026-10-27
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115091203465290087
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2115766256913785271, https://x.com/Kubai087/status/2128447909255680247
 
@@ -959,7 +960,7 @@ ID: alignment
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115384977227661661
 - 案例原作者: @jaydwivedi_
 - 案例原帖: https://x.com/jaydwivedi_/status/2115379248013717822
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1002,7 +1003,7 @@ ID: typography-scale
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115384977227661661
 - 案例原作者: @jaydwivedi_
 - 案例原帖: https://x.com/jaydwivedi_/status/2115379248013717822
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1053,7 +1054,7 @@ ID: progressive-disclosure
 - 发布: 2026-11-14
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2121615225816494303
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1121,7 +1122,7 @@ with reduced motion keep only the line.
 - 发布: 2026-10-29
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115823717024735708
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2132694892182962198
 
@@ -1357,7 +1358,7 @@ tokens, and keep the cover exactly as the card is today.
 - 发布: 2026-10-30
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2116198373040759107
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1408,7 +1409,7 @@ ID: semantic-components
 - 发布: 2026-11-14
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2121615225816494303
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1507,7 +1508,7 @@ lg (16px label, u = 16/14 px, so height 45.7px, radius 11.4px, lift shadow
 - 发布: 2026-10-25
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2114378773655326873
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2126556785117147435
 
@@ -1577,7 +1578,7 @@ Keep every timing value as a named constant in one place, and keep the safe-zone
 - 发布: 2026-10-26
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2114729985143677258
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2124467225503645764
 
@@ -1682,7 +1683,7 @@ Follow the page's light or dark theme and the project's tokens.
 - 发布: 2026-10-27
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115091203465290087
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2130118576447381899
 
@@ -1780,7 +1781,7 @@ Polish the typography in my product with a set of CSS switches. Change only how 
 - 发布: 2026-10-31
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2116555064227811412
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2130527252203147716
 
@@ -1871,7 +1872,7 @@ Polish the layout of my docs or help center pages: the header, the page list, th
 - 发布: 2026-11-01
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2116911391437443471
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -1954,7 +1955,7 @@ Fill in only what is missing, with the design system's existing parts.
 - 发布: 2026-11-03
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2117314098165862612
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -2058,7 +2059,7 @@ Hover brightens the tint by about 14% instead of lifting a shadow.
 - 发布: 2026-11-04
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2117782193108082923
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2130119142300922164
 
@@ -2145,7 +2146,7 @@ Define them once, next to the other motion tokens, and use only these:
 - 发布: 2026-11-05
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2118143759984803898
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -2312,7 +2313,7 @@ The bubble rises from about 40px below its place and comes in the material's way
 - 发布: 2026-11-06
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2118508433704169726
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2124870165238354274
 
@@ -2437,7 +2438,7 @@ These are suggestions from what worked in the demo and what each platform offers
 - 发布: 2026-11-08
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2119359092334743735
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 期号说明: 原帖未标数字。根据发布时间、012/014 的顺序与公开系列整理交叉判断为 013。
 
@@ -2578,7 +2579,7 @@ These are suggestions; check them against my stack and its versions, and prefer 
 - 发布: 2026-11-10
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2119831380276523207
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -2698,7 +2699,7 @@ These are suggestions; check them against my stack and its versions, and prefer 
 - 发布: 2026-11-14
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2121449185014845794
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2130567578720629174
 
@@ -2818,7 +2819,7 @@ These are suggestions; check them against my stack and its versions, and prefer 
 - 发布: 2026-11-14
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2121449185014845794
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -2967,7 +2968,7 @@ Check these against my stack and versions.
 - 发布: 2026-11-17
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2122492414598459820
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2127947988446449877
 
@@ -3011,7 +3012,7 @@ ID: optical-alignment
 - 发布: 2026-11-17
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2122514434069537097
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2125461223072485874, https://x.com/Kubai087/status/2126626256167055736
 
@@ -3053,7 +3054,7 @@ ID: onboarding-preview
 - 发布: 2026-11-10
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2120033693012291853
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -3154,7 +3155,7 @@ Overall: quiet, neutral, precise. Hairlines instead of borders, soft shadows tin
 - 发布: 2026-10-28
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115393082472681875
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -3204,7 +3205,7 @@ ID: icon-states
 - 发布: 2026-11-02
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2117125759487934952
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2124033523195806015, https://x.com/Kubai087/status/2125258824445743576, https://x.com/Kubai087/status/2128738513214685353, https://x.com/Kubai087/status/2129895473175724541, https://x.com/Kubai087/status/2130195734901473347, https://x.com/Kubai087/status/2130853290695082329, https://x.com/Kubai087/status/2133067206376513865
 
@@ -3264,7 +3265,7 @@ ID: icon-simplification
 - 发布: 2026-10-29
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2115674219602452656
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2125378936158704001, https://x.com/Kubai087/status/2133174622275441067
 
@@ -3306,7 +3307,7 @@ ID: glass-fallback
 - 发布: 2026-11-05
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2118292026756321720
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -3356,7 +3357,7 @@ ID: graphic-halftone
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2114946376513786234
 - 案例原作者: @simoomdesign
 - 案例原帖: https://x.com/simoomdesign/status/2114628102458663022
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2128447909255680247
 
@@ -3433,7 +3434,7 @@ Use my components, or the platform's own controls when I have none. Keep the val
 - 发布: 2026-11-19
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2123217190052827633
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2133522657467564444
 
@@ -3559,7 +3560,7 @@ These are suggestions; check them against my stack and versions.
 - 发布: 2026-11-20
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2123579578098536608
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -3600,7 +3601,7 @@ ID: parallax-card
 - 发布: 2026-11-21
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2124108673089986975
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -3742,7 +3743,7 @@ These are suggestions; check them against my stack and its versions, and prefer 
 - 发布: 2026-11-21
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2124170395825873348
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -3895,7 +3896,7 @@ Group the rows by area (opening as an app, taps, bars at the foot, status bar an
 - 发布: 2026-11-24
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2125029129619644704
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2124901875090968996, https://x.com/Kubai087/status/2126103713727058041, https://x.com/Kubai087/status/2130356290421719552, https://x.com/Kubai087/status/2130491696630861833
 
@@ -4037,7 +4038,7 @@ These are suggestions; check them against my stack and versions.
 - 发布: 2026-11-24
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2125220063301271808
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2128370588335092043
 
@@ -4083,7 +4084,7 @@ ID: blurred-color-gradient
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2125089189679259724
 - 案例原作者: Hamad Tanveer
 - 案例原帖: https://x.com/uiux_hamad/status/2124824980726951962
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -4184,7 +4185,7 @@ Then list the shared changes (a hover-intent helper, the library settings) separ
 - 发布: 2026-11-26
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2125741330328391991
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2130102559582933352, https://x.com/Kubai087/status/2131935123679613357
 
@@ -4259,7 +4260,7 @@ Check the overlay components my product already has (menus and dropdowns, popove
 - 发布: 2026-11-29
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2127034023092605166
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -4304,7 +4305,7 @@ ID: visual-reference-rating
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2126909999192641801
 - 案例原作者: River Marchand
 - 案例原帖: https://x.com/Riyvir/status/2126768135512748128
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -4412,7 +4413,7 @@ Then list the shared changes (motion tokens, a spring helper, a stagger helper, 
 - 发布: 2026-12-01
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2127553264422129781
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2127947988446449877
 
@@ -4456,7 +4457,7 @@ ID: brand-moodboard
 - 发布: 2026-11-30
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2127269237895115024
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -4552,7 +4553,7 @@ Then list the shared changes (in which components, styles or tokens) separately 
 - 发布: 2026-12-03
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2128290620401697210
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2131985783229939940
 
@@ -4603,7 +4604,7 @@ ID: semantic-truncation
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2128514979678843327
 - 案例原作者: Nil . Dev .
 - 案例原帖: https://x.com/Nil_phy_dreamer/status/2128451792451129829
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2130102559582933352
 
@@ -4678,7 +4679,7 @@ ID: parallel-design
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2128828468033192320
 - 案例原作者: Ian (伊恩)
 - 案例原帖: https://x.com/ianneo_ai/status/2128824110746878115
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2129428932646879475
 
@@ -4722,7 +4723,7 @@ ID: vector-extrusion
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2128692284137120043
 - 案例原作者: Rancho
 - 案例原帖: https://x.com/RanchoJX/status/2128688059533365505
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -4769,7 +4770,7 @@ ID: game-navigation
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2129421770612695244
 - 案例原作者: 程序员端哥
 - 案例原帖: https://x.com/duange6099/status/2129371972429865433
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -4862,7 +4863,7 @@ Then list the shared changes (in which components, styles or tokens) separately 
 - 发布: 2026-12-08
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2130102559582933352
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -4962,7 +4963,7 @@ ID: app-icon-design
 - 发布: 2026-12-07
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2129825786463133802
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2129910716257951820, https://x.com/Kubai087/status/2130119142300922164, https://x.com/Kubai087/status/2130822306545201487, https://x.com/Kubai087/status/2130541169348403295, https://x.com/Kubai087/status/2132474139722326490, https://x.com/Kubai087/status/2133218681773764916, https://x.com/Kubai087/status/2133517152472973714
 
@@ -5006,7 +5007,7 @@ ID: particle-slider
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2130342987075027189
 - 案例原作者: zadriel
 - 案例原帖: https://x.com/UXzadriel/status/2130272239559782532
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -5053,7 +5054,7 @@ ID: visual-metaphor
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2130219583361667456
 - 案例原作者: Google Design
 - 案例原帖: https://x.com/GoogleDesign/status/2130086786558992666
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2130822306545201487
 
@@ -5071,9 +5072,10 @@ ID: control-hover
 
 ## 来源媒体
 - [视频 · @Kubai087](https://x.com/Kubai087/status/2130586595229417939)
+- [视频 · @Kubai087](https://x.com/Kubai087/status/2134158017566503390)
 
 ## 解释（本站整理）
-把图标的播放条件绑定到所属控件。比如一整行都能打开文件夹，光标进入这一行时，文件夹图标就可以展开。移到同一行的文字上时，动画继续播放。
+把图标的播放条件绑定到所属控件。比如一整行都能打开文件夹，光标进入这一行时，文件夹图标就可以展开。移到同一行的文字上时，动画继续播放。Kubai Icons 的项目墙把联动范围扩展到了整组图标。悬停项目标志时，该项目使用的图标会亮起，并切换到对应风格。
 
 ## 适用场景
 按钮、链接或菜单项里有小图标，用户常把鼠标移到文字上操作时。
@@ -5103,8 +5105,9 @@ ID: control-hover
 - 发布: 2026-12-09
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2130586595229417939
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
+- 相关来源: https://x.com/Kubai087/status/2134158017566503390
 
 笔记解释由本站整理。
 
@@ -5150,7 +5153,7 @@ ID: bottom-sheet
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2130660137551741208
 - 案例原作者: SkyWT
 - 案例原帖: https://x.com/skywt2003/status/2130653129641500858
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2130491696630861833
 
@@ -5215,7 +5218,7 @@ ID: onboarding-flow
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2130508470671864095
 - 案例原作者: diff.w
 - 案例原帖: https://x.com/83dwn/status/2130489736171032843
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2132012770208235632
 
@@ -5257,7 +5260,7 @@ ID: global-search
 - 发布: 2026-12-09
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2130491458298028211
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -5304,7 +5307,7 @@ ID: demo-soundtrack
 - 发布: 2026-12-10
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2130926447623827784
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -5421,7 +5424,7 @@ These are suggestions; check them against my stack.
 - 发布: 2026-12-14
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2132276886772269225
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -5553,7 +5556,7 @@ These are suggestions; check them against my stack.
 - 发布: 2026-12-15
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2132639274600222850
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -5598,7 +5601,7 @@ ID: motion-tuning
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2132379320241000497
 - 案例原作者: 槑囿脑袋
 - 案例原帖: https://x.com/0x0717_/status/2132378248617324617
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -5641,7 +5644,7 @@ ID: touch-gestures
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2132722309480038857
 - 案例原作者: @gabriell_lab
 - 案例原帖: https://x.com/gabriell_lab
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -5753,7 +5756,7 @@ For long views with a structure (a chat's turns, a document's headings, a feed's
 - 发布: 2026-12-17
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2133364050474016893
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -5794,7 +5797,7 @@ ID: type-style-transfer
 - 发布: 2026-12-17
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2133414305576177875
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。
@@ -5894,6 +5897,8 @@ Then list the shared changes (in which components, layout primitives or tokens) 
 - No box sits in a box; count the borders before and after.
 - Dark mode keeps the fills and lines visible; right-to-left languages mirror the corners.
 
+提示词原文：https://x.com/Kubai087/status/2133730931458629696
+
 提示词原文：https://vibedesign.tips/zh/033-crowded-layouts/index.md
 
 ## 来源
@@ -5902,7 +5907,247 @@ Then list the shared changes (in which components, layout primitives or tokens) 
 - 发布: 2026-12-18
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2133726438163374159
-- 收录时间: 2026-12-18
+- 收录时间: 2026-12-21
+- 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
+
+笔记解释由本站整理。
+
+---
+
+# 亲密性原则 / Proximity
+
+ID: proximity
+分类: 设计规范
+标签: 格式塔, 分组, 间距, 表单
+
+把相关元素放得更近，让用户看出一句说明属于哪个输入框。
+
+## 来源媒体
+- [视频 · @MichaelFilipiuk](https://x.com/MichaelFilipiuk/status/2111383736243859714)
+
+## 解释（本站整理）
+人会自然地把距离近的元素看成一组。比如密码框下的格式说明，如果离下一个字段的标题更近，就容易被误读为下一项的要求。
+
+## 适用场景
+表单、设置页或卡片里，每一行都对齐了，读起来却分不清哪些内容属于同一组。
+
+## 怎么用
+- 按任务圈出需要一起看的内容，例如标签、输入框和校验提示。
+- 先试着让组内相隔 8px、相邻字段相隔 16px，再按现有间距规范调整。
+- 隐藏分隔线，换成长文案并触发错误提示，检查换行后还能否一眼看出归属。
+
+## 应避免的问题
+把所有间隔都设成同一个值，让标签和上下两个输入框一样近。
+
+## 作者原帖指令与提示词（@LerSentAI）
+请基于设计中的亲密性原则（Proximity），根据功能关联、信息层级和操作逻辑，对页面中的视觉元素进行合理分组。
+建立以 4px 为基础单位的间距系统，统一调整外边距（Margin）、内边距（Padding）和元素间距（Gap），优先使用 4、8、12、16、24、32、48px 等间距值。
+确保组内间距小于组间间距，同层级元素保持一致的间距、尺寸和对齐关系，建立清晰的视觉层次和布局节奏。
+保留现有设计风格、功能和交互逻辑，避免不必要的布局重构。
+
+提示词原文：https://x.com/LerSentAI/status/2134523634383302806
+
+## 来源
+- 原帖: https://x.com/Kubai087/status/2134630944426561579
+- 作者: 枯白 Kubai (@Kubai087)
+- 发布: 2026-12-20
+- 读取方式: 已通过 FxTwitter 逐条读取原帖文本
+- 预览接口: https://api.fxtwitter.com/Kubai087/status/2134630944426561579
+- 案例原作者: LerSent
+- 案例原帖: https://x.com/LerSentAI/status/2134523634383302806
+- 收录时间: 2026-12-21
+- 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
+- 相关来源: https://x.com/Kubai087/status/2133017453211070658
+
+笔记解释由本站整理。
+
+---
+
+# 油画棒风格图标 / Oil pastel icons
+
+ID: oil-pastel-icons
+分类: 设计风格
+标签: 手绘, 颗粒, 笔触, 图标风格
+
+用略有起伏的轮廓和断续的颗粒，保留油画棒划过纸面的笔触。
+
+## 来源媒体
+- [视频 · @DunbenVisual](https://x.com/DunbenVisual/status/2133790613036474598)
+- [图片 · @Kubai087](https://x.com/Kubai087/status/2134251202607300642)
+
+## 解释（本站整理）
+看示例里的咖啡杯。杯身只用几笔勾出，笔画边缘粗糙，颜色里透出细小的纸白。辨认杯子靠的是杯口、杯身和把手的比例。
+
+## 适用场景
+给食谱、手账或活动页画一组轻松的分类图标，希望它们看起来出自同一支笔。
+
+## 怎么用
+- 先用单色画出最容易识别的轮廓，在实际尺寸下检查。
+- 给整套图标约定相近的笔宽、颗粒密度和色板，再让笔画转角和收尾略有变化。
+- 把图标和标签并排预览。缩小后若把手或留白消失，先减少内部纹理。
+
+## 应避免的问题
+给细小图形叠太多噪点，缩小后只剩一团色块。
+
+## 本站练习提示词（vibe-design）
+为我的分类画一套油画棒风格图标。使用同一套色板和相近的笔宽，让边缘带少量纸张颗粒，保留物体最容易辨认的轮廓。按实际展示尺寸排成一行检查。
+
+## 来源
+- 原帖: https://x.com/Kubai087/status/2134251202607300642
+- 作者: 枯白 Kubai (@Kubai087)
+- 发布: 2026-12-19
+- 读取方式: 已通过 FxTwitter 逐条读取原帖文本
+- 预览接口: https://api.fxtwitter.com/Kubai087/status/2134251202607300642
+- 案例原作者: 敦本 Dunben
+- 案例原帖: https://x.com/DunbenVisual/status/2133790613036474598
+- 收录时间: 2026-12-21
+- 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
+
+笔记解释由本站整理。
+
+---
+
+# 分层波形光 / Layered wave lighting
+
+ID: layered-wave-light
+分类: 设计技巧
+标签: 卡片, 悬停, 边缘光, 像素抖动, 高光
+
+指针移入卡片后，宽色带在底层缓慢移动，细亮点沿边缘掠过。
+
+## 来源媒体
+- [视频 · @Kubai087](https://x.com/Kubai087/status/2134813601856647361)
+
+## 解释（本站整理）
+把光拆成几层，就能分别控制它们的宽度、速度和亮度。深色底光铺出范围，两种色相沿边缘交替出现，窄高光和白色亮边勾出轮廓。像素格的疏密随光强变化。
+
+## 适用场景
+想突出指针所在的功能卡片，同时让用户能读清卡片里的文字。
+
+## 怎么用
+- 先在卡片内部沿边缘铺一层宽而暗的底光，给文字留出低亮度区域。
+- 分别调整色带和高光的移动速度。暂时关闭其他层，确认每层单独播放时没有跳变。
+- 最后加白色边光和少量像素颗粒。测试快速移入移出、键盘聚焦和减少动态效果模式，保留静态焦点轮廓。
+
+## 应避免的问题
+所有光层一起变亮，盖住文字，或让整排卡片同时闪动。
+
+## 作者原帖指令与提示词（@Kubai087）
+Light the cards in my product from the inside when the pointer is over them: bento tiles, feature cards, settings and agent cards, pricing and dashboard cards. The usual hover is a lift, a shadow or one blurred gradient on the border, all at one brightness. Here the light comes in layers, each with its own job and its own beat: a wide stain of the deepest shade, two clashing hues that each hold a stretch of the edge, narrow bright patches, two comets that run round the edge, a white edge light on top, and a grid of small dithered pixels that follows the light's strength. Outside the card a field of fine dots fades in, each dot's size set by a formula. The card's content stays solid or acrylic, so the light sits under it. A settings panel shows the key numbers as sliders, set to the defaults below, so they can be tuned live.
+
+Every value here comes from a working demo and is a default, not a requirement. Build it with these values first, then let me tune them with the sliders (section 9).
+
+Before building, look at my project (section 0) and ask me these, one at a time, with the recommended answer marked:
+1. Where it goes: the one or two hero cards on a page (recommended; list them), every card in a grid, or the ones I name.
+2. Which palette: one for the whole product (recommended: the one closest to my brand from section 6), one per card, or my own four colours.
+3. The settings panel: only in development (recommended), behind a toggle, or for everyone.
+Then sum up my answers, say how you will build it on my platform (section 11), and wait for my go-ahead.
+
+0. Start from what exists
+- Find the cards: their component, size, corner radius, padding, background and border, how hover is handled now, and what sits inside them (text, fields, buttons, images).
+- Find how the project draws (DOM, canvas, WebGL, a native view tree), its framework, its slider component, its dark and light themes, its reduced-motion setting and its corner style (CSS corner-shape, a squircle helper, plain border-radius).
+- Tell me in a few lines what you found before asking.
+
+1. How it runs
+- One fragment shader under the card's content draws, per pixel, either the card's surface and its light or the page with its dots. The content is ordinary UI on top.
+- Hover: the light comes in with time constant 160ms and goes out with 320ms (value += (target - value) * (1 - e^(-dt / tau))), so it never pops. Once the reader is using the sliders, keep the card lit, from its top right corner, so every change shows at once.
+- One clock, the loop, runs from 0 to 1 over a fixed period (33.6s in the demo), scaled by the Flow slider. Every wave below moves by turn(n) = 2π * n * loop with n a whole number, so all the layers drift in and out of step and the loop still closes without a jump.
+- The waves are in page space (sin of p.x and p.y), not along the outline, so nothing seams where an angle wraps round.
+
+2. Depth from the edge
+- Every layer starts at the card's edge and fades inward. Do not use the true distance to a rounded rectangle for this: it creases along the diagonals, and a wide glow drawn from it shows an X.
+- Instead blend the distances to the four sides smoothly: e = the four distances in from the left, right, top and bottom (each at least 0); depth = max(-K * log(sum of e^(-e_i / K)), 0), K = 18. The light of two sides adds up in the corners and there is no crease.
+- Each layer's front is pushed in and out by its own travelling wave, so it never leaves a dark gap at the edge.
+
+3. The layers
+hueW is the Hue width slider in px. breath(n, phase) = 0.5 + 0.5 * sin(turn(n) + phase).
+- Stain: the deepest shade, the widest and slowest. front = 22 * sin(0.009x + turn(3)) * cos(0.007y - turn(2) + 0.6); stain = e^(-max(depth - 10 - front, 0) / (1.6 * hueW)) * (0.8 + 0.2 * breath(4)). It does not brighten the card; it mixes the card's base towards the stain colour (85%).
+- Hue: the body of the colour. front = 18 * sin(0.017x - turn(7) + 1.3) + 12 * sin(0.021y + turn(9)); hue = e^(-max(depth - 4 - front, 0) / hueW) * (0.6 + 0.4 * sin(0.008x + 0.005y + turn(5))) * (0.85 + 0.15 * breath(6, 1)).
+- Which hue: the two clashing hues hold different stretches of the edge and trade places slowly. side = smoothstep(-0.22, 0.22, sin(0.006x - 0.004y + turn(3)) + 0.4 * sin(0.011y + turn(4))); colour = mix(hue A, hue B, side). Keep the transition this narrow so they meet rather than blur into a muddy middle.
+- Bright: narrow patches of the lightest shade that run along the edges, faster than the hue. front = 9 * sin(0.03x + turn(13)) + 7 * sin(0.034y - turn(11)); field = 0.75 * (0.5 + 0.5 * sin(0.012x - 0.006y - turn(8) + 0.7))^2 + 0.5 * (0.5 + 0.5 * sin(0.014y + 0.004x + turn(6) + 2))^2; bright = e^(-max(depth - 2 - front, 0) / (0.4 * hueW)) * field * (0.7 + 0.3 * breath(10, 2)).
+- Comets: two spots of light run round the edge, half a lap apart, one lap per 1/6 of the loop. Place each on the perimeter, Gaussian 120px wide (e^(-r^2 / 120^2)), fading inward with e^(-depth / (0.8 * hueW)), tinted 30% towards white.
+- Sum, on dark: light = (hue colour * hue * 0.55 + bright colour * bright * 0.55 + comet colour * comets * 0.5) * low * guard * hover, where low = 0.8 + 0.4 * smoothstep(-0.4, 1, y from the centre / half height), a little more light low in the card. Add it to the base as 1 - e^(-light * 1.15), so strong light rolls off instead of clipping.
+- Edge light: white light added on top, as CSS's lighter or plus-lighter would. sheen = e^(-depth / 7) * (0.45 + 0.55 * (0.5 + 0.5 * sin(0.02x + 0.013y - turn(12)))^2 + 1.2 * comets) * (0.8 + 0.2 * breath(14, 0.4)); a hairline rim sits on the very edge, e^(-((inward - 0.6) / 0.5)^2). Both grow where a comet passes and on the side facing the pointer (facing = e^(-(distance to the pointer / (0.9 * half the longer side))^2)): white = (sheen * (0.35 + 0.5 facing) + rim * (0.25 + 0.6 facing + 0.5 comets)) * hover * guard.
+- The card's own edge is a faint hairline at all times (12% on dark), up to 42% near the pointer (a Gaussian 240px wide), so the card is readable before it lights.
+
+4. The pixels
+- A grid of small squares, 5px, each wholly lit or off. For each cell, read the light at the cell's centre: level = clamp(0.55 * hue + 0.9 * bright + 0.8 * comets - 0.12). Light the cell where level > bayer8(cell) + 0.02, an 8 x 8 ordered (Bayer) dither, so the pixels come in patches that follow the glow: solid where it is strong, thinning out where it fades.
+- Draw each lit cell as a square 70% of the cell, antialiased, in the hue colour 45% towards white, at 22% strength, under the guard. Never random noise or particles; they distract from the content.
+
+5. The dots outside the card
+- A square grid of fine dots, pitch 12px. For the dot at the centre of each cell: d = distance from the card's outline, a = angle round the card's centre, q = its place on the page. Skip dots closer than 5px.
+- fade = (1 - d / reach)^1.6 * hover (reach is the Dot reach slider). value = v * fade + 0.05 fade, radius = 0.35 + 1.05 * value px, strength (0.2 + 0.9 value) * Intensity.
+- v, the dot's size, from one of four formulas, one per palette:
+  Rings: 0.5 + 0.5 * sin(0.16d - turn(16)), rings running out from the card.
+  Lattice: 0.5 + 0.5 * sin(0.13d - turn(12)) * cos(8a + turn(4)), rings crossed with rays.
+  Waves: clamp(0.5 + (sin(0.035qx + turn(5)) + sin(0.05qy - turn(7)) + sin(0.022(qx + qy) + turn(4))) / 4), three waves drifting across the page.
+  Arms: 0.5 + 0.5 * sin(0.1d + 3a - turn(11)), arms turning round the card.
+- Switching palettes blends the old formula into the new and the colours with them: 700ms ease in-out when it happens on its own, 280ms ease-out when the reader picks one, so a press answers at once.
+- Colour: the midpoint of the two hues, 50% towards white, added as light on dark; plain white on the light page.
+
+6. Palettes
+Each is stain, hue A, hue B, bright, then its dots. Hue A and hue B are meant to clash.
+- Lagoon: #082f55, #28c8ff, #ff785a, #ffdcb4. Lattice.
+- Aurora: #16236e, #508cff, #ff6eb4, #ffbe8c. Rings.
+- Halo: #47160a, #ff963c, #ff4f8f, #ffe178. Arms.
+- Spark: #26106e, #8c64ff, #ffc86e, #ffebaa. Lattice.
+- Frost: #063c3a, #50dcaf, #4a8cff, #b4f096. Waves.
+- Citrus: #2b0f5c, #aa5aff, #beff5a, #f0ffbe. Arms.
+Lagoon, Aurora and Halo glow best on dark; Spark, Frost and Citrus keep their colour best on light. If my brand has its own colours, build a palette the same way: a deep shade of the brand, the brand hue, a clashing hue and a pale bright.
+
+7. The content and the card
+- The light sits under the content, so the content must be solid or acrylic, never a bare outline over the light: fields and buttons on an acrylic sheet (dark rgba(34, 33, 47, 0.72), light rgba(255, 255, 255, 0.7), backdrop blur 24px and saturate 1.4). Anything that sits on the card itself (a menu button in its corner) is acrylic too.
+- Text guard: mark the content's boxes (data-keep or the equivalent); over them the light falls to (1 - Text guard) of its strength, with a soft edge (smoothstep from 8px inside to 64px outside the box) so the guard never reads as a box of its own. The pixels and the stain take only part of the guard (60% and 40%).
+- Corners: draw the card's outline in the shader with the same curve as my UI's corners. If the page uses corner-shape: superellipse(1.25), the corner is |x|^n + |y|^n = r^n with n = 2^1.25 ≈ 2.38; with plain border-radius, a circle. Otherwise the card and the sheet inside it are visibly different shapes.
+- Inset evenly: card radius 32 with padding 8, so the sheet's radius is 24 (outer minus padding). A round button in the card's corner sits 8px from both edges with radius 24, concentric with the corner. Labels inside line up with the card's title.
+
+8. Dark and light
+- Dark: page #08080d, card base #191823 easing to #13121c at the bottom, the light added as above.
+- Light: adding light to white shows nothing, so the light tints instead. Paper is white easing to #f8f8fb; the stain is a faint wash (22% of the hues' midpoint); the layers mix the paper towards their own colour, normalised (tint = light / its brightest channel), by (1 - e^(-peak * 1.8)) * 0.86; the white edge light goes on top at 45%.
+- Light pixels: a finer grid (3.5px), a higher cut (level = 0.35 hue + 1.1 bright + 0.8 comets - 0.34, so only the strongest light near the edge), mixing towards the hue colour * 0.85 at 16%.
+- Light page #ececf0 with white dots, and a faint, close grey shadow under the card (1.8% darker, 3px down, falling off over 10px). No coloured shadow.
+- Remove strokes inside the card on light: the sheet, fields and buttons are told apart by their fills alone (fields rgba(20, 20, 40, 0.045)). On dark, keep hairlines at 8–9% white, or the parts vanish before the card lights.
+- The theme crossfades over about 180ms in the shader and 450ms in the CSS.
+
+9. The settings panel
+- One row per number: its name, a slider and its value with the unit. A change applies at once. A Reset button beside the title, shown only once a number has changed, puts them all back. While the reader moves a slider or picks a palette, any automatic demo stops and the card stays lit.
+- Rows and defaults:
+  Intensity 75% (0–100): the light and the dots.
+  Hue width 60px (20–120): how far the hue fades in from its front; the stain, comets and bright patches scale with it.
+  Dot reach 150px (40–260): how far the dots reach from the card.
+  Flow 100% (0–200): how fast the light and the dots move; changing it never jumps, because it scales the clock's rate, not its value.
+  Text guard 55% (0–100): how much the light falls over the content.
+- Use my slider component if I have one; otherwise a plain range input with a filled track, an upright handle and a number box beside it.
+- Once I have chosen, write the values into my code as named constants or tokens, and keep or remove the panel as I said.
+
+10. Keep it cheap
+- One full-screen triangle and one fragment shader; the canvas covers only the area of the cards and their dots, at no more than 2x pixel density.
+- Draw only while a card is lit or fading; once the light is out, draw one last frame and stop.
+- Reduced motion: hold the loop at one moment; the light still comes in on hover, but nothing drifts or runs round the edge.
+- Without WebGL: the card keeps a plain surface (#0f0e18 on dark, white on light) with its CSS radius and a faint border, and no light.
+
+11. How to build it, by platform
+These are suggestions; check them against my stack and versions.
+- Web (as in the demo): one WebGL 2 canvas behind the cards' content, one requestAnimationFrame loop. Measure the card and its content boxes in page pixels on resize and pass them as uniforms; keep all the content in the DOM above the canvas.
+- iOS: SwiftUI on iOS 17+, a colorEffect shader on the card's background layer in a TimelineView; or Metal (MTKView). Android: on API 33+, AGSL RuntimeShader as the card's background (RenderEffect); otherwise OpenGL ES 3. Flutter: a FragmentProgram shader in a CustomPainter. React Native: react-native-skia RuntimeEffect.
+
+12. Check
+- Hovering lights the card from the edges inward with no X in the corners and no seam anywhere along the edge.
+- The two hues hold different stretches of the edge and meet cleanly; the bright patches and comets move faster than the hue; nothing flickers.
+- The pixels come in patches that follow the light, solid where it is strong; the dots fade out at the reach.
+- Text and controls stay readable over the light; nothing over the light is a bare outline.
+- The card and the sheet inside it have the same corner curve and an even gap all round.
+- Every slider changes the card at once; Reset restores them; the loop closes without a jump; light and dark, reduced motion and the no-WebGL fallback checked, at 60 fps on a mid-range phone.
+
+提示词原文：https://x.com/Kubai087/status/2134818243877781910
+
+## 来源
+- 原帖: https://x.com/Kubai087/status/2134813601856647361
+- 作者: 枯白 Kubai (@Kubai087)
+- 发布: 2026-12-21
+- 读取方式: 已通过 FxTwitter 逐条读取原帖文本
+- 预览接口: https://api.fxtwitter.com/Kubai087/status/2134813601856647361
+- 收录时间: 2026-12-21
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。

@@ -34,6 +34,20 @@
       "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
       "originalCreator": "Mark Davis",
       "originalCreatorUrl": "https://x.com/MarkFonts/status/2124304805006897439"
+    },
+    {
+      "id": "2133751410458333551",
+      "author": "枯白 Kubai",
+      "handle": "@Kubai087",
+      "title": "连续圆角的原生实现示例",
+      "published": "2026-12-18",
+      "url": "https://x.com/Kubai087/status/2133751410458333551",
+      "retrievedAt": "2026-12-21",
+      "verification": "已通过 FxTwitter 逐条读取原帖文本",
+      "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2133751410458333551",
+      "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+      "originalCreator": "Rasmus Andersson",
+      "originalCreatorUrl": "https://x.com/rsms/status/2133739294540144934"
     }
   ],
   "tags": [

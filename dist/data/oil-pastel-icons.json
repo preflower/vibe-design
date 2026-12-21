@@ -1,0 +1,50 @@
+{
+  "id": "oil-pastel-icons",
+  "topic": "visual",
+  "title": "油画棒风格图标",
+  "english": "Oil pastel icons",
+  "category": "style",
+  "visual": "optical",
+  "source": {
+    "id": "2134251202607300642",
+    "author": "枯白 Kubai",
+    "handle": "@Kubai087",
+    "title": "油画棒风格图标",
+    "published": "2026-12-19",
+    "url": "https://x.com/Kubai087/status/2134251202607300642",
+    "retrievedAt": "2026-12-21",
+    "verification": "已通过 FxTwitter 逐条读取原帖文本",
+    "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2134251202607300642",
+    "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+    "originalCreator": "敦本 Dunben",
+    "originalCreatorUrl": "https://x.com/DunbenVisual/status/2133790613036474598"
+  },
+  "tags": [
+    "手绘",
+    "颗粒",
+    "笔触",
+    "图标风格"
+  ],
+  "summary": "用略有起伏的轮廓和断续的颗粒，保留油画棒划过纸面的笔触。",
+  "definition": "看示例里的咖啡杯。杯身只用几笔勾出，笔画边缘粗糙，颜色里透出细小的纸白。辨认杯子靠的是杯口、杯身和把手的比例。",
+  "when": "给食谱、手账或活动页画一组轻松的分类图标，希望它们看起来出自同一支笔。",
+  "steps": [
+    "先用单色画出最容易识别的轮廓，在实际尺寸下检查。",
+    "给整套图标约定相近的笔宽、颗粒密度和色板，再让笔画转角和收尾略有变化。",
+    "把图标和标签并排预览。缩小后若把手或留白消失，先减少内部纹理。"
+  ],
+  "avoid": "给细小图形叠太多噪点，缩小后只剩一团色块。",
+  "prompt": "为我的分类画一套油画棒风格图标。使用同一套色板和相近的笔宽，让边缘带少量纸张颗粒，保留物体最容易辨认的轮廓。按实际展示尺寸排成一行检查。",
+  "related": [
+    "icon-simplification",
+    "icon-states",
+    "app-icon-design"
+  ],
+  "number": "72",
+  "contentType": "editorial-explanation",
+  "promptAuthor": "vibe-design",
+  "promptKind": "editorial",
+  "promptSourceUrls": [],
+  "episode": null,
+  "secondarySources": []
+}

@@ -699,6 +699,26 @@
       "entries": [
         "crowded-layouts"
       ]
+    },
+    {
+      "number": "034",
+      "title": "分层波形光",
+      "source": {
+        "id": "2134813601856647361",
+        "author": "枯白 Kubai",
+        "handle": "@Kubai087",
+        "title": "999 个小技巧 · 034：分层波形光",
+        "published": "2026-12-21",
+        "url": "https://x.com/Kubai087/status/2134813601856647361",
+        "retrievedAt": "2026-12-21",
+        "verification": "已通过 FxTwitter 逐条读取原帖文本",
+        "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2134813601856647361",
+        "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+        "episode": 34
+      },
+      "entries": [
+        "layered-wave-light"
+      ]
     }
   ]
 }
