@@ -64,6 +64,13 @@ export const sources = {
   fixedActions: post("2131985783229939940", "2026-12-13", "进度变化时保持操作区稳定", {"retrievedAt": "2026-12-16", "originalCreator": "stefan", "originalCreatorUrl": "https://x.com/stefanmatar/status/2131847505117958478"}),
   shipDemo: post("2132694892182962198", "2026-12-15", "Vercel大会预告中的箱子碰撞效果", {"retrievedAt": "2026-12-16"}),
   s030: post("2132276886772269225", "2026-12-14", "999 个小技巧 · 030：流式文字入场", {episode: 30, retrievedAt: "2026-12-16"}),
+  s035: post("tips-035", "2026-12-22", "999 个小技巧 · 035：数字变化动效", {
+    episode: 35, retrievedAt: "2026-12-22",
+    url: "https://vibedesign.tips/zh/035-number-transitions/",
+    retrievalUrl: "https://vibedesign.tips/zh/035-number-transitions/index.md",
+    verification: "枯白的 Vibe Design Tips 第 035 期",
+    note: "演示与提示词来自作者官网。词条说明由本站整理。"
+  }),
   s034: post("2134813601856647361", "2026-12-21", "999 个小技巧 · 034：分层波形光", {"retrievedAt": "2026-12-21", "episode": 34}),
   proximity: post("2134630944426561579", "2026-12-20", "用亲密性原则组织页面元素", {"retrievedAt": "2026-12-21", "originalCreator": "LerSent", "originalCreatorUrl": "https://x.com/LerSentAI/status/2134523634383302806", "promptAuthor": "@LerSentAI"}),
   pastel: post("2134251202607300642", "2026-12-19", "油画棒风格图标", {"retrievedAt": "2026-12-21", "originalCreator": "敦本 Dunben", "originalCreatorUrl": "https://x.com/DunbenVisual/status/2133790613036474598"}),
@@ -162,6 +169,7 @@ export const series = [
   { number: "032", title: "滚动条设计", source: sources.s032, entries: ["scrollbars"] },
   { number: "033", title: "复杂信息布局", source: sources.s033, entries: ["crowded-layouts"] },
   { number: "034", title: "分层波形光", source: sources.s034, entries: ["layered-wave-light"] },
+  { number: "035", title: "数字变化动效", source: sources.s035, entries: ["number-transitions"] },
 ];
 
 export const coverage = {

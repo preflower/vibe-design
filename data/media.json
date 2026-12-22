@@ -2584,5 +2584,25 @@
       "height": 860,
       "alt": "连续圆角的原生实现示例"
     }
+  ],
+  "tips-035": [
+    {
+      "type": "video",
+      "url": "https://vibedesign.tips/_app/035-Bki1dnSm.mp4",
+      "poster": "/assets/source-media/tips-035-1.jpg",
+      "posterSource": "https://vibedesign.tips/_app/035-CkjdCrEq.jpg",
+      "sourceUrl": "https://vibedesign.tips/zh/035-number-transitions/",
+      "author": "@Kubai087",
+      "authorName": "枯白 Kubai",
+      "alt": "余额、周报、购物车、点赞、粉丝数和倒计时的六种数字动效",
+      "localVideo": "/assets/source-media/tips-035.mp4",
+      "localVideoSource": "https://vibedesign.tips/_app/035-Bki1dnSm.mp4",
+      "width": 720,
+      "height": 640,
+      "localVideoWidth": 720,
+      "localVideoHeight": 640,
+      "duration": 50.033,
+      "localVideoBytes": 441012
+    }
   ]
 }

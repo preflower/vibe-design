@@ -23,7 +23,7 @@ const tasks = [
     'agent-loaders','dot-grid-loading','empty-states','loading-states','optimistic-ui','toast','notification','onboarding-flow','onboarding-preview','touch-gestures','drag-feedback','icon-states'
   ] },
   { id:'animate', label:'编排界面动效', hint:'找按压、展开、退场和滚动的参考', notes:[
-    'tactile-buttons','book-reveal','drag-feedback','control-hover','particle-slider','motion-tuning','streaming-text','agent-loaders','entrance-motion','exit-motion','scroll-cards','ring-carousel','parallax-card','halo-ripple','layered-wave-light','continuity','motion-easing','demo-soundtrack'
+    'tactile-buttons','book-reveal','drag-feedback','control-hover','particle-slider','motion-tuning','number-transitions','streaming-text','agent-loaders','entrance-motion','exit-motion','scroll-cards','ring-carousel','parallax-card','halo-ripple','layered-wave-light','continuity','motion-easing','demo-soundtrack'
   ] },
   { id:'details', label:'打磨视觉细节', hint:'调整图标、材质和纹理', notes:[
     'optical-alignment','type-style-transfer','oil-pastel-icons','app-icon-design','icon-simplification','vector-extrusion','tactile-buttons',
