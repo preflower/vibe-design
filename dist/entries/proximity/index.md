@@ -39,7 +39,7 @@ ID: proximity
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2134630944426561579
 - 案例原作者: LerSent
 - 案例原帖: https://x.com/LerSentAI/status/2134523634383302806
-- 收录时间: 2026-12-22
+- 收录时间: 2026-12-23
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 - 相关来源: https://x.com/Kubai087/status/2133017453211070658
 

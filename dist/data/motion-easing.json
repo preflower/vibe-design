@@ -19,6 +19,20 @@
     "discoveryUrl": "https://teapawt.org/Kubai087?cursor=DAAHCgABHXX4BJo%5F%5F4ILAAIAAAATMjExODI5MjEwMTk2ODY3MDkwMQgAAwAAAAIAAA",
     "episode": 11
   },
+  "secondarySources": [
+    {
+      "id": "2135325122320080971",
+      "author": "枯白 Kubai",
+      "handle": "@Kubai087",
+      "title": "Mistral 宣传片的缓动与转场节奏",
+      "published": "2026-12-22",
+      "url": "https://x.com/Kubai087/status/2135325122320080971",
+      "retrievedAt": "2026-12-23",
+      "verification": "已通过 FxTwitter 逐条读取原帖文本",
+      "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2135325122320080971",
+      "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。"
+    }
+  ],
   "tags": [
     "动画",
     "缓动",
@@ -46,6 +60,5 @@
     "https://x.com/Kubai087/status/2118143923571048817",
     "https://x.com/Kubai087/status/2118144019545067872"
   ],
-  "episode": "011",
-  "secondarySources": []
+  "episode": "011"
 }

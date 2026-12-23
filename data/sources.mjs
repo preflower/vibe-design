@@ -64,13 +64,13 @@ export const sources = {
   fixedActions: post("2131985783229939940", "2026-12-13", "进度变化时保持操作区稳定", {"retrievedAt": "2026-12-16", "originalCreator": "stefan", "originalCreatorUrl": "https://x.com/stefanmatar/status/2131847505117958478"}),
   shipDemo: post("2132694892182962198", "2026-12-15", "Vercel大会预告中的箱子碰撞效果", {"retrievedAt": "2026-12-16"}),
   s030: post("2132276886772269225", "2026-12-14", "999 个小技巧 · 030：流式文字入场", {episode: 30, retrievedAt: "2026-12-16"}),
-  s035: post("tips-035", "2026-12-22", "999 个小技巧 · 035：数字变化动效", {
-    episode: 35, retrievedAt: "2026-12-22",
-    url: "https://vibedesign.tips/zh/035-number-transitions/",
-    retrievalUrl: "https://vibedesign.tips/zh/035-number-transitions/index.md",
-    verification: "枯白的 Vibe Design Tips 第 035 期",
-    note: "演示与提示词来自作者官网。词条说明由本站整理。"
-  }),
+  s036: post("2135538377545900439", "2026-12-23", "999 个小技巧 · 036：侧边栏布局与移动端适配", {"retrievedAt": "2026-12-23", "episode": 36}),
+  mistralRewind: post("2135325122320080971", "2026-12-22", "Mistral 宣传片的缓动与转场节奏", {"retrievedAt": "2026-12-23"}),
+  languageTrip: post("2135284653435351320", "2026-12-22", "以旅行为隐喻的语言切换", {"retrievedAt": "2026-12-23", "originalCreator": "ozkan", "originalCreatorUrl": "https://x.com/ozkanhancioglu/status/2135008599252582621"}),
+  reduceNesting: post("2135236746468319353", "2026-12-22", "减少重复边框和卡片嵌套", {"retrievedAt": "2026-12-23", "originalCreator": "Ming Yin", "originalCreatorUrl": "https://x.com/kalasoo/status/2135219902357418220"}),
+  clickSound: post("2134963979588178211", "2026-12-21", "点击音效参考", {"retrievedAt": "2026-12-23"}),
+  lineIcons: post("2134878241328652353", "2026-12-21", "线性图标的疏密与光学校正", {"retrievedAt": "2026-12-23"}),
+  s035: post("2135175989852619043", "2026-12-22", "999 个小技巧 · 035：数字变化动效", {episode: 35, retrievedAt: "2026-12-23"}),
   s034: post("2134813601856647361", "2026-12-21", "999 个小技巧 · 034：分层波形光", {"retrievedAt": "2026-12-21", "episode": 34}),
   proximity: post("2134630944426561579", "2026-12-20", "用亲密性原则组织页面元素", {"retrievedAt": "2026-12-21", "originalCreator": "LerSent", "originalCreatorUrl": "https://x.com/LerSentAI/status/2134523634383302806", "promptAuthor": "@LerSentAI"}),
   pastel: post("2134251202607300642", "2026-12-19", "油画棒风格图标", {"retrievedAt": "2026-12-21", "originalCreator": "敦本 Dunben", "originalCreatorUrl": "https://x.com/DunbenVisual/status/2133790613036474598"}),
@@ -170,6 +170,7 @@ export const series = [
   { number: "033", title: "复杂信息布局", source: sources.s033, entries: ["crowded-layouts"] },
   { number: "034", title: "分层波形光", source: sources.s034, entries: ["layered-wave-light"] },
   { number: "035", title: "数字变化动效", source: sources.s035, entries: ["number-transitions"] },
+  { number: "036", title: "侧边栏布局", source: sources.s036, entries: ["sidebar-styles"] },
 ];
 
 export const coverage = {

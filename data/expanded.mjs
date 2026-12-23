@@ -209,6 +209,7 @@ export const expandedEntries = [
     "category": "term",
     "visual": "easing",
     "source": "s011",
+    "secondarySources": ["mistralRewind"],
     "tags": [
       "动画",
       "缓动",
@@ -410,7 +411,7 @@ export const expandedEntries = [
     "category": "technique",
     "visual": "optical",
     "source": "optical",
-    "secondarySources": ["opticalButton","buttonPadding"],
+    "secondarySources": ["opticalButton","buttonPadding","lineIcons"],
     "tags": [
       "图标",
       "视觉重心",
@@ -806,7 +807,7 @@ export const expandedEntries = [
     related: ['tactile-buttons','drag-feedback','motion-easing']
   },
   {
-    id: 'visual-metaphor', topic: 'visual', title: '视觉隐喻', english: 'Visual metaphor', category: 'technique', visual: 'holo', source: 'energyMetaphor', secondarySources: ['anorha'],
+    id: 'visual-metaphor', topic: 'visual', title: '视觉隐喻', english: 'Visual metaphor', category: 'technique', visual: 'holo', source: 'energyMetaphor', secondarySources: ['anorha','languageTrip'],
     tags: ['品牌','视觉方向','渐变','动效'],
     summary: '选一个熟悉的概念，用它决定产品的颜色、形状和动作。',
     definition: '视觉隐喻借用人们熟悉的事物来表达抽象感受。Google Design 用「能量」表现智能，让标志中的光感、渐变和响应操作的动作传递同一种感觉。Anorha 则把电商包裹画成带叶片的种子，用随风传播表现商品分发到多个渠道。',
@@ -859,7 +860,7 @@ export const expandedEntries = [
     related: ['wiki-navigation','overlay-choice','empty-states']
   },
   {
-    id: 'demo-soundtrack', topic: 'feedback', title: '演示视频配乐与交互音效', english: 'UI demo sound design', category: 'technique', visual: 'continuity', source: 'demoSound',
+    id: 'demo-soundtrack', topic: 'feedback', title: '演示视频配乐与交互音效', english: 'UI demo sound design', category: 'technique', visual: 'continuity', source: 'demoSound', secondarySources: ['clickSound'],
     tags: ['产品演示','音画同步','点击音效','背景音乐','录屏'],
     summary: '让点击、展开和完成提示各有声音，观众就能听出一次操作从哪里开始、何时生效。',
     definition: '背景音乐贯穿整段演示，短音效标记具体动作。打开视频声音，留意同一次操作里的两个时刻。按下按钮的声音对应输入，完成提示音对应结果。两者之间的间隔也能让人听出等待时间。',
@@ -931,10 +932,10 @@ export const expandedEntries = [
     related: ['typography-scale','mixed-typesetting','brand-moodboard']
   },
   {
-    id: 'crowded-layouts', topic: 'layout', title: '复杂信息布局', english: 'Information grouping and hierarchy', category: 'technique', visual: 'alignment', source: 's033',
+    id: 'crowded-layouts', topic: 'layout', title: '复杂信息布局', english: 'Information grouping and hierarchy', category: 'technique', visual: 'alignment', source: 's033', secondarySources: ['reduceNesting'],
     tags: ['信息层级','分组','任务卡片','信息密度'],
     summary: '让用户扫一眼任务卡片，就知道谁负责、进展如何、下一步能做什么。',
-    definition: '一张任务卡可以把标题放在左上、状态放在右上，负责人和截止日期并排放在下方。每张卡都沿用这套位置，读者就能沿着同一列比较状态，无需逐行找标签。',
+    definition: '一张任务卡可以把标题放在左上、状态放在右上，负责人和截止日期并排放在下方。每张卡都沿用这套位置，读者就能沿着同一列比较状态，无需逐行找标签。如果卡片里还有一层层带边框的小卡片，试着合并同类字段，用留白区分各组。',
     when: '详情面板、看板或设置页里，字段和操作都齐全，用户却很难迅速找到目标。',
     steps: ['先用留白分组。边界仍不清楚时，再依次尝试分割线、底色和外框。把外框留给可以单独操作的对象。','固定同类信息的位置。拿三张不同内容的卡片并排检查，确保标题换行后状态仍然好找。','把经常一起看的短字段排成一组，长描述独占一行。','成员用头像组，完成比例用进度条，可修改的状态用选择器。把高频操作放在显眼处，低频操作收进菜单。'],
     avoid: '给每个字段都套一层边框，或让所有操作按钮同样醒目，逼着用户从头读到尾。',
@@ -980,5 +981,15 @@ export const expandedEntries = [
     steps: ['用户手动加减数量时，增加向上滑，减少向下滑，总价跟着同向变化。点赞时让图标和数字一起轻弹一次。','格式或单位变了，用短暂的模糊切换整组文字。大号倒计时可以模拟翻页钟，每秒只翻动变化的数字。','启用等宽数字，测试从 99 到 100 时旁边的按钮是否移位。每秒更新多次或用户偏好减少动态效果时，直接显示新值。'],
     avoid: '每次刷新都从零开始计数，或把小数点、货币符号和单位一起卷走，让用户难以比较前后的数值。',
     related: ['layout-shift','motion-tuning','motion-easing']
+  },
+  {
+    id: 'sidebar-styles', topic: 'layout', title: '侧边栏布局', english: 'Sidebar layouts', category: 'technique', visual: 'wiki', source: 's036',
+    tags: ['导航','分割式','悬浮式','内嵌式','折叠','移动端抽屉'],
+    summary: '表格需要让出一列放导航，地图需要保持原位。先决定侧边栏收起时，主内容要不要跟着变宽。',
+    definition: '分割式把导航和内容并排放在同一层，用细线隔开，常见于控制台。悬浮式把导航盖在画布上，收起后露出原位的地图或画布。内嵌式让导航留在背景上，列表和详情各占一张并排的内容卡片。',
+    when: '设计桌面应用的主导航，或要在同一屏中兼顾导航、列表和详情。',
+    steps: ['用一张真实页面测试展开和收起。表格可以多显示几列，地图上的目标则应留在原位。','让折叠按钮在两种状态下保持同一高度。打开详情空间不足时，先收起导航，再决定是否把详情切到单独页面。','在手机上优先保留几个高频入口，可用底部标签栏。其余导航按数量放进抽屉或全屏菜单，关闭后把焦点还给触发按钮。'],
+    avoid: '直接把桌面三栏等比缩窄，导致用户打开详情后连列表标题也读不完整。',
+    related: ['wiki-navigation','mobile-web-adaptation','layout-shift']
   }
 ];

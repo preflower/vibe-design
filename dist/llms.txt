@@ -1,6 +1,6 @@
 # Vibe Design
 
-> 给用户与 AI 的静态设计知识库。74 条笔记，选题来自 117 篇公开帖子。
+> 给用户与 AI 的静态设计知识库。75 条笔记，选题来自 123 篇公开帖子。
 
 ## 阅读约定
 - 正文是本站解释，非原帖逐字摘录。
@@ -91,3 +91,4 @@
 - [油画棒风格图标 / Oil pastel icons](https://vibe-design.carefulgardenia8.chatgpt.site/entries/oil-pastel-icons/index.md): 用略有起伏的轮廓和断续的颗粒，保留油画棒划过纸面的笔触。
 - [分层波形光 / Layered wave lighting](https://vibe-design.carefulgardenia8.chatgpt.site/entries/layered-wave-light/index.md): 指针移入卡片后，宽色带在底层缓慢移动，细亮点沿边缘掠过。
 - [数字变化动效 / Number transitions](https://vibe-design.carefulgardenia8.chatgpt.site/entries/number-transitions/index.md): 购物车从 2 件加到 3 件，可以让数字向上滑。粉丝数从 9,999 变成 10K，整组切换更容易读懂。
+- [侧边栏布局 / Sidebar layouts](https://vibe-design.carefulgardenia8.chatgpt.site/entries/sidebar-styles/index.md): 表格需要让出一列放导航，地图需要保持原位。先决定侧边栏收起时，主内容要不要跟着变宽。

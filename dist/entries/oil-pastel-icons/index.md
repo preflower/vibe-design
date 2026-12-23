@@ -35,7 +35,7 @@ ID: oil-pastel-icons
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2134251202607300642
 - 案例原作者: 敦本 Dunben
 - 案例原帖: https://x.com/DunbenVisual/status/2133790613036474598
-- 收录时间: 2026-12-22
+- 收录时间: 2026-12-23
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。

@@ -2585,7 +2585,87 @@
       "alt": "连续圆角的原生实现示例"
     }
   ],
-  "tips-035": [
+  "2135538377545900439": [
+    {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2135427834625871873/vid/avc1/480x640/DQI2AWS5CPb5jPxX.mp4?tag=29",
+      "poster": "/assets/source-media/2135538377545900439-1.jpg",
+      "posterSource": "https://pbs.twimg.com/amplify_video_thumb/2135427834625871873/img/SsqGreITUlRtP4Xs.jpg",
+      "sourceUrl": "https://x.com/Kubai087/status/2135538377545900439",
+      "author": "@Kubai087",
+      "authorName": "枯白 Kubai",
+      "width": 2160,
+      "height": 2880,
+      "alt": "999 个小技巧 · 036：侧边栏布局与移动端适配",
+      "localVideo": "/assets/source-media/2135427834625871873.mp4",
+      "localVideoSource": "https://video.twimg.com/amplify_video/2135427834625871873/vid/avc1/480x640/DQI2AWS5CPb5jPxX.mp4?tag=29",
+      "localVideoWidth": 480,
+      "localVideoHeight": 640,
+      "duration": 41.55,
+      "localVideoBytes": 1758484
+    }
+  ],
+  "2135325122320080971": [
+    {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2134962907674750976/vid/avc1/640x360/O2G77fIIbwt0RNny.mp4?tag=29",
+      "poster": "/assets/source-media/2135325122320080971-1.jpg",
+      "posterSource": "https://pbs.twimg.com/amplify_video_thumb/2134962907674750976/img/SmB8YC48g_b9y1mh.jpg",
+      "sourceUrl": "https://x.com/Kubai087/status/2135325122320080971",
+      "author": "@Kubai087",
+      "authorName": "枯白 Kubai",
+      "width": 1920,
+      "height": 1080,
+      "alt": "Mistral宣传片的缓动与转场节奏",
+      "localVideo": "/assets/source-media/2134962907674750976.mp4",
+      "localVideoSource": "https://video.twimg.com/amplify_video/2134962907674750976/vid/avc1/640x360/O2G77fIIbwt0RNny.mp4?tag=29",
+      "localVideoWidth": 640,
+      "localVideoHeight": 360,
+      "duration": 55.785,
+      "localVideoBytes": 2090675
+    }
+  ],
+  "2135284653435351320": [
+    {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2135000702812315648/vid/avc1/460x360/teX97ZYQr_IbaVax.mp4?tag=29",
+      "poster": "/assets/source-media/2135008599252582621-1.jpg",
+      "posterSource": "https://pbs.twimg.com/amplify_video_thumb/2135000702812315648/img/atabsd_Y4PweWBAq.jpg",
+      "sourceUrl": "https://x.com/ozkanhancioglu/status/2135008599252582621",
+      "author": "@ozkanhancioglu",
+      "authorName": "ozkan",
+      "width": 2168,
+      "height": 1690,
+      "alt": "以旅行为隐喻的语言切换",
+      "localVideo": "/assets/source-media/2135000702812315648.mp4",
+      "localVideoSource": "https://video.twimg.com/amplify_video/2135000702812315648/vid/avc1/460x360/teX97ZYQr_IbaVax.mp4?tag=29",
+      "localVideoWidth": 460,
+      "localVideoHeight": 360,
+      "duration": 9.3,
+      "localVideoBytes": 237564
+    }
+  ],
+  "2134878241328652353": [
+    {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2134875914924371968/vid/avc1/640x360/S5ncpWQjfKnmspfR.mp4?tag=29",
+      "poster": "/assets/source-media/2134878241328652353-1.jpg",
+      "posterSource": "https://pbs.twimg.com/amplify_video_thumb/2134875914924371968/img/OSEflcCkIkkXPbn9.jpg",
+      "sourceUrl": "https://x.com/Kubai087/status/2134878241328652353",
+      "author": "@Kubai087",
+      "authorName": "枯白 Kubai",
+      "width": 1920,
+      "height": 1080,
+      "alt": "线性图标的疏密与光学校正",
+      "localVideo": "/assets/source-media/2134875914924371968.mp4",
+      "localVideoSource": "https://video.twimg.com/amplify_video/2134875914924371968/vid/avc1/640x360/S5ncpWQjfKnmspfR.mp4?tag=29",
+      "localVideoWidth": 640,
+      "localVideoHeight": 360,
+      "duration": 13,
+      "localVideoBytes": 280784
+    }
+  ],
+  "2135175989852619043": [
     {
       "type": "video",
       "url": "https://vibedesign.tips/_app/035-Bki1dnSm.mp4",

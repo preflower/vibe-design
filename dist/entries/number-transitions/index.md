@@ -96,15 +96,17 @@ These are suggestions; check them against my stack and versions.
 - Odometer columns never turn the wrong way or more than once; Flip turns only the changed cards and never shows a blank half.
 - Light and dark, reduced motion, a screen reader, copy and paste, and a hidden tab checked; 60 fps on a mid-range phone.
 
+提示词原文：https://x.com/Kubai087/status/2135183979645149256
+
 提示词原文：https://vibedesign.tips/zh/035-number-transitions/index.md
 
 ## 来源
-- 原帖: https://vibedesign.tips/zh/035-number-transitions/
+- 原帖: https://x.com/Kubai087/status/2135175989852619043
 - 作者: 枯白 Kubai (@Kubai087)
 - 发布: 2026-12-22
-- 读取方式: 枯白的 Vibe Design Tips 第 035 期
-- 预览接口: https://vibedesign.tips/zh/035-number-transitions/index.md
-- 收录时间: 2026-12-22
-- 演示与提示词来自作者官网。词条说明由本站整理。
+- 读取方式: 已通过 FxTwitter 逐条读取原帖文本
+- 预览接口: https://api.fxtwitter.com/Kubai087/status/2135175989852619043
+- 收录时间: 2026-12-23
+- 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。

@@ -18,6 +18,22 @@
     "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
     "episode": 33
   },
+  "secondarySources": [
+    {
+      "id": "2135236746468319353",
+      "author": "枯白 Kubai",
+      "handle": "@Kubai087",
+      "title": "减少重复边框和卡片嵌套",
+      "published": "2026-12-22",
+      "url": "https://x.com/Kubai087/status/2135236746468319353",
+      "retrievedAt": "2026-12-23",
+      "verification": "已通过 FxTwitter 逐条读取原帖文本",
+      "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2135236746468319353",
+      "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+      "originalCreator": "Ming Yin",
+      "originalCreatorUrl": "https://x.com/kalasoo/status/2135219902357418220"
+    }
+  ],
   "tags": [
     "信息层级",
     "分组",
@@ -25,7 +41,7 @@
     "信息密度"
   ],
   "summary": "让用户扫一眼任务卡片，就知道谁负责、进展如何、下一步能做什么。",
-  "definition": "一张任务卡可以把标题放在左上、状态放在右上，负责人和截止日期并排放在下方。每张卡都沿用这套位置，读者就能沿着同一列比较状态，无需逐行找标签。",
+  "definition": "一张任务卡可以把标题放在左上、状态放在右上，负责人和截止日期并排放在下方。每张卡都沿用这套位置，读者就能沿着同一列比较状态，无需逐行找标签。如果卡片里还有一层层带边框的小卡片，试着合并同类字段，用留白区分各组。",
   "when": "详情面板、看板或设置页里，字段和操作都齐全，用户却很难迅速找到目标。",
   "steps": [
     "先用留白分组。边界仍不清楚时，再依次尝试分割线、底色和外框。把外框留给可以单独操作的对象。",
@@ -48,6 +64,5 @@
     "https://x.com/Kubai087/status/2133730931458629696",
     "https://vibedesign.tips/zh/033-crowded-layouts/index.md"
   ],
-  "episode": "033",
-  "secondarySources": []
+  "episode": "033"
 }

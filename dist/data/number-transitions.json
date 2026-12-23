@@ -6,16 +6,16 @@
   "category": "technique",
   "visual": "type",
   "source": {
-    "id": "tips-035",
+    "id": "2135175989852619043",
     "author": "枯白 Kubai",
     "handle": "@Kubai087",
     "title": "999 个小技巧 · 035：数字变化动效",
     "published": "2026-12-22",
-    "url": "https://vibedesign.tips/zh/035-number-transitions/",
-    "retrievedAt": "2026-12-22",
-    "verification": "枯白的 Vibe Design Tips 第 035 期",
-    "retrievalUrl": "https://vibedesign.tips/zh/035-number-transitions/index.md",
-    "note": "演示与提示词来自作者官网。词条说明由本站整理。",
+    "url": "https://x.com/Kubai087/status/2135175989852619043",
+    "retrievedAt": "2026-12-23",
+    "verification": "已通过 FxTwitter 逐条读取原帖文本",
+    "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2135175989852619043",
+    "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
     "episode": 35
   },
   "tags": [
@@ -47,6 +47,7 @@
   "promptAuthor": "@Kubai087",
   "promptKind": "original",
   "promptSourceUrls": [
+    "https://x.com/Kubai087/status/2135183979645149256",
     "https://vibedesign.tips/zh/035-number-transitions/index.md"
   ],
   "episode": "035",
