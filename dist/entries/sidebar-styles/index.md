@@ -101,6 +101,8 @@ Go through these on a table, a form and the densest page, at 1440, 1024 and 390p
 - Keyboard only, a screen reader, reduced motion, light and dark, the longest item name, and a list long enough to scroll.
 Give me one table: what was wrong, what you changed, where. List anything you left alone and why.
 
+提示词原文：https://x.com/Kubai087/status/2135545611240006143
+
 提示词原文：https://vibedesign.tips/zh/036-sidebar-styles/index.md
 
 ## 来源
@@ -109,7 +111,7 @@ Give me one table: what was wrong, what you changed, where. List anything you le
 - 发布: 2026-12-23
 - 读取方式: 已通过 FxTwitter 逐条读取原帖文本
 - 预览接口: https://api.fxtwitter.com/Kubai087/status/2135538377545900439
-- 收录时间: 2026-12-23
+- 收录时间: 2026-12-24
 - 文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。
 
 笔记解释由本站整理。

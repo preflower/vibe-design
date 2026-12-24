@@ -1,0 +1,52 @@
+{
+  "id": "ui-audit",
+  "topic": "system",
+  "title": "界面走查",
+  "english": "UI audit",
+  "category": "technique",
+  "visual": "tokens",
+  "source": {
+    "id": "2135639099864404470",
+    "author": "枯白 Kubai",
+    "handle": "@Kubai087",
+    "title": "新项目的界面走查与改造指令",
+    "published": "2026-12-23",
+    "url": "https://x.com/Kubai087/status/2135639099864404470",
+    "retrievedAt": "2026-12-24",
+    "verification": "已通过 FxTwitter 逐条读取原帖文本",
+    "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2135639099864404470",
+    "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。"
+  },
+  "tags": [
+    "项目接手",
+    "交互流程",
+    "设计变量",
+    "组件库",
+    "多语言"
+  ],
+  "summary": "接手现有应用时，先走完一条真实任务，再把反复出现的问题追到共用组件和设计变量。",
+  "definition": "例如在手机上切到英文后，订单页和设置页的保存按钮都被截断。先看两处是否共用按钮组件，再判断是组件宽度、外层布局还是文案造成的。原帖截图列出了一次项目改造的具体要求，下方摘录其中可复用的段落，并保留截图中的拼写。",
+  "when": "准备改造已有应用，希望分清哪些问题只影响一个页面，哪些需要在整个项目里统一解决。",
+  "steps": [
+    "选一条关键流程，记录每一步的入口、反馈、失败状态和返回方式。",
+    "把问题按页面、共用组件和全局变量分组，标出影响范围。先解决阻碍用户完成任务的问题。",
+    "在同一条流程上复测窄屏、深色模式和不同语言，确认修复没有破坏其他页面。"
+  ],
+  "avoid": "把示例里的库和尺寸直接当成项目要求。先了解已有技术栈，能在现有组件上修复的问题就优先复用。",
+  "related": [
+    "design-tokens",
+    "semantic-components",
+    "mobile-web-adaptation"
+  ],
+  "number": "77",
+  "contentType": "editorial-explanation",
+  "prompt": "我们对前端做处理，可以先扫一波所有不合理的交互，做流程上的修改和优化。\n\nicon 方面，换上 Kubai Icons\n组件库使用 base UI+Shadcn CN 的组合，具体交互细节参考 https://vibedesign.tips/zh/ 的 skills 做改造。\n\n建立 Design token 系统，全局变量体系，唯一可信源的组件库体系。建立以 4px 为倍数的间距体系，根据嵌套关系做上下左右间距的等距改造。使用等距内缩圆角。使用连续圆角。做好移动端适配和移动端组件库改造。适配深色模式。i18n 先做英语和中文。",
+  "promptAuthor": "@Kubai087",
+  "promptKind": "original",
+  "promptSourceUrls": [
+    "https://x.com/Kubai087/status/2135639099864404470",
+    "https://x.com/Kubai087/status/2135675544415137799"
+  ],
+  "episode": null,
+  "secondarySources": []
+}

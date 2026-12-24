@@ -1,6 +1,6 @@
 # Vibe Design
 
-> 给用户与 AI 的静态设计知识库。75 条笔记，选题来自 123 篇公开帖子。
+> 给用户与 AI 的静态设计知识库。78 条笔记，选题来自 126 篇公开帖子。
 
 ## 阅读约定
 - 正文是本站解释，非原帖逐字摘录。
@@ -92,3 +92,6 @@
 - [分层波形光 / Layered wave lighting](https://vibe-design.carefulgardenia8.chatgpt.site/entries/layered-wave-light/index.md): 指针移入卡片后，宽色带在底层缓慢移动，细亮点沿边缘掠过。
 - [数字变化动效 / Number transitions](https://vibe-design.carefulgardenia8.chatgpt.site/entries/number-transitions/index.md): 购物车从 2 件加到 3 件，可以让数字向上滑。粉丝数从 9,999 变成 10K，整组切换更容易读懂。
 - [侧边栏布局 / Sidebar layouts](https://vibe-design.carefulgardenia8.chatgpt.site/entries/sidebar-styles/index.md): 表格需要让出一列放导航，地图需要保持原位。先决定侧边栏收起时，主内容要不要跟着变宽。
+- [剪纸风格插画 / Paper cut illustration](https://vibe-design.carefulgardenia8.chatgpt.site/entries/paper-cut-illustration/index.md): 用几块像剪刀裁出的彩纸拼出物体，让小尺寸插画也有清晰的轮廓。
+- [界面走查 / UI audit](https://vibe-design.carefulgardenia8.chatgpt.site/entries/ui-audit/index.md): 接手现有应用时，先走完一条真实任务，再把反复出现的问题追到共用组件和设计变量。
+- [可变图标 / Variable icons](https://vibe-design.carefulgardenia8.chatgpt.site/entries/variable-icons/index.md): 用一个参数让整套图标从圆润过渡到锐利，同时保持不同图标看起来大小相近。

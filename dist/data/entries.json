@@ -3,7 +3,7 @@
   "version": 1,
   "name": "Vibe Design",
   "language": "zh-CN",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "editorialPolicy": "解释由本站编写，提示词按条保留作者与出处。",
   "entries": [
     {
@@ -4716,9 +4716,165 @@
       "promptAuthor": "@Kubai087",
       "promptKind": "original",
       "promptSourceUrls": [
+        "https://x.com/Kubai087/status/2135545611240006143",
         "https://vibedesign.tips/zh/036-sidebar-styles/index.md"
       ],
       "episode": "036",
+      "secondarySources": []
+    },
+    {
+      "id": "paper-cut-illustration",
+      "topic": "visual",
+      "title": "剪纸风格插画",
+      "english": "Paper cut illustration",
+      "category": "style",
+      "visual": "optical",
+      "source": {
+        "id": "2135580484562542721",
+        "author": "枯白 Kubai",
+        "handle": "@Kubai087",
+        "title": "敦本的剪纸风格矢量插画",
+        "published": "2026-12-23",
+        "url": "https://x.com/Kubai087/status/2135580484562542721",
+        "retrievedAt": "2026-12-24",
+        "verification": "已通过 FxTwitter 逐条读取原帖文本",
+        "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2135580484562542721",
+        "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+        "originalCreator": "敦本 Dunben",
+        "originalCreatorUrl": "https://x.com/DunbenVisual/status/2135555322228134243"
+      },
+      "tags": [
+        "剪纸",
+        "拼贴",
+        "色块",
+        "SVG",
+        "插画"
+      ],
+      "summary": "用几块像剪刀裁出的彩纸拼出物体，让小尺寸插画也有清晰的轮廓。",
+      "definition": "敦本的示例把日历拆成纸页、装订条和日期格。每一块都能单独辨认，边缘略有倾斜，前后的遮挡让画面有了厚度。",
+      "when": "想为活动卡片、新手引导或空状态画一套轻松的插画，又需要在手机上看清主题。",
+      "steps": [
+        "挑一个容易辨认的物体，只画外轮廓，缩小后检查能否认出来。",
+        "用两三块对比明显的颜色区分前后层次。保留少量不规则切角，让边缘有手工裁切感。",
+        "整套插画共用一组颜色和相近的细节密度。把它们放回卡片里，检查标题和操作是否仍然醒目。"
+      ],
+      "avoid": "给每块色纸都加厚阴影和纹理，缩小后反而看不出物体的形状。",
+      "prompt": "为日历、信封和咖啡杯各画一幅剪纸风格的 SVG 小插画。用同一套色板，以大色块、轻微不规则的切角和前后遮挡表现物体。按卡片中的实际尺寸并排展示。",
+      "related": [
+        "oil-pastel-icons",
+        "visual-metaphor",
+        "brand-moodboard"
+      ],
+      "number": "76",
+      "contentType": "editorial-explanation",
+      "promptAuthor": "vibe-design",
+      "promptKind": "editorial",
+      "promptSourceUrls": [],
+      "episode": null,
+      "secondarySources": []
+    },
+    {
+      "id": "ui-audit",
+      "topic": "system",
+      "title": "界面走查",
+      "english": "UI audit",
+      "category": "technique",
+      "visual": "tokens",
+      "source": {
+        "id": "2135639099864404470",
+        "author": "枯白 Kubai",
+        "handle": "@Kubai087",
+        "title": "新项目的界面走查与改造指令",
+        "published": "2026-12-23",
+        "url": "https://x.com/Kubai087/status/2135639099864404470",
+        "retrievedAt": "2026-12-24",
+        "verification": "已通过 FxTwitter 逐条读取原帖文本",
+        "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2135639099864404470",
+        "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。"
+      },
+      "tags": [
+        "项目接手",
+        "交互流程",
+        "设计变量",
+        "组件库",
+        "多语言"
+      ],
+      "summary": "接手现有应用时，先走完一条真实任务，再把反复出现的问题追到共用组件和设计变量。",
+      "definition": "例如在手机上切到英文后，订单页和设置页的保存按钮都被截断。先看两处是否共用按钮组件，再判断是组件宽度、外层布局还是文案造成的。原帖截图列出了一次项目改造的具体要求，下方摘录其中可复用的段落，并保留截图中的拼写。",
+      "when": "准备改造已有应用，希望分清哪些问题只影响一个页面，哪些需要在整个项目里统一解决。",
+      "steps": [
+        "选一条关键流程，记录每一步的入口、反馈、失败状态和返回方式。",
+        "把问题按页面、共用组件和全局变量分组，标出影响范围。先解决阻碍用户完成任务的问题。",
+        "在同一条流程上复测窄屏、深色模式和不同语言，确认修复没有破坏其他页面。"
+      ],
+      "avoid": "把示例里的库和尺寸直接当成项目要求。先了解已有技术栈，能在现有组件上修复的问题就优先复用。",
+      "related": [
+        "design-tokens",
+        "semantic-components",
+        "mobile-web-adaptation"
+      ],
+      "number": "77",
+      "contentType": "editorial-explanation",
+      "prompt": "我们对前端做处理，可以先扫一波所有不合理的交互，做流程上的修改和优化。\n\nicon 方面，换上 Kubai Icons\n组件库使用 base UI+Shadcn CN 的组合，具体交互细节参考 https://vibedesign.tips/zh/ 的 skills 做改造。\n\n建立 Design token 系统，全局变量体系，唯一可信源的组件库体系。建立以 4px 为倍数的间距体系，根据嵌套关系做上下左右间距的等距改造。使用等距内缩圆角。使用连续圆角。做好移动端适配和移动端组件库改造。适配深色模式。i18n 先做英语和中文。",
+      "promptAuthor": "@Kubai087",
+      "promptKind": "original",
+      "promptSourceUrls": [
+        "https://x.com/Kubai087/status/2135639099864404470",
+        "https://x.com/Kubai087/status/2135675544415137799"
+      ],
+      "episode": null,
+      "secondarySources": []
+    },
+    {
+      "id": "variable-icons",
+      "topic": "visual",
+      "title": "可变图标",
+      "english": "Variable icons",
+      "category": "technique",
+      "visual": "optical",
+      "source": {
+        "id": "2135672914049687639",
+        "author": "枯白 Kubai",
+        "handle": "@Kubai087",
+        "title": "线性图标从圆润到锐利的连续变化",
+        "published": "2026-12-23",
+        "url": "https://x.com/Kubai087/status/2135672914049687639",
+        "retrievedAt": "2026-12-24",
+        "verification": "已通过 FxTwitter 逐条读取原帖文本",
+        "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2135672914049687639",
+        "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。"
+      },
+      "tags": [
+        "线性图标",
+        "圆角",
+        "曲率",
+        "线帽",
+        "光学校正"
+      ],
+      "summary": "用一个参数让整套图标从圆润过渡到锐利，同时保持不同图标看起来大小相近。",
+      "definition": "观察信封和锁。信封主要靠外框转角表达圆润程度，锁还要调整锁梁的曲线和开口。Kubai Icons 的演示把圆角、曲率、间距和线条端点联动起来，让不同结构的图标一起改变风格。",
+      "when": "同一套图标要适配多个品牌主题，或图标的转角与周围按钮、输入框的风格不协调。",
+      "steps": [
+        "挑出矩形、弧线和开放线段各占主导的图标，先比较最圆和最锐两种状态。",
+        "在中间档检查笔画是否挤在一起，端点是否伸得过长。必要时分别补偿间距和曲率。",
+        "放回工具栏，按实际尺寸比较视觉重量。原帖视频中的命令演示锐利档，第二条来源链接给出了在线试用入口。"
+      ],
+      "avoid": "把所有路径的圆角设成同一个值，导致小图标的孔洞被挤掉，或者线头互相接触。",
+      "related": [
+        "optical-alignment",
+        "icon-states",
+        "icon-simplification"
+      ],
+      "number": "78",
+      "contentType": "editorial-explanation",
+      "prompt": "npx kubai-icons-style@latest sharp",
+      "promptAuthor": "@Kubai087",
+      "promptKind": "instructions",
+      "promptSourceUrls": [
+        "https://x.com/Kubai087/status/2135672914049687639",
+        "https://x.com/Kubai087/status/2135673107029676502"
+      ],
+      "episode": null,
       "secondarySources": []
     }
   ]

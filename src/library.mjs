@@ -9,10 +9,10 @@ const counts = Object.fromEntries(Object.keys(topics).map(topic => [
 
 const tasks = [
   { id:'direction', label:'确定视觉风格', hint:'比较拟物、玻璃与字符艺术', notes:[
-    'visual-metaphor','parallel-design','visual-reference-rating','brand-moodboard','skeuomorphism','liquid-glass','ascii'
+    'paper-cut-illustration','visual-metaphor','parallel-design','visual-reference-rating','brand-moodboard','skeuomorphism','liquid-glass','ascii'
   ] },
   { id:'build', label:'建立设计规范', hint:'统一字号、间距、圆角和组件用法', notes:[
-    'mobile-web-adaptation','design-tokens','typography-scale','spacing-scale','nested-radius','continuous-corners','semantic-components','choice-controls','icon-states'
+    'ui-audit','mobile-web-adaptation','design-tokens','typography-scale','spacing-scale','nested-radius','continuous-corners','semantic-components','choice-controls','icon-states'
   ] },
   { id:'layout', label:'组织页面内容', hint:'排版、对齐、分组与章节导航', notes:[
     'crowded-layouts','proximity','layout-shift','content-overflow','semantic-truncation','bento-grid','typography-scale','spacing-scale','alignment','optical-alignment','mixed-typesetting',
@@ -26,7 +26,7 @@ const tasks = [
     'tactile-buttons','book-reveal','drag-feedback','control-hover','particle-slider','motion-tuning','number-transitions','streaming-text','agent-loaders','entrance-motion','exit-motion','scroll-cards','ring-carousel','parallax-card','halo-ripple','layered-wave-light','continuity','motion-easing','demo-soundtrack'
   ] },
   { id:'details', label:'打磨视觉细节', hint:'调整图标、材质和纹理', notes:[
-    'optical-alignment','type-style-transfer','oil-pastel-icons','app-icon-design','icon-simplification','vector-extrusion','tactile-buttons',
+    'optical-alignment','type-style-transfer','oil-pastel-icons','variable-icons','app-icon-design','icon-simplification','vector-extrusion','tactile-buttons',
     'blurred-color-gradient','message-bubbles','holographic','glass-fallback','ordered-dither','graphic-halftone'
   ] }
 ];

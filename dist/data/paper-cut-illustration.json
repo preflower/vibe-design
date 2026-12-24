@@ -1,0 +1,51 @@
+{
+  "id": "paper-cut-illustration",
+  "topic": "visual",
+  "title": "剪纸风格插画",
+  "english": "Paper cut illustration",
+  "category": "style",
+  "visual": "optical",
+  "source": {
+    "id": "2135580484562542721",
+    "author": "枯白 Kubai",
+    "handle": "@Kubai087",
+    "title": "敦本的剪纸风格矢量插画",
+    "published": "2026-12-23",
+    "url": "https://x.com/Kubai087/status/2135580484562542721",
+    "retrievedAt": "2026-12-24",
+    "verification": "已通过 FxTwitter 逐条读取原帖文本",
+    "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2135580484562542721",
+    "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+    "originalCreator": "敦本 Dunben",
+    "originalCreatorUrl": "https://x.com/DunbenVisual/status/2135555322228134243"
+  },
+  "tags": [
+    "剪纸",
+    "拼贴",
+    "色块",
+    "SVG",
+    "插画"
+  ],
+  "summary": "用几块像剪刀裁出的彩纸拼出物体，让小尺寸插画也有清晰的轮廓。",
+  "definition": "敦本的示例把日历拆成纸页、装订条和日期格。每一块都能单独辨认，边缘略有倾斜，前后的遮挡让画面有了厚度。",
+  "when": "想为活动卡片、新手引导或空状态画一套轻松的插画，又需要在手机上看清主题。",
+  "steps": [
+    "挑一个容易辨认的物体，只画外轮廓，缩小后检查能否认出来。",
+    "用两三块对比明显的颜色区分前后层次。保留少量不规则切角，让边缘有手工裁切感。",
+    "整套插画共用一组颜色和相近的细节密度。把它们放回卡片里，检查标题和操作是否仍然醒目。"
+  ],
+  "avoid": "给每块色纸都加厚阴影和纹理，缩小后反而看不出物体的形状。",
+  "prompt": "为日历、信封和咖啡杯各画一幅剪纸风格的 SVG 小插画。用同一套色板，以大色块、轻微不规则的切角和前后遮挡表现物体。按卡片中的实际尺寸并排展示。",
+  "related": [
+    "oil-pastel-icons",
+    "visual-metaphor",
+    "brand-moodboard"
+  ],
+  "number": "76",
+  "contentType": "editorial-explanation",
+  "promptAuthor": "vibe-design",
+  "promptKind": "editorial",
+  "promptSourceUrls": [],
+  "episode": null,
+  "secondarySources": []
+}
