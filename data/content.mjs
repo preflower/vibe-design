@@ -3,7 +3,7 @@ import { expandedEntries } from './expanded.mjs';
 import { sources, series } from './sources.mjs';
 export { sources, series, coverage } from './sources.mjs';
 
-export const updated = '2026-12-24';
+export const updated = '2026-12-25';
 export const origin = 'https://vibe-design.carefulgardenia8.chatgpt.site';
 export const topics = { all:'全部内容', layout:'布局与排版', visual:'视觉表现', components:'交互模式', feedback:'交互反馈', motion:'动效设计', system:'设计系统与规范' };
 export const topicHints = {
@@ -127,9 +127,9 @@ export const entries = [
     related: ['typography-scale','spacing-scale']
   },
   {
-    id: 'typography-scale', topic: 'system', title: '字号与层级', english: 'Type scale', category: 'guideline', visual: 'type', source: 'type', tags: ['字体','排版','层级'],
+    id: 'typography-scale', topic: 'system', title: '字号与层级', english: 'Type scale', category: 'guideline', visual: 'type', source: 'type', secondarySources: ['typeSkills'], tags: ['字体','排版','层级'],
     summary: '用有限的文字角色，让重要的先被看见。',
-    definition: '字号体系把标题、正文、标签和辅助信息分配到有限的文字角色。层级由字号、字重、行高和空间共同建立，不能只靠把所有标题放大。本站将原帖的字号建议整理为实践步骤。',
+    definition: '字号体系把标题、正文、标签和辅助信息分配到有限的文字角色。层级由字号、字重、行高和空间共同建立，不能只靠把所有标题放大。伊恩整理的排版工具里，modular-scale-typography 用同一套比例推算各级字号，typography-audit 则检查字号比例、行宽和标点。可以先定一组字号，再用真实页面检查阅读效果。',
     when: '页面字号过多、标题与正文难区分，或辅助文字喧宾夺主时。',
     steps: ['先列出文字的角色，再确定角色需要的视觉权重。','参考适合自己内容密度的成熟产品，建立少量可复用样式。','用真实中文、英文与长标题检查换行和行高。'],
     avoid: '机械照搬其他产品的像素数值，或通过过小、过淡的文字制造所谓高级感。',

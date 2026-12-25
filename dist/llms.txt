@@ -1,6 +1,6 @@
 # Vibe Design
 
-> 给用户与 AI 的静态设计知识库。78 条笔记，选题来自 126 篇公开帖子。
+> 给用户与 AI 的静态设计知识库。80 条笔记，选题来自 129 篇公开帖子。
 
 ## 阅读约定
 - 正文是本站解释，非原帖逐字摘录。
@@ -95,3 +95,5 @@
 - [剪纸风格插画 / Paper cut illustration](https://vibe-design.carefulgardenia8.chatgpt.site/entries/paper-cut-illustration/index.md): 用几块像剪刀裁出的彩纸拼出物体，让小尺寸插画也有清晰的轮廓。
 - [界面走查 / UI audit](https://vibe-design.carefulgardenia8.chatgpt.site/entries/ui-audit/index.md): 接手现有应用时，先走完一条真实任务，再把反复出现的问题追到共用组件和设计变量。
 - [可变图标 / Variable icons](https://vibe-design.carefulgardenia8.chatgpt.site/entries/variable-icons/index.md): 用一个参数让整套图标从圆润过渡到锐利，同时保持不同图标看起来大小相近。
+- [默认头像选择器 / Avatar picker](https://vibe-design.carefulgardenia8.chatgpt.site/entries/avatar-picker/index.md): 给不想上传照片的用户一组彩色图案，让他们挑一个容易认出的头像。
+- [日历翻页动效 / Calendar page flip](https://vibe-design.carefulgardenia8.chatgpt.site/entries/calendar-flip/index.md): 切换月份时，让旧日历沿装订边翻起，露出下一页，再更新当月合计。

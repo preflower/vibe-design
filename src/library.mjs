@@ -19,11 +19,11 @@ const tasks = [
     'progressive-disclosure','sidebar-styles','wiki-navigation','global-search','game-navigation'
   ] },
   { id:'controls', label:'设计组件与反馈', hint:'选用控件，处理等待、成功和失败', notes:[
-    'semantic-components','choice-controls','particle-slider','scrollbars','control-hover','bottom-sheet','overlay-choice','overlay-positioning','hover-timing','cascade-safe-zone','progressive-disclosure',
+    'semantic-components','choice-controls','avatar-picker','particle-slider','scrollbars','control-hover','bottom-sheet','overlay-choice','overlay-positioning','hover-timing','cascade-safe-zone','progressive-disclosure',
     'agent-loaders','dot-grid-loading','empty-states','loading-states','optimistic-ui','toast','notification','onboarding-flow','onboarding-preview','touch-gestures','drag-feedback','icon-states'
   ] },
   { id:'animate', label:'编排界面动效', hint:'找按压、展开、退场和滚动的参考', notes:[
-    'tactile-buttons','book-reveal','drag-feedback','control-hover','particle-slider','motion-tuning','number-transitions','streaming-text','agent-loaders','entrance-motion','exit-motion','scroll-cards','ring-carousel','parallax-card','halo-ripple','layered-wave-light','continuity','motion-easing','demo-soundtrack'
+    'tactile-buttons','book-reveal','calendar-flip','drag-feedback','control-hover','particle-slider','motion-tuning','number-transitions','streaming-text','agent-loaders','entrance-motion','exit-motion','scroll-cards','ring-carousel','parallax-card','halo-ripple','layered-wave-light','continuity','motion-easing','demo-soundtrack'
   ] },
   { id:'details', label:'打磨视觉细节', hint:'调整图标、材质和纹理', notes:[
     'optical-alignment','type-style-transfer','oil-pastel-icons','variable-icons','app-icon-design','icon-simplification','vector-extrusion','tactile-buttons',

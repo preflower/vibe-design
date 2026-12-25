@@ -1,0 +1,51 @@
+{
+  "id": "calendar-flip",
+  "topic": "motion",
+  "title": "日历翻页动效",
+  "english": "Calendar page flip",
+  "category": "technique",
+  "visual": "continuity",
+  "source": {
+    "id": "2135939611990147398",
+    "author": "枯白 Kubai",
+    "handle": "@Kubai087",
+    "title": "订阅日历翻页切换月份",
+    "published": "2026-12-24",
+    "url": "https://x.com/Kubai087/status/2135939611990147398",
+    "retrievedAt": "2026-12-25",
+    "verification": "已通过 FxTwitter 逐条读取原帖文本",
+    "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2135939611990147398",
+    "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+    "originalCreator": "Maksym Kunytsia",
+    "originalCreatorUrl": "https://x.com/marten_maxxx/status/2135395547121176906"
+  },
+  "tags": [
+    "月份切换",
+    "台历",
+    "卷页",
+    "订阅管理",
+    "拟物"
+  ],
+  "summary": "切换月份时，让旧日历沿装订边翻起，露出下一页，再更新当月合计。",
+  "definition": "Maksym Kunytsia 的订阅日历先放大月历，给翻页留出空间。旧页从下缘卷起，弯曲处的阴影扫过新页。新月份露出后，顶部金额跟着变化，日历缩回原位，下方列表重新出现。",
+  "when": "按月查看订阅、账单或计划，希望用户看出自己翻到了哪个月，以及哪些数字随之改变。",
+  "steps": [
+    "固定顶部装订边，预先排好目标月份的日期和标记。用跨年和行数不同的月份检查位置。",
+    "让旧页的下缘向装订边卷起，阴影跟着弯曲处移动。月份标题、合计与列表始终使用同一份月份数据。",
+    "连续切换时以最后选中的月份为准。开启减少动态效果后直接换月，保留清楚的月份标题。"
+  ],
+  "avoid": "用户连点几个月份时仍逐页排队播放，或者新月份已显示，金额和列表却停留在上个月。",
+  "prompt": "给现有月历增加台历翻页效果。固定装订边，让旧页向上卷起并露出新页，确保月份、合计和列表一致。测试跨年、连续切换和减少动态效果模式。",
+  "related": [
+    "number-transitions",
+    "continuity",
+    "book-reveal"
+  ],
+  "number": "80",
+  "contentType": "editorial-explanation",
+  "promptAuthor": "vibe-design",
+  "promptKind": "editorial",
+  "promptSourceUrls": [],
+  "episode": null,
+  "secondarySources": []
+}

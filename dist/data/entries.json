@@ -3,7 +3,7 @@
   "version": 1,
   "name": "Vibe Design",
   "language": "zh-CN",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "editorialPolicy": "解释由本站编写，提示词按条保留作者与出处。",
   "entries": [
     {
@@ -789,13 +789,30 @@
         "originalCreatorUrl": "https://x.com/jaydwivedi_/status/2115379248013717822",
         "relation": "Kubai 引用或点评此帖"
       },
+      "secondarySources": [
+        {
+          "id": "2136040770780156348",
+          "author": "枯白 Kubai",
+          "handle": "@Kubai087",
+          "title": "字体排版与字号检查工具",
+          "published": "2026-12-24",
+          "url": "https://x.com/Kubai087/status/2136040770780156348",
+          "retrievedAt": "2026-12-25",
+          "verification": "已通过 FxTwitter 逐条读取原帖文本",
+          "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2136040770780156348",
+          "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+          "indexUrl": "https://www.topinspo.design/skills?category=Typography",
+          "originalCreator": "Ian (伊恩)",
+          "originalCreatorUrl": "https://x.com/ianneo_ai/status/2136024654666207449"
+        }
+      ],
       "tags": [
         "字体",
         "排版",
         "层级"
       ],
       "summary": "用有限的文字角色，让重要的先被看见。",
-      "definition": "字号体系把标题、正文、标签和辅助信息分配到有限的文字角色。层级由字号、字重、行高和空间共同建立，不能只靠把所有标题放大。本站将原帖的字号建议整理为实践步骤。",
+      "definition": "字号体系把标题、正文、标签和辅助信息分配到有限的文字角色。层级由字号、字重、行高和空间共同建立，不能只靠把所有标题放大。伊恩整理的排版工具里，modular-scale-typography 用同一套比例推算各级字号，typography-audit 则检查字号比例、行宽和标点。可以先定一组字号，再用真实页面检查阅读效果。",
       "when": "页面字号过多、标题与正文难区分，或辅助文字喧宾夺主时。",
       "steps": [
         "先列出文字的角色，再确定角色需要的视觉权重。",
@@ -813,8 +830,7 @@
       "promptAuthor": "vibe-design",
       "promptKind": "editorial",
       "promptSourceUrls": [],
-      "episode": null,
-      "secondarySources": []
+      "episode": null
     },
     {
       "id": "progressive-disclosure",
@@ -4874,6 +4890,108 @@
         "https://x.com/Kubai087/status/2135672914049687639",
         "https://x.com/Kubai087/status/2135673107029676502"
       ],
+      "episode": null,
+      "secondarySources": []
+    },
+    {
+      "id": "avatar-picker",
+      "topic": "components",
+      "title": "默认头像选择器",
+      "english": "Avatar picker",
+      "category": "technique",
+      "visual": "optical",
+      "source": {
+        "id": "2136034054873178204",
+        "author": "枯白 Kubai",
+        "handle": "@Kubai087",
+        "title": "彩色几何头像的选择与预览",
+        "published": "2026-12-24",
+        "url": "https://x.com/Kubai087/status/2136034054873178204",
+        "retrievedAt": "2026-12-25",
+        "verification": "已通过 FxTwitter 逐条读取原帖文本",
+        "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2136034054873178204",
+        "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+        "originalCreator": "@aaandeverything · Collect UI 收录",
+        "originalCreatorUrl": "https://x.com/CollectUI/status/2135314403222294940"
+      },
+      "tags": [
+        "个人资料",
+        "几何图形",
+        "配色",
+        "随机组合",
+        "占位头像"
+      ],
+      "summary": "给不想上传照片的用户一组彩色图案，让他们挑一个容易认出的头像。",
+      "definition": "在 @aaandeverything 的演示里，圆形底色搭配阶梯、花朵或点阵等图案。用户可以换一批组合，选中一枚后再保存。即使两个人名字的首字母相同，也能靠图案区分。",
+      "when": "团队成员、评论作者或协作光标经常显示相同的默认头像。",
+      "steps": [
+        "先准备一小组轮廓差异明显的图形，在实际列表尺寸下检查前景和底色的对比。",
+        "为新用户分配稳定的初始头像。换一批时保留当前选择，避免用户找不到上一枚喜欢的图案。",
+        "用外圈或勾号标出选中项，支持键盘选择。保存后同步更新列表和个人资料，取消时保留原头像。"
+      ],
+      "avoid": "每次渲染都随机换头像，或只用颜色区分选项，让用户难以认出同一个人。",
+      "prompt": "为个人资料页设计一个几何头像选择器。组合轮廓清楚的图形和高对比配色，支持换一批、预览、取消和保存。用键盘也能选中并确认，刷新后保持已保存的头像。",
+      "related": [
+        "choice-controls",
+        "icon-states",
+        "icon-simplification"
+      ],
+      "number": "79",
+      "contentType": "editorial-explanation",
+      "promptAuthor": "vibe-design",
+      "promptKind": "editorial",
+      "promptSourceUrls": [],
+      "episode": null,
+      "secondarySources": []
+    },
+    {
+      "id": "calendar-flip",
+      "topic": "motion",
+      "title": "日历翻页动效",
+      "english": "Calendar page flip",
+      "category": "technique",
+      "visual": "continuity",
+      "source": {
+        "id": "2135939611990147398",
+        "author": "枯白 Kubai",
+        "handle": "@Kubai087",
+        "title": "订阅日历翻页切换月份",
+        "published": "2026-12-24",
+        "url": "https://x.com/Kubai087/status/2135939611990147398",
+        "retrievedAt": "2026-12-25",
+        "verification": "已通过 FxTwitter 逐条读取原帖文本",
+        "retrievalUrl": "https://api.fxtwitter.com/Kubai087/status/2135939611990147398",
+        "note": "文本来自公开帖子预览。笔记解释由本站整理；提示词和媒体分别标注作者与出处。",
+        "originalCreator": "Maksym Kunytsia",
+        "originalCreatorUrl": "https://x.com/marten_maxxx/status/2135395547121176906"
+      },
+      "tags": [
+        "月份切换",
+        "台历",
+        "卷页",
+        "订阅管理",
+        "拟物"
+      ],
+      "summary": "切换月份时，让旧日历沿装订边翻起，露出下一页，再更新当月合计。",
+      "definition": "Maksym Kunytsia 的订阅日历先放大月历，给翻页留出空间。旧页从下缘卷起，弯曲处的阴影扫过新页。新月份露出后，顶部金额跟着变化，日历缩回原位，下方列表重新出现。",
+      "when": "按月查看订阅、账单或计划，希望用户看出自己翻到了哪个月，以及哪些数字随之改变。",
+      "steps": [
+        "固定顶部装订边，预先排好目标月份的日期和标记。用跨年和行数不同的月份检查位置。",
+        "让旧页的下缘向装订边卷起，阴影跟着弯曲处移动。月份标题、合计与列表始终使用同一份月份数据。",
+        "连续切换时以最后选中的月份为准。开启减少动态效果后直接换月，保留清楚的月份标题。"
+      ],
+      "avoid": "用户连点几个月份时仍逐页排队播放，或者新月份已显示，金额和列表却停留在上个月。",
+      "prompt": "给现有月历增加台历翻页效果。固定装订边，让旧页向上卷起并露出新页，确保月份、合计和列表一致。测试跨年、连续切换和减少动态效果模式。",
+      "related": [
+        "number-transitions",
+        "continuity",
+        "book-reveal"
+      ],
+      "number": "80",
+      "contentType": "editorial-explanation",
+      "promptAuthor": "vibe-design",
+      "promptKind": "editorial",
+      "promptSourceUrls": [],
       "episode": null,
       "secondarySources": []
     }
